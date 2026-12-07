@@ -1,0 +1,144 @@
+# =====================================================================
+#  설정 파일 (코드를 몰라도 이 파일만 고치면 됩니다)
+#  - 줄 앞의 # 은 "메모"라는 뜻이라 프로그램이 무시합니다.
+#  - 들여쓰기(띄어쓰기 칸 수)를 위아래 줄과 똑같이 맞춰 주세요. 탭 대신 스페이스!
+# =====================================================================
+
+settings:
+  timezone: "Asia/Seoul"        # 날짜 표시 기준 (한국 시간)
+  hours_window: 24              # 최근 몇 시간 안에 나온 기사만 모을지 (당일 필터)
+  max_items_per_feed: 10        # 피드 하나에서 최대 몇 개까지 가져올지
+  max_items_per_section: 15     # 국가(섹션) 하나당 AI에게 보낼 최대 기사 수
+  snippet_max_chars: 300        # 기사 요약문을 몇 글자까지만 AI에 보낼지 (비용 절감)
+  title_similarity: 0.85        # 제목이 이 정도 이상 비슷하면 같은 기사로 보고 합침 (0~1)
+
+llm:
+  model: "claude-haiku-5-5"     # 가볍고 저렴한 Claude 모델
+  effort: "low"                 # 생각을 얼마나 깊게 할지: low(저렴) / medium / high
+  max_tokens: 8000              # 한 번 답변의 최대 길이 (안전장치)
+  max_output_items: 6           # 섹션당 요약 항목 최대 개수
+  # 비용 계산용 단가 (달러 / 100만 토큰). 가격이 바뀌면 여기만 고치세요.
+  price_input_per_million: 0.10
+  price_output_per_million: 0.50
+
+# ---------------------------------------------------------------------
+#  국가별 뉴스 피드
+#  - enabled: true 인 나라만 수집합니다. 처음엔 3개국으로 가볍게 시작!
+#  - 나라를 늘리려면 아래 예시를 복사해서 이름/주소만 바꾸면 됩니다.
+#  - Google News 주소의 hl(언어) / gl(국가) / ceid 를 바꾸면 그 나라 판이 됩니다.
+# ---------------------------------------------------------------------
+countries:
+  - id: kr
+    name: "한국"
+    enabled: true
+    feeds:
+      - name: "연합뉴스"
+        url: "https://www.yna.co.kr/rss/news.xml"
+      - name: "Google News 한국판"
+        url: "https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko"
+
+  - id: us
+    name: "미국"
+    enabled: true
+    feeds:
+      - name: "NPR"
+        url: "https://feeds.npr.org/1001/rss.xml"
+      - name: "Google News 미국판"
+        url: "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en"
+
+  - id: jp
+    name: "일본"
+    enabled: true
+    feeds:
+      - name: "NHK"
+        url: "https://www3.nhk.or.jp/rss/news/cat0.xml"
+      - name: "Google News 일본판"
+        url: "https://news.google.com/rss?hl=ja&gl=JP&ceid=JP:ja"
+
+  # ---- 아래는 준비만 해 둔 나라들 (enabled: false → true 로 바꾸면 켜짐) ----
+  - id: tw
+    name: "대만"
+    enabled: false
+    feeds:
+      - name: "Google News 대만판"
+        url: "https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  - id: cn
+    name: "중국"
+    enabled: false
+    feeds:
+      - name: "Google News 중국 관련(영문)"
+        url: "https://news.google.com/rss/search?q=China+when:1d&hl=en-US&gl=US&ceid=US:en"
+  - id: gb
+    name: "영국"
+    enabled: false
+    feeds:
+      - name: "BBC News"
+        url: "https://feeds.bbci.co.uk/news/rss.xml"
+      - name: "Google News 영국판"
+        url: "https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en"
+  - id: fr
+    name: "프랑스"
+    enabled: false
+    feeds:
+      - name: "Google News 프랑스판"
+        url: "https://news.google.com/rss?hl=fr&gl=FR&ceid=FR:fr"
+  - id: de
+    name: "독일"
+    enabled: false
+    feeds:
+      - name: "Google News 독일판"
+        url: "https://news.google.com/rss?hl=de&gl=DE&ceid=DE:de"
+  - id: ru
+    name: "러시아"
+    enabled: false
+    feeds:
+      - name: "Google News 러시아판"
+        url: "https://news.google.com/rss?hl=ru&gl=RU&ceid=RU:ru"
+  - id: ar
+    name: "아르헨티나"
+    enabled: false
+    feeds:
+      - name: "Google News 아르헨티나판"
+        url: "https://news.google.com/rss?hl=es-419&gl=AR&ceid=AR:es-419"
+  - id: ua
+    name: "우크라이나"
+    enabled: false
+    feeds:
+      - name: "Google News 우크라이나판"
+        url: "https://news.google.com/rss?hl=uk&gl=UA&ceid=UA:uk"
+  - id: vn
+    name: "베트남"
+    enabled: false
+    feeds:
+      - name: "Google News 베트남판"
+        url: "https://news.google.com/rss?hl=vi&gl=VN&ceid=VN:vi"
+  - id: sg
+    name: "싱가포르"
+    enabled: false
+    feeds:
+      - name: "Google News 싱가포르판"
+        url: "https://news.google.com/rss?hl=en-SG&gl=SG&ceid=SG:en"
+  - id: ir
+    name: "이란"
+    enabled: false
+    feeds:
+      - name: "Google News 이란 관련(영문)"
+        url: "https://news.google.com/rss/search?q=Iran+when:1d&hl=en-US&gl=US&ceid=US:en"
+
+# ---------------------------------------------------------------------
+#  핵심 인물 & 기업 동향
+#  - query 에 적은 검색어로 Google News 를 검색해 최근 기사를 모읍니다.
+#  - 사람/회사를 추가하려면 한 줄씩 복사해서 이름과 검색어만 바꾸세요.
+# ---------------------------------------------------------------------
+people_companies:
+  enabled: true
+  name: "오늘의 주요 경제인 & 기업 동향"
+  max_items_per_entity: 4
+  entities:
+    - { name: "연준 의장", query: "\"Fed Chair\" OR \"Federal Reserve Chair\"" }
+    - { name: "일론 머스크", query: "\"Elon Musk\"" }
+    - { name: "젠슨 황", query: "\"Jensen Huang\"" }
+    - { name: "애플", query: "Apple Inc" }
+    - { name: "마이크로소프트", query: "Microsoft" }
+    - { name: "테슬라", query: "Tesla" }
+    - { name: "엔비디아", query: "Nvidia" }

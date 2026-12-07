@@ -1,0 +1,5 @@
+feedparser>=6.0
+anthropic>=1.0
+pyyaml>=6.0
+python-dotenv>=1.0
+tzdata  # 윈도우에서 한국 시간대를 쓰기 위해 필요
