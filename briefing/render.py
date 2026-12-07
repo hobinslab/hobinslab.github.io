@@ -17,70 +17,93 @@ from pathlib import Path
 from .summarize import Briefing, SummaryItem
 
 CSS = """
-:root{--paper:#faf9f6;--ink:#15171c;--sub:#4a4f5a;--muted:#8a8f99;--rule:#e4e2dc;--accent:#1f3c88;
-      --up:#0b7a4b;--upbg:#e6f4ec;--down:#b42318;--downbg:#fdecea;--mixbg:#efeee9;--card:#ffffff}
-@media (prefers-color-scheme:dark){:root{--paper:#121316;--ink:#ececee;--sub:#b5b8bf;--muted:#7d828c;--rule:#2a2c31;
-      --accent:#8fb0ff;--up:#5cd69a;--upbg:#14281e;--down:#ff8a7a;--downbg:#2c1715;--mixbg:#24252a;--card:#1a1b1f}}
+:root{--ink:#111214;--sub:#4b4f58;--muted:#8b909a;--line:rgba(17,18,20,.07);--card:rgba(255,255,255,.62);
+      --card-solid:#fff;--chip:rgba(255,255,255,.7);--up:#0e8a55;--upbg:#dcf3e6;--down:#d1352b;--downbg:#fde3e0;
+      --mixbg:#eef0f4;--bg1:#cfe0ff;--bg2:#fff1b8;--bg3:#e6ecff;--shadow:0 10px 30px rgba(40,60,110,.08)}
+@media (prefers-color-scheme:dark){:root{--ink:#f2f3f5;--sub:#b9bdc6;--muted:#7f8590;--line:rgba(255,255,255,.08);
+      --card:rgba(30,32,38,.6);--card-solid:#1d1f24;--chip:rgba(40,42,50,.7);--up:#5ad69a;--upbg:#173326;--down:#ff8b7f;
+      --downbg:#3a1c1a;--mixbg:#2a2d34;--bg1:#1b2a4d;--bg2:#3d3315;--bg3:#15171c;--shadow:0 10px 30px rgba(0,0,0,.35)}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);
+body{margin:0;min-height:100vh;color:var(--ink);background:var(--bg3);
      font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-     line-height:1.7;letter-spacing:-0.01em;word-break:keep-all}
+     line-height:1.65;letter-spacing:-0.015em;word-break:keep-all;position:relative;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(80px);opacity:.9;pointer-events:none}
+body:before{width:70vmax;height:70vmax;left:-25vmax;top:-30vmax;background:var(--bg1)}
+body:after{width:60vmax;height:60vmax;right:-25vmax;top:10vmax;background:var(--bg2)}
 a{color:inherit}
-.wrap{max-width:720px;margin:0 auto;padding:0 20px 64px}
-.serif{font-family:"Noto Serif KR","Nanum Myeongjo",serif}
-header.mast{padding:36px 0 18px;border-bottom:3px double var(--ink)}
-.kicker{font-size:11px;letter-spacing:.22em;color:var(--muted);font-weight:600;text-transform:uppercase}
-h1{font-family:"Noto Serif KR",serif;font-weight:900;font-size:40px;line-height:1.15;margin:6px 0 10px;letter-spacing:-0.03em}
-.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--sub)}
-.meta span+span:before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:var(--muted);
-     margin:0 10px 3px 0;vertical-align:middle}
-nav.tabs{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule);
-     display:flex;gap:4px;overflow-x:auto;padding:10px 0;margin:0 0 8px;scrollbar-width:none}
+.wrap{max-width:680px;margin:0 auto;padding:20px 16px 64px}
+.card{background:var(--card);backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);
+      border:1px solid rgba(255,255,255,.55);border-radius:26px;box-shadow:var(--shadow);padding:22px 20px;margin:0 0 14px}
+@media (prefers-color-scheme:dark){.card{border-color:rgba(255,255,255,.06)}}
+header.hero{padding:26px 22px 22px}
+.topline{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.brand{font-weight:800;font-size:15px;letter-spacing:-0.02em}
+.brand b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:10px;background:var(--ink);color:var(--card-solid);
+      font-size:13px;margin-right:8px;vertical-align:middle}
+.pillbtn{display:inline-block;background:var(--ink);color:var(--card-solid);text-decoration:none;font-size:13px;font-weight:600;
+      padding:8px 16px;border-radius:999px}
+.date{font-size:14px;color:var(--sub);font-weight:600}
+h1{font-size:34px;font-weight:800;line-height:1.2;margin:4px 0 14px;letter-spacing:-0.04em}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0 14px}
+.stat{background:var(--chip);border-radius:18px;padding:12px 14px}
+.stat strong{display:block;font-size:26px;font-weight:800;letter-spacing:-0.04em;line-height:1.1}
+.stat span{font-size:12px;color:var(--muted);font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-block;font-size:12px;font-weight:600;color:var(--sub);background:var(--chip);padding:5px 11px;border-radius:999px}
+nav.tabs{position:sticky;top:10px;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:6px;margin:0 0 14px;scrollbar-width:none;
+      background:var(--card);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-radius:999px;box-shadow:var(--shadow)}
 nav.tabs::-webkit-scrollbar{display:none}
-nav.tabs a{flex:none;text-decoration:none;font-size:14px;color:var(--sub);padding:5px 12px;border-radius:999px}
-nav.tabs a:hover{background:var(--mixbg);color:var(--ink)}
-.notice{font-size:14px;color:var(--sub);background:var(--mixbg);padding:12px 14px;border-radius:8px;margin:16px 0}
-section{scroll-margin-top:56px}
-h2.sec{display:flex;align-items:baseline;justify-content:space-between;font-family:"Noto Serif KR",serif;
-     font-size:24px;font-weight:800;margin:44px 0 6px;padding-bottom:10px;border-bottom:1px solid var(--ink)}
-h2.sec small{font-family:inherit;font-size:12px;font-weight:500;color:var(--muted);letter-spacing:.08em}
-.top{margin:28px 0 8px}
-.top ol{list-style:none;margin:0;padding:0;counter-reset:t}
-.top li{counter-increment:t;display:grid;grid-template-columns:44px 1fr;gap:0 8px;padding:16px 0;border-bottom:1px solid var(--rule)}
-.top li:before{content:"0" counter(t);font-family:"Noto Serif KR",serif;font-size:26px;font-weight:900;color:var(--accent);line-height:1.2}
-.top p{margin:0;font-size:17px;font-weight:600;line-height:1.6}
-.item{padding:22px 0;border-bottom:1px solid var(--rule)}
-.item:last-child{border-bottom:none}
-.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);margin-bottom:4px;letter-spacing:.02em}
-.item h3{font-family:"Noto Serif KR",serif;font-size:20px;font-weight:800;line-height:1.45;margin:0 0 10px;letter-spacing:-0.02em}
-.item ul{list-style:none;margin:0 0 12px;padding:0}
-.item li{position:relative;padding-left:14px;margin:0 0 6px;color:var(--sub);font-size:15.5px}
-.item li:before{content:"";position:absolute;left:0;top:.8em;width:5px;height:1px;background:var(--muted)}
-.item p.lead{margin:0 0 12px;color:var(--sub);font-size:15.5px}
+nav.tabs a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:var(--sub);padding:7px 14px;border-radius:999px;transition:.15s}
+nav.tabs a.on,nav.tabs a:hover{background:var(--ink);color:var(--card-solid)}
+.notice{font-size:14px;color:var(--sub);background:var(--chip);padding:12px 16px;border-radius:16px;margin:0 0 14px}
+section{scroll-margin-top:72px}
+h2.sec{display:flex;align-items:center;justify-content:space-between;font-size:20px;font-weight:800;margin:0 0 6px;letter-spacing:-0.03em}
+h2.sec small{font-size:12px;font-weight:700;color:var(--muted);background:var(--chip);padding:3px 10px;border-radius:999px;letter-spacing:0}
+.top ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.top li{counter-increment:t;display:grid;grid-template-columns:40px 1fr;gap:0 10px;padding:14px 0;border-top:1px solid var(--line)}
+.top li:first-child{border-top:none}
+.top li:before{content:counter(t);display:grid;place-items:center;width:34px;height:34px;border-radius:12px;background:var(--ink);
+      color:var(--card-solid);font-size:16px;font-weight:800}
+.top p{margin:0 0 4px;font-size:16.5px;font-weight:700;line-height:1.5}
+.item{padding:18px 0;border-top:1px solid var(--line)}
+h2.sec+.item{border-top:none}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--sub);background:var(--chip);padding:3px 9px;border-radius:999px;margin-bottom:8px}
+.item h3{font-size:17.5px;font-weight:800;line-height:1.45;margin:0 0 8px;letter-spacing:-0.03em}
+.item ul{list-style:none;margin:0 0 10px;padding:0}
+.item li{position:relative;padding-left:14px;margin:0 0 5px;color:var(--sub);font-size:15px}
+.item li:before{content:"";position:absolute;left:2px;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--muted)}
+.item p.lead{margin:0 0 10px;color:var(--sub);font-size:15px}
 .src{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:12.5px;color:var(--muted)}
-.src a{text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a{text-decoration:none;border-bottom:1px solid var(--line)}
 .src a:hover{color:var(--ink);border-color:var(--ink)}
-.count{font-weight:600;color:var(--sub)}
-.market{margin-top:8px}
-.market .ov{font-size:17px;font-weight:600;line-height:1.65;margin:18px 0 6px}
-.mrow{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--rule)}
-.pill{align-self:start;text-align:center;font-size:12px;font-weight:700;padding:3px 0;border-radius:6px;background:var(--mixbg);color:var(--sub)}
+.count{font-weight:700;color:var(--ink);background:var(--chip);padding:2px 9px;border-radius:999px}
+.mstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.mstats div{border-radius:18px;padding:12px 14px;background:var(--mixbg)}
+.mstats .u{background:var(--upbg)} .mstats .d{background:var(--downbg)}
+.mstats strong{display:block;font-size:26px;font-weight:800;line-height:1.1;letter-spacing:-0.04em}
+.mstats .u strong{color:var(--up)} .mstats .d strong{color:var(--down)}
+.mstats span{font-size:12px;font-weight:600;color:var(--sub)}
+.market .ov{font-size:16px;font-weight:600;line-height:1.65;margin:4px 0 6px}
+.mrow{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.pill{align-self:start;text-align:center;font-size:12px;font-weight:700;padding:4px 0;border-radius:999px;background:var(--mixbg);color:var(--sub)}
 .pill.up{background:var(--upbg);color:var(--up)} .pill.down{background:var(--downbg);color:var(--down)}
-.mrow p{margin:0 0 4px;font-size:15.5px}
-.mrow .sectors{font-size:13px;color:var(--muted)}
-.disclaimer{font-size:12px;color:var(--muted);margin:14px 0 0}
-footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:12px;color:var(--muted);line-height:1.7}
-footer a{color:var(--sub)}
-.archive li{padding:12px 0;border-bottom:1px solid var(--rule);list-style:none}
-.archive ul{padding:0}
-.archive a{text-decoration:none;font-size:16px}
-@media (max-width:520px){h1{font-size:32px}.item h3{font-size:18px}.top p{font-size:16px}}
+.mrow p{margin:0 0 4px;font-size:15px}
+.mrow .sectors{font-size:12.5px;color:var(--muted)}
+.disclaimer{font-size:12px;color:var(--muted);margin:12px 0 0}
+footer{padding:8px 8px 0;font-size:12px;color:var(--muted);line-height:1.7}
+.archive ul{padding:0;margin:0}
+.archive li{list-style:none;border-top:1px solid var(--line)}
+.archive li:first-child{border-top:none}
+.archive a{display:block;padding:14px 0;text-decoration:none;font-size:16px;font-weight:700}
+@media (max-width:520px){h1{font-size:29px}.stat strong,.mstats strong{font-size:22px}.card{border-radius:22px;padding:20px 18px}}
 """
 
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
-         '<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">'
-         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;800;900&display=swap">')
+FONTS = '<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">'
+
+SPY = """<script>(function(){var t=[].slice.call(document.querySelectorAll('nav.tabs a[href^="#"]'));if(!t.length)return;
+function f(){var y=window.scrollY+90,c=t[0];t.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s&&s.offsetTop<=y)c=a});
+t.forEach(function(a){a.classList.toggle('on',a===c)});}window.addEventListener('scroll',f,{passive:true});f();})();</script>"""
 
 
 def _links_html(item, limit: int = 4) -> str:
@@ -109,7 +132,7 @@ def _top3_html(items: list[SummaryItem]) -> str:
         return ""
     lis = "".join(f'<li><div><p>{escape(i.headline)}</p><div class="src">{_links_html(i, 3)}</div></div></li>'
                   for i in items)
-    return (f'<section id="top" class="top"><h2 class="sec">오늘의 핵심 <small>TOP 3</small></h2>'
+    return (f'<section id="top" class="top card"><h2 class="sec">오늘의 핵심 <small>TOP 3</small></h2>'
             f'<ol>{lis}</ol></section>')
 
 
@@ -126,9 +149,9 @@ def _model_label(model: str) -> str:
 
 def _byline(briefing: Briefing) -> str:
     if not briefing.ai_used:
-        return "<span>요약 없음 · 원문 제목 모음</span>"
-    when = f"<span>{escape(briefing.summarized_at)} 정리</span>" if briefing.summarized_at else ""
-    return f"<span>요약 {escape(_model_label(briefing.model))}</span>{when}"
+        return '<span class="chip">요약 없음 · 원문 제목 모음</span>'
+    when = f'<span class="chip">{escape(briefing.summarized_at)} 정리</span>' if briefing.summarized_at else ""
+    return f'<span class="chip">요약 {escape(_model_label(briefing.model))}</span>{when}'
 
 
 def _market_html(briefing: Briefing) -> str:
@@ -136,12 +159,16 @@ def _market_html(briefing: Briefing) -> str:
         return ""
     cls = {"상승 요인": "up", "하락 요인": "down"}
     short = {"상승 요인": "상승", "하락 요인": "하락", "혼재": "혼재"}
+    n = {k: sum(1 for m in briefing.market_items if m.direction == k) for k in ("상승 요인", "하락 요인", "혼재")}
+    stats = (f'<div class="mstats"><div class="u"><strong>{n["상승 요인"]}</strong><span>상승 요인</span></div>'
+             f'<div class="d"><strong>{n["하락 요인"]}</strong><span>하락 요인</span></div>'
+             f'<div><strong>{n["혼재"]}</strong><span>혼재</span></div></div>') if briefing.market_items else ""
     rows = "".join(
         f'<div class="mrow"><span class="pill {cls.get(m.direction, "")}">{escape(short.get(m.direction, m.direction))}</span>'
         f'<div><p>{escape(m.text)}</p>{f"<div class=sectors>{escape(m.sectors)}</div>" if m.sectors else ""}</div></div>'
         for m in briefing.market_items)
-    return (f'<section id="market" class="market"><h2 class="sec">증시 영향 <small>MARKET</small></h2>'
-            f'<p class="ov">{escape(briefing.market_overview)}</p>{rows}'
+    return (f'<section id="market" class="market card"><h2 class="sec">증시 영향 <small>MARKET</small></h2>'
+            f'{stats}<p class="ov">{escape(briefing.market_overview)}</p>{rows}'
             '<p class="disclaimer">뉴스를 바탕으로 한 일반적인 시장 분석이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</p>'
             '</section>')
 
@@ -155,7 +182,7 @@ def app_head(base: str) -> str:
     """폰 '홈 화면에 추가'용 태그. base 는 docs 폴더까지의 상대 경로 ("" 또는 "../")."""
     return (f'<link rel="manifest" href="{base}manifest.webmanifest">'
             f'<link rel="apple-touch-icon" href="{base}apple-touch-icon.png">'
-            '<meta name="theme-color" content="#0b3d91">'
+            '<meta name="theme-color" content="#dfe8ff">'
             '<meta name="apple-mobile-web-app-capable" content="yes">'
             '<meta name="apple-mobile-web-app-title" content="팩트브리핑">'
             f'<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("{base}sw.js");</script>')
@@ -169,13 +196,16 @@ def build_html(date_label: str, briefing: Briefing, notice: str = "", nav: str =
         short = "경제인·기업" if sec["id"] == "people" else sec["name"]
         tabs.append(f'<a href="#s-{escape(sec["id"])}">{escape(short)}</a>')
         items = "".join(_item_html(it) for it in sec["items"]) or "<p class='notice'>최근 24시간 내 수집된 기사가 없습니다.</p>"
-        body.append(f'<section id="s-{escape(sec["id"])}"><h2 class="sec">{escape(sec["name"])}'
+        body.append(f'<section id="s-{escape(sec["id"])}" class="card"><h2 class="sec">{escape(sec["name"])}'
                     f'<small>{len(sec["items"])}건</small></h2>{items}</section>')
     market = _market_html(briefing)
     if market:
         tabs.append('<a href="#market">증시 영향</a>')
-    if nav:
-        tabs.append(nav)
+    archive_btn = nav
+    all_items = [it for sec in briefing.sections for it in sec["items"]]
+    n_issues = len(all_items)
+    n_outlets = len({l["name"] for it in all_items for l in it.links})
+    n_secs = len(briefing.sections)
     notice_html = f'<p class="notice">{escape(notice)}</p>' if notice else ""
     head_extra = (FONTS + app_head(app_base)) if app_base is not None else ""
     return f"""<!DOCTYPE html>
@@ -185,17 +215,21 @@ def build_html(date_label: str, briefing: Briefing, notice: str = "", nav: str =
 <meta name="description" content="세계 주요 뉴스와 경제인 동향, 증시 영향을 매일 아침 정리합니다.">
 <style>{CSS}</style>{head_extra}</head>
 <body><div class="wrap">
-<header class="mast">
-<div class="kicker">Global Fact Briefing</div>
-<h1>글로벌 팩트 브리핑</h1>
-<div class="meta"><span>{escape(date_label)}</span>{_byline(briefing)}</div>
+<header class="hero card">
+<div class="topline"><span class="brand"><b>F</b>팩트브리핑</span>{archive_btn}</div>
+<div class="date">{escape(date_label)}</div>
+<h1>오늘 세계에서<br>일어난 일</h1>
+<div class="stats"><div class="stat"><strong>{n_issues}</strong><span>정리한 이슈</span></div>
+<div class="stat"><strong>{n_outlets}</strong><span>참고한 언론</span></div>
+<div class="stat"><strong>{n_secs}</strong><span>국가·분야</span></div></div>
+<div class="meta">{_byline(briefing)}</div>
 </header>
 <nav class="tabs">{''.join(tabs)}</nav>
 {notice_html}
 {''.join(body)}
 {market}
 <footer>{escape(FOOTER)}</footer>
-</div></body></html>"""
+</div>{SPY}</body></html>"""
 
 
 def build_text(date_label: str, briefing: Briefing) -> str:
@@ -241,10 +275,10 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing
 
     # 2) 오늘 페이지 + 보관본
     (docs_dir / "index.html").write_text(
-        build_html(date_label, briefing, notice, nav='<a href="archive/">지난 브리핑</a>', app_base=""),
+        build_html(date_label, briefing, notice, nav='<a class="pillbtn" href="archive/">지난 브리핑</a>', app_base=""),
         encoding="utf-8")
     (archive / f"{date_key}.html").write_text(
-        build_html(date_label, briefing, notice, nav='<a href="./">지난 브리핑</a><a href="../">오늘</a>', app_base="../"),
+        build_html(date_label, briefing, notice, nav='<a class="pillbtn" href="../">오늘 브리핑</a>', app_base="../"),
         encoding="utf-8")
 
     # 3) 보관 목록 페이지
@@ -254,7 +288,8 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing
         f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">'
         f'<meta name="viewport" content="width=device-width, initial-scale=1">'
         f'<title>지난 브리핑</title><style>{CSS}</style>{FONTS}{app_head("../")}</head><body><div class="wrap">'
-        f'<header class="mast"><div class="kicker">Archive</div><h1>지난 브리핑</h1></header>'
-        f'<nav class="tabs"><a href="../">오늘의 브리핑</a></nav><div class="archive"><ul>{links}</ul></div></div></body></html>',
+        f'<header class="hero card"><div class="topline"><span class="brand"><b>F</b>팩트브리핑</span>'
+        f'<a class="pillbtn" href="../">오늘 브리핑</a></div><h1>지난 브리핑</h1></header>'
+        f'<div class="archive card"><ul>{links}</ul></div></div></body></html>',
         encoding="utf-8")
     return docs_dir / "index.html"
