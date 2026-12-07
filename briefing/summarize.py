@@ -167,6 +167,7 @@ class Briefing:
     summarized_at: str = ""       # 언제 요약했는지 (한국 시간)
     market_overview: str = ""
     market_items: list[MarketItem] = field(default_factory=list)
+    tokens: dict = field(default_factory=dict)   # {"in": 입력 토큰, "out": 출력 토큰, "estimated": 추정치인지}
 
 
 # ---------------------------------------------------------------------------

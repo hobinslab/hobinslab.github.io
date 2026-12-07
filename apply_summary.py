@@ -26,9 +26,14 @@ def main() -> None:
     data = json.loads(Path(summary_path).read_text(encoding="utf-8"))
     briefing = parse_result(data, sections, numbered)
     briefing.model = data.get("model", "claude")  # 요약한 AI 모델 이름
+    # Claude 구독은 실제 토큰 수를 알 수 없어서 글자 수로 대략 계산합니다 (한글 약 1.3자 = 1토큰).
+    prompt_file = Path(inputs_path).with_suffix(".prompt.txt")
+    in_chars = len(prompt_file.read_text(encoding="utf-8")) if prompt_file.exists() else 0
+    out_chars = len(json.dumps(data, ensure_ascii=False))
+    briefing.tokens = {"in": round(in_chars / 1.3), "out": round(out_chars / 1.3), "estimated": True}
     if not any(s["items"] for s in briefing.sections):
         raise SystemExit("요약 결과가 비어 있어요. 기사 번호(source_ids)를 확인해 주세요.")
-    page = save_site(ROOT / "docs", date_key, date_label, briefing, "")
+    page = save_site(ROOT / "docs", date_key, date_label, briefing, "", cfg.get("claude_limits"))
     print(f"반영 완료: {page}")
 
 

@@ -88,6 +88,11 @@ h2.sec+.item{border-top:none}
 .mrow p{margin:0 0 4px;font-size:15px}
 .mrow .sectors{font-size:12.5px;color:var(--muted)}
 .disclaimer{font-size:12px;color:var(--muted);margin:12px 0 0}
+.usage{font-size:13px}
+.usage h2.sec{font-size:16px}
+.urow{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.urow span:first-child{color:var(--muted);font-weight:600;flex:none}
+.urow span:last-child{text-align:right;color:var(--sub)}
 footer{padding:8px 8px 0;font-size:12px;color:var(--muted);line-height:1.7}
 .archive ul{padding:0;margin:0}
 .archive li{list-style:none;border-top:1px solid var(--line)}
@@ -170,6 +175,44 @@ def _market_html(briefing: Briefing) -> str:
             '</section>')
 
 
+def _usage_html(briefing: Briefing, docs_dir: Path | None, date_key: str, limits: dict | None) -> str:
+    """사이트 맨 아래 'AI 사용 기록' 카드: 오늘 토큰, 이번 달 합계, Claude 한도."""
+    rows = []
+    t = briefing.tokens or {}
+    if briefing.ai_used and t:
+        approx = "약 " if t.get("estimated") else ""
+        note = " (추정)" if t.get("estimated") else ""
+        rows.append(("오늘", f"{escape(_model_label(briefing.model))} · 입력 {approx}{t.get('in', 0):,} / "
+                             f"출력 {approx}{t.get('out', 0):,} 토큰{note}"))
+    elif not briefing.ai_used:
+        rows.append(("오늘", "아직 AI 요약 전"))
+    if docs_dir is not None and date_key:
+        month = date_key[:7]
+        stat = {"gemini": [0, 0], "claude": [0, 0]}
+        for f in sorted((docs_dir / "data").glob(f"{month}-*.json")):
+            try:
+                d = json.loads(f.read_text(encoding="utf-8"))
+            except (ValueError, OSError):
+                continue
+            if not d.get("ai_used"):
+                continue
+            k = "gemini" if str(d.get("model", "")).lower().startswith("gemini") else "claude"
+            tk = d.get("tokens") or {}
+            stat[k][0] += 1
+            stat[k][1] += int(tk.get("in", 0)) + int(tk.get("out", 0))
+        rows.append(("이번 달", f"Gemini {stat['gemini'][0]}회 · {stat['gemini'][1]:,} 토큰 / "
+                               f"Claude {stat['claude'][0]}회 · 약 {stat['claude'][1]:,} 토큰"))
+    if limits:
+        per = int(limits.get("max_articles_per_section", 12))
+        cap = int(limits.get("max_prompt_chars", 30000))
+        rows.append(("Claude 한도", f"하루 최대 1번 (07:40, Gemini 실패한 날만) · 나라별 기사 {per}개 · "
+                                   f"입력 최대 {cap:,}자 (약 {round(cap / 1.3):,} 토큰)"))
+    if not rows:
+        return ""
+    body = "".join(f'<div class="urow"><span>{a}</span><span>{b}</span></div>' for a, b in rows)
+    return f'<section id="usage" class="usage card"><h2 class="sec">AI 사용 기록</h2>{body}</section>'
+
+
 FOOTER = ("각 항목은 여러 언론의 공개된 기사 제목과 요약문을 바탕으로 정리했으며, 기사 원문을 싣지 않습니다. "
           "요약에는 오류가 있을 수 있으니 중요한 내용은 출처 링크의 원문을 확인해 주세요. "
           "'N개 언론'은 서로 다른 언론사 N곳이 같은 사건을 보도했다는 뜻입니다.")
@@ -186,7 +229,7 @@ def app_head(base: str) -> str:
 
 
 def build_html(date_label: str, briefing: Briefing, notice: str = "", nav: str = "",
-               app_base: str | None = None) -> str:
+               app_base: str | None = None, usage_html: str = "") -> str:
     tabs = ['<a href="#top">핵심</a>'] if briefing.top3 else []
     body = [_top3_html(briefing.top3)]
     for sec in briefing.sections:
@@ -225,6 +268,7 @@ def build_html(date_label: str, briefing: Briefing, notice: str = "", nav: str =
 {notice_html}
 {''.join(body)}
 {market}
+{usage_html}
 <footer>{escape(FOOTER)}</footer>
 </div>{SPY}</body></html>"""
 
@@ -250,7 +294,8 @@ def build_text(date_label: str, briefing: Briefing) -> str:
     return "\n".join(out)
 
 
-def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing, notice: str = "") -> Path:
+def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing, notice: str = "",
+              limits: dict | None = None) -> Path:
     archive = docs_dir / "archive"
     data = docs_dir / "data"
     archive.mkdir(parents=True, exist_ok=True)
@@ -262,6 +307,7 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing
         "ai_used": briefing.ai_used,
         "model": briefing.model,
         "summarized_at": briefing.summarized_at,
+        "tokens": briefing.tokens,
         "market_impact": {"overview": briefing.market_overview,
                           "items": [asdict(m) for m in briefing.market_items]},
         "top3": [asdict(i) for i in briefing.top3],
@@ -271,11 +317,12 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing
     (data / f"{date_key}.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # 2) 오늘 페이지 + 보관본
+    usage = _usage_html(briefing, docs_dir, date_key, limits)
     (docs_dir / "index.html").write_text(
-        build_html(date_label, briefing, notice, nav='<a class="pillbtn" href="archive/">지난 브리핑</a>', app_base=""),
+        build_html(date_label, briefing, notice, nav='<a class="pillbtn" href="archive/">지난 브리핑</a>', app_base="", usage_html=usage),
         encoding="utf-8")
     (archive / f"{date_key}.html").write_text(
-        build_html(date_label, briefing, notice, nav='<a class="pillbtn" href="../">오늘 브리핑</a>', app_base="../"),
+        build_html(date_label, briefing, notice, nav='<a class="pillbtn" href="../">오늘 브리핑</a>', app_base="../", usage_html=usage),
         encoding="utf-8")
 
     # 3) 보관 목록 페이지

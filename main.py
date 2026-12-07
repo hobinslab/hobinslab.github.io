@@ -106,6 +106,7 @@ def main() -> None:
     print()
     briefing = make_briefing(raw_sections, llm_cfg, usage, use_llm)
     if briefing.ai_used:
+        briefing.tokens = {"in": usage.input_tokens, "out": usage.output_tokens, "estimated": False}
         notice = ""
     elif mode in ("claude", "auto"):
         notice = "AI 요약을 준비하고 있어요. 잠시 뒤 요약본으로 바뀝니다. 그동안은 원문 제목과 링크를 보여 드려요."
@@ -124,7 +125,7 @@ def main() -> None:
     if keep_old:
         print("\n🌐 이번 AI 요약은 실패했지만, 오늘 이미 올라간 요약본이 있어서 그대로 둡니다.")
     else:
-        page = save_site(ROOT / "docs", date_key, date_label, briefing, notice)
+        page = save_site(ROOT / "docs", date_key, date_label, briefing, notice, cfg.get("claude_limits"))
         print(f"\n🌐 웹페이지 저장 완료: {page}")
 
     if briefing.ai_used:
