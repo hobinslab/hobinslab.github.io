@@ -74,7 +74,7 @@ def build_html(date_label: str, sections: list[dict], notice: str = "", nav: str
 <p class="date">{escape(date_label)} · 여러 언론 보도를 바탕으로 사실 중심으로 정리했습니다</p>
 {nav}{notice_html}
 {''.join(body)}
-<footer>각 항목은 원문 기사의 제목과 공개 소개문을 바탕으로 AI가 요약한 것이며, 원문 전문을 싣지 않습니다.
+<footer>각 항목은 원문 기사의 제목과 공개 소개문을 바탕으로 정리한 것이며, 원문 전문을 싣지 않습니다.
 정확한 내용은 출처 링크의 원문을 확인해 주세요. '복수 출처'는 서로 다른 언론사 2곳 이상이 같은 사건을 보도했다는 뜻입니다.</footer>
 </body></html>"""
 
