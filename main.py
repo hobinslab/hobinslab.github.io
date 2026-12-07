@@ -51,7 +51,10 @@ def main() -> None:
     weekday = "월화수목금토일"[local_now.weekday()]
     date_label = local_now.strftime(f"%Y년 %m월 %d일 ({weekday})")
 
-    use_llm = not args.no_llm
+    mode = cfg.get("summary_mode", "auto")
+    use_llm = not args.no_llm and mode in ("auto", "gemini")
+    if mode == "claude":
+        print("ℹ️  요약 모드가 'claude' 라서 수집만 하고, 요약은 Claude가 이어서 합니다.")
     if use_llm and not api_key_present(llm_cfg):
         print("⚠️  AI API 키(GEMINI_API_KEY)가 없어서 AI 요약 없이 제목만 정리합니다.")
         use_llm = False
@@ -84,7 +87,12 @@ def main() -> None:
     # ---- 2) 전체를 한 번에 AI 요약 ----
     print()
     briefing = make_briefing(raw_sections, llm_cfg, usage, use_llm)
-    notice = "" if briefing.ai_used else "오늘은 AI 요약 없이 각국 언론의 원문 제목·소개문과 링크를 모아 보여 줍니다."
+    if briefing.ai_used:
+        notice = ""
+    elif mode in ("claude", "auto"):
+        notice = "AI 요약을 준비하고 있어요. 잠시 뒤 요약본으로 바뀝니다. 그동안은 원문 제목과 링크를 보여 드려요."
+    else:
+        notice = "오늘은 AI 요약 없이 각국 언론의 원문 제목·소개문과 링크를 모아 보여 줍니다."
 
     # ---- 3) 웹페이지 저장 ----
     page = save_site(ROOT / "docs", date_key, date_label, briefing, notice)
