@@ -10,6 +10,8 @@ settings:
   max_items_per_feed: 15        # 피드 하나에서 최대 몇 개까지 가져올지
   max_items_per_section: 18     # 국가(섹션) 하나당 AI에게 보낼 최대 기사 수
   snippet_max_chars: 300        # 기사 요약문을 몇 글자까지만 AI에 보낼지 (비용 절감)
+  fetch_article_summary: true   # 기사 페이지에서 언론사가 공개한 요약문(설명 문구)을 더 읽어 올지
+  article_summary_max_chars: 400
   max_per_outlet: 3             # 한 섹션에서 같은 언론사 기사는 최대 몇 개까지 (도배 방지)
   title_similarity: 0.85        # 제목이 이 정도 이상 비슷하면 같은 기사로 보고 합침 (0~1)
   exclude_keywords:             # 제목에 이 단어가 있으면 뉴스가 아니라고 보고 뺌
@@ -21,9 +23,10 @@ settings:
 
 # =====================================================================
 #  요약 모드 (이 한 줄만 바꾸면 됩니다)
-#   "claude" : 매일 아침 Claude가 직접 요약 (구독 사용량 사용, API 키 불필요)  ← 지금 기본
-#   "auto"   : 제미나이 무료 API로 먼저 요약하고, 실패한 날만 Claude가 대신 요약
-#   "gemini" : 제미나이만 사용 (실패한 날은 제목 모음)
+#   "claude"     : 매일 07:40 Claude가 직접 요약 (Claude 구독 사용량, 추가 요금 없음)  ← 지금 기본
+#   "claude_api" : Claude API로 요약 (유료, 한 달 수천 원 이하. ANTHROPIC_API_KEY 필요)
+#   "auto"       : 제미나이 무료 API로 먼저 요약하고, 실패한 날만 Claude 구독으로 대신 요약
+#   "gemini"     : 제미나이 무료 API만 사용 (실패한 날은 제목 모음)
 # =====================================================================
 summary_mode: "claude"
 
@@ -34,7 +37,7 @@ llm:
   #  - gemini-3.5-flash-lite : 조금 가벼움, 무료는 하루 500회 정도
   gemini_models: ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
   retry_waits_sec: [20, 60]     # 서버가 바쁠 때 다시 시도하기 전 기다리는 시간(초)
-  claude_model: "claude-haiku-5-5"
+  claude_model: "claude-haiku-5-5"    # claude_api 모드에서 쓸 모델 (가볍고 저렴)
   effort: "low"                 # (클로드 전용) 생각 깊이
   max_tokens: 16000             # 답변 최대 길이 (안전장치)
   max_issues_per_section: 6     # 섹션당 이슈(묶음) 최대 개수

@@ -52,11 +52,15 @@ def main() -> None:
     date_label = local_now.strftime(f"%Y년 %m월 %d일 ({weekday})")
 
     mode = cfg.get("summary_mode", "auto")
-    use_llm = not args.no_llm and mode in ("auto", "gemini")
+    if mode == "claude_api":
+        llm_cfg = dict(llm_cfg, provider="claude")   # 유료 Claude API 로 바로 요약
+    elif mode in ("auto", "gemini"):
+        llm_cfg = dict(llm_cfg, provider="gemini")
+    use_llm = not args.no_llm and mode in ("auto", "gemini", "claude_api")
     if mode == "claude":
         print("ℹ️  요약 모드가 'claude' 라서 수집만 하고, 요약은 Claude가 이어서 합니다.")
     if use_llm and not api_key_present(llm_cfg):
-        print("⚠️  AI API 키(GEMINI_API_KEY)가 없어서 AI 요약 없이 제목만 정리합니다.")
+        print("⚠️  AI API 키(GEMINI_API_KEY 또는 ANTHROPIC_API_KEY)가 없어서 AI 요약 없이 제목만 정리합니다.")
         use_llm = False
 
     usage = Usage()

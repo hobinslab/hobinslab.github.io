@@ -1,20 +1,61 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>지난 브리핑</title><style>
-body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-     max-width:760px;margin:0 auto;padding:24px 16px;color:#1f2328;background:#fff;line-height:1.6}
-h1{font-size:24px;margin:0 0 4px} .date{color:#656d76;margin:0 0 20px}
-h2{font-size:19px;border-bottom:2px solid #1f2328;padding-bottom:6px;margin:32px 0 12px}
-.item{margin:0 0 18px} .item h3{font-size:16px;margin:0 0 4px}
-.item p{margin:0 0 6px} .tag{color:#0969da;font-size:13px;font-weight:600}
-.badge{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:middle}
-.multi{background:#dafbe1;color:#116329} .single{background:#f6f8fa;color:#656d76}
-.links{font-size:13px;color:#656d76} .links a{color:#0969da;text-decoration:none;margin-right:8px}
-.notice{background:#fff8c5;padding:10px 14px;border-radius:6px;font-size:14px}
-footer{margin-top:40px;font-size:12px;color:#656d76;border-top:1px solid #d0d7de;padding-top:12px}
-nav a{font-size:14px;color:#0969da}
-.top3{background:#f0f6ff;border:1px solid #c8dcff;border-radius:10px;padding:14px 18px;margin:8px 0 8px}
-.top3 h2{border:none;margin:0 0 8px;padding:0;font-size:17px}
-.top3 ol{margin:0;padding-left:20px} .top3 li{margin:0 0 8px;font-weight:600}
-.top3 .links{font-weight:400}
-.item ul{margin:4px 0 6px;padding-left:18px} .item li{margin:0 0 2px}
-details summary{cursor:pointer;color:#656d76;font-size:13px}
-</style><link rel="manifest" href="../manifest.webmanifest"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><meta name="theme-color" content="#0b3d91"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="팩트브리핑"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("../sw.js");</script></head><body><h1>지난 브리핑</h1><nav><a href="../">← 오늘의 브리핑</a></nav><ul><li><a href="2026-12-08.html">2026-12-08</a></li></ul></body></html>
+:root{--paper:#faf9f6;--ink:#15171c;--sub:#4a4f5a;--muted:#8a8f99;--rule:#e4e2dc;--accent:#1f3c88;
+      --up:#0b7a4b;--upbg:#e6f4ec;--down:#b42318;--downbg:#fdecea;--mixbg:#efeee9;--card:#ffffff}
+@media (prefers-color-scheme:dark){:root{--paper:#121316;--ink:#ececee;--sub:#b5b8bf;--muted:#7d828c;--rule:#2a2c31;
+      --accent:#8fb0ff;--up:#5cd69a;--upbg:#14281e;--down:#ff8a7a;--downbg:#2c1715;--mixbg:#24252a;--card:#1a1b1f}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+     font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+     line-height:1.7;letter-spacing:-0.01em;word-break:keep-all}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px 64px}
+.serif{font-family:"Noto Serif KR","Nanum Myeongjo",serif}
+header.mast{padding:36px 0 18px;border-bottom:3px double var(--ink)}
+.kicker{font-size:11px;letter-spacing:.22em;color:var(--muted);font-weight:600;text-transform:uppercase}
+h1{font-family:"Noto Serif KR",serif;font-weight:900;font-size:40px;line-height:1.15;margin:6px 0 10px;letter-spacing:-0.03em}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--sub)}
+.meta span+span:before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:var(--muted);
+     margin:0 10px 3px 0;vertical-align:middle}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule);
+     display:flex;gap:4px;overflow-x:auto;padding:10px 0;margin:0 0 8px;scrollbar-width:none}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs a{flex:none;text-decoration:none;font-size:14px;color:var(--sub);padding:5px 12px;border-radius:999px}
+nav.tabs a:hover{background:var(--mixbg);color:var(--ink)}
+.notice{font-size:14px;color:var(--sub);background:var(--mixbg);padding:12px 14px;border-radius:8px;margin:16px 0}
+section{scroll-margin-top:56px}
+h2.sec{display:flex;align-items:baseline;justify-content:space-between;font-family:"Noto Serif KR",serif;
+     font-size:24px;font-weight:800;margin:44px 0 6px;padding-bottom:10px;border-bottom:1px solid var(--ink)}
+h2.sec small{font-family:inherit;font-size:12px;font-weight:500;color:var(--muted);letter-spacing:.08em}
+.top{margin:28px 0 8px}
+.top ol{list-style:none;margin:0;padding:0;counter-reset:t}
+.top li{counter-increment:t;display:grid;grid-template-columns:44px 1fr;gap:0 8px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.top li:before{content:"0" counter(t);font-family:"Noto Serif KR",serif;font-size:26px;font-weight:900;color:var(--accent);line-height:1.2}
+.top p{margin:0;font-size:17px;font-weight:600;line-height:1.6}
+.item{padding:22px 0;border-bottom:1px solid var(--rule)}
+.item:last-child{border-bottom:none}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);margin-bottom:4px;letter-spacing:.02em}
+.item h3{font-family:"Noto Serif KR",serif;font-size:20px;font-weight:800;line-height:1.45;margin:0 0 10px;letter-spacing:-0.02em}
+.item ul{list-style:none;margin:0 0 12px;padding:0}
+.item li{position:relative;padding-left:14px;margin:0 0 6px;color:var(--sub);font-size:15.5px}
+.item li:before{content:"";position:absolute;left:0;top:.8em;width:5px;height:1px;background:var(--muted)}
+.item p.lead{margin:0 0 12px;color:var(--sub);font-size:15.5px}
+.src{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:12.5px;color:var(--muted)}
+.src a{text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a:hover{color:var(--ink);border-color:var(--ink)}
+.count{font-weight:600;color:var(--sub)}
+.market{margin-top:8px}
+.market .ov{font-size:17px;font-weight:600;line-height:1.65;margin:18px 0 6px}
+.mrow{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.pill{align-self:start;text-align:center;font-size:12px;font-weight:700;padding:3px 0;border-radius:6px;background:var(--mixbg);color:var(--sub)}
+.pill.up{background:var(--upbg);color:var(--up)} .pill.down{background:var(--downbg);color:var(--down)}
+.mrow p{margin:0 0 4px;font-size:15.5px}
+.mrow .sectors{font-size:13px;color:var(--muted)}
+.disclaimer{font-size:12px;color:var(--muted);margin:14px 0 0}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:12px;color:var(--muted);line-height:1.7}
+footer a{color:var(--sub)}
+.archive li{padding:12px 0;border-bottom:1px solid var(--rule);list-style:none}
+.archive ul{padding:0}
+.archive a{text-decoration:none;font-size:16px}
+@media (max-width:520px){h1{font-size:32px}.item h3{font-size:18px}.top p{font-size:16px}}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;800;900&display=swap"><link rel="manifest" href="../manifest.webmanifest"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><meta name="theme-color" content="#0b3d91"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="팩트브리핑"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("../sw.js");</script></head><body><div class="wrap"><header class="mast"><div class="kicker">Archive</div><h1>지난 브리핑</h1></header><nav class="tabs"><a href="../">오늘의 브리핑</a></nav><div class="archive"><ul><li><a href="2026-12-08.html">2026-12-08</a></li></ul></div></div></body></html>

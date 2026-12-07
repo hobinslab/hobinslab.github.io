@@ -25,7 +25,7 @@ def main() -> None:
     _, numbered = build_prompt(sections, cfg["llm"])
     data = json.loads(Path(summary_path).read_text(encoding="utf-8"))
     briefing = parse_result(data, sections, numbered)
-    briefing.model = data.get("model", "claude")
+    briefing.model = data.get("model", "claude")  # 요약한 AI 모델 이름
     if not any(s["items"] for s in briefing.sections):
         raise SystemExit("요약 결과가 비어 있어요. 기사 번호(source_ids)를 확인해 주세요.")
     page = save_site(ROOT / "docs", date_key, date_label, briefing, "")

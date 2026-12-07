@@ -218,13 +218,56 @@ def rank_and_cut(articles: list[Article], limit: int, max_per_outlet: int = 99) 
     return picked
 
 
+META_DESC = re.compile(
+    r'<meta[^>]+(?:property|name)=["\'](?:og:description|description|twitter:description)["\'][^>]*>', re.I)
+META_CONTENT = re.compile(r'content=["\']([^"\']+)["\']', re.I)
+
+
+def fetch_article_summary(url: str, max_chars: int) -> str:
+    """기사 페이지에서 언론사가 직접 공개한 요약 문구(og:description)를 읽어 옵니다.
+    기사 본문을 저장하지 않고, AI가 내용을 더 잘 이해하도록 입력에만 씁니다."""
+    import urllib.request
+    if "news.google.com" in url:
+        return ""  # Google News 링크는 중간 페이지라 읽을 수 없음
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            if "html" not in resp.headers.get("Content-Type", ""):
+                return ""
+            page = resp.read(300_000).decode(resp.headers.get_content_charset() or "utf-8", "ignore")
+    except Exception:
+        return ""
+    best = ""
+    for tag in META_DESC.findall(page):
+        m = META_CONTENT.search(tag)
+        if m:
+            text = clean_text(m.group(1), max_chars)
+            if len(text) > len(best):
+                best = text
+    return best
+
+
+def enrich(articles: list[Article], settings: dict) -> int:
+    if not settings.get("fetch_article_summary"):
+        return 0
+    n = 0
+    for a in articles:
+        desc = fetch_article_summary(a.sources[0].url, settings.get("article_summary_max_chars", 400))
+        if desc and desc not in a.snippet and len(desc) > 40:
+            a.snippet = clean_text(f"{desc} {a.snippet}".strip(), settings.get("article_summary_max_chars", 400) + 200)
+            n += 1
+    return n
+
+
 def collect_section(feeds: list[dict], settings: dict, now: datetime, log=print) -> list[Article]:
     all_articles: list[Article] = []
     for feed in feeds:
         all_articles.extend(fetch_feed(feed, settings, now, log))
     unique = deduplicate(all_articles, settings["title_similarity"])
-    log(f"   → 중복 정리 후 {len(unique)}건")
-    return rank_and_cut(unique, settings["max_items_per_section"], settings.get("max_per_outlet", 99))
+    picked = rank_and_cut(unique, settings["max_items_per_section"], settings.get("max_per_outlet", 99))
+    n = enrich(picked, settings)
+    log(f"   → 중복 정리 후 {len(unique)}건 중 {len(picked)}건 선택 (기사 요약문 추가 {n}건)")
+    return picked
 
 
 def google_news_search_url(query: str) -> str:

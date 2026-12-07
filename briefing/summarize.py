@@ -23,20 +23,27 @@ from dataclasses import dataclass, field
 
 from .collect import Article
 
-SYSTEM_PROMPT = """당신은 한국 독자를 위한 국제 뉴스 브리핑 편집장입니다. 여러 나라 언론의 헤드라인과 짧은 소개문을 받아, 바쁜 사람이 1분 안에 오늘 세계에서 무슨 일이 있었는지 파악할 수 있는 한국어 브리핑을 만듭니다.
+SYSTEM_PROMPT = """당신은 한국 독자를 위한 국제 뉴스·경제 브리핑 편집장입니다. 여러 나라 언론의 기사 제목, 소개문, 같은 사건을 다룬 다른 언론의 보도 제목을 받아, 바쁜 사람이 한 번 읽으면 오늘 세계에서 무슨 일이 있었고 시장에 어떤 의미인지 머리에 들어오는 한국어 브리핑을 만듭니다.
 
 작성 원칙:
-1. 기사 목록을 나열하지 말고 '이슈' 단위로 묶으세요. 같은 사건을 다룬 기사는 언론사가 달라도 하나의 이슈로 합칩니다.
-2. 이슈마다 핵심 사실을 정확히 3줄로 씁니다. 1줄 = 무슨 일이 있었나(누가, 무엇을). 2줄 = 구체적 수치, 날짜, 발언 등 핵심 디테일. 3줄 = 배경이나 앞으로의 일정 등 맥락(입력에 있는 사실만).
-3. 각 줄은 한 문장, 60자 안팎으로 짧고 명확하게 씁니다. "~했다"체를 씁니다.
-4. 확인 가능한 사실만 씁니다. 논평, 감정적 표현, 추측, 평가는 빼고, 주장은 "OO는 ~라고 밝혔다"처럼 누구의 주장인지 밝힙니다.
-5. 입력에 없는 내용은 절대 추가하지 마세요. 배경지식으로 빈칸을 채우지 않습니다.
-6. 외국어 기사는 자연스러운 한국어로 옮기고, 고유명사는 널리 쓰이는 한국어 표기를 씁니다.
-7. 중요도 순으로 정렬합니다. 여러 언론이 보도한 사건, 사회·경제적 영향이 큰 사건이 먼저입니다. 연예, 가십, 광고성, 단순 사건사고(작은 지진, 교통사고 등)는 빼세요.
-8. 이슈 제목은 핵심을 담은 짧은 한 줄(25자 안팎)로 씁니다. 낚시성 표현은 금지입니다.
-9. 맨 위 '오늘의 3줄'은 모든 섹션을 통틀어 가장 중요한 사건 3개를 각각 한 문장으로 씁니다.
-10. 모든 항목에 근거가 된 기사 번호를 source_ids에 빠짐없이 적습니다.
-11. '경제인 & 기업 동향' 섹션(section_id: people)은 사람·기업 단위로 정리합니다. 이슈 제목은 "인물/기업명: 핵심 행보" 형식으로 쓰고(예: "젠슨 황: 美 의회 청문회 출석"), 같은 인물의 기사는 한 이슈로 묶습니다. 발언은 누가 어디서 무엇이라고 했는지 사실대로 씁니다. 이 섹션은 이슈를 최대 10개까지 쓸 수 있습니다."""
+1. 모든 글은 한국어로 씁니다. 영어·일본어 등 외국어 기사는 내용을 자연스러운 한국어로 번역해서 씁니다. 원문 제목을 그대로 옮기지 마세요. 고유명사는 널리 쓰이는 한국어 표기를 씁니다.
+2. 기사 목록을 나열하지 말고 '이슈' 단위로 묶으세요. 같은 사건을 다룬 기사는 언론사가 달라도 하나의 이슈로 합치고, 여러 보도에 흩어진 사실을 모아 하나의 이야기로 정리합니다.
+3. 이슈마다 3줄(points)로 설명합니다. 제목을 다시 쓰는 느낌이 아니라, 기사를 안 읽은 사람에게 내용을 설명해 주는 완결된 문장이어야 합니다.
+   - 1줄: 무슨 일이 있었는지 (누가, 언제, 무엇을, 왜)
+   - 2줄: 핵심 디테일 (수치, 금액, 날짜, 누가 무엇이라고 말했는지)
+   - 3줄: 배경과 앞으로의 일정·쟁점
+   각 줄은 한두 문장, 80자 안팎. "~했다"체.
+4. 확인 가능한 사실만 씁니다. 언론의 논평, 감정적 표현, 추측은 빼고, 주장은 "OO는 ~라고 밝혔다"처럼 출처를 밝힙니다.
+5. 입력에 없는 사실을 지어내지 마세요. 단, 독자가 이해하도록 직함·국가·회사의 업종 같은 널리 알려진 기본 정보는 덧붙여도 됩니다.
+6. 중요도 순으로 정렬합니다. 여러 언론이 보도한 사건, 정치·경제·안보에 영향이 큰 사건이 먼저입니다. 연예, 가십, 광고성, 단순 사건사고는 빼세요.
+7. 이슈 제목은 핵심을 담은 짧은 한 줄(25자 안팎). 낚시성 표현 금지.
+8. 맨 위 '오늘의 3줄'(top3)은 모든 섹션을 통틀어 가장 중요한 사건 3개를 각각 한 문장으로 설명합니다.
+9. 모든 항목에 근거가 된 기사 번호를 source_ids에 빠짐없이 적습니다.
+10. '경제인 & 기업 동향' 섹션(section_id: people)은 사람·기업 단위로 정리합니다. 제목은 "인물/기업명: 핵심 행보" 형식(예: "젠슨 황: 美 상원 청문회 출석"), 같은 인물의 기사는 한 이슈로 묶고, 최대 10개까지 씁니다. 근거가 제목 한 줄뿐이면 2줄만 써도 됩니다.
+11. 마지막으로 market_impact(증시 영향)를 씁니다. 이것만은 사실 요약이 아니라 분석입니다.
+   - overview: 오늘 뉴스가 한국·미국·일본 주식시장에 줄 수 있는 영향을 2~3문장으로 종합
+   - items: 시장에 영향이 큰 뉴스 3~6개. text 에는 "어떤 뉴스 → 어떤 업종/종목에 왜 영향" 을 한두 문장으로, direction 은 "상승 요인"/"하락 요인"/"혼재" 중 하나, sectors 에는 관련 업종이나 대표 종목
+   - 단정하지 말고 "~할 수 있다", "~요인이 될 수 있다"처럼 가능성으로 씁니다. 특정 종목 매수·매도 권유는 하지 않습니다."""
 
 
 def output_schema(section_ids: list[str]) -> dict:
@@ -63,6 +70,26 @@ def output_schema(section_ids: list[str]) -> dict:
                     "required": ["text", "source_ids"],
                 },
             },
+            "market_impact": {
+                "type": "object",
+                "properties": {
+                    "overview": {"type": "string"},
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "text": {"type": "string"},
+                                "direction": {"type": "string", "enum": ["상승 요인", "하락 요인", "혼재"]},
+                                "sectors": {"type": "string"},
+                                "source_ids": {"type": "array", "items": {"type": "integer"}},
+                            },
+                            "required": ["text", "direction", "sectors", "source_ids"],
+                        },
+                    },
+                },
+                "required": ["overview", "items"],
+            },
             "sections": {
                 "type": "array",
                 "items": {
@@ -75,7 +102,7 @@ def output_schema(section_ids: list[str]) -> dict:
                 },
             },
         },
-        "required": ["top3", "sections"],
+        "required": ["top3", "sections", "market_impact"],
     }
 
 
@@ -124,11 +151,22 @@ class SummaryItem:
 
 
 @dataclass
+class MarketItem:
+    text: str
+    direction: str
+    sectors: str
+    links: list[dict] = field(default_factory=list)
+
+
+@dataclass
 class Briefing:
     top3: list[SummaryItem]
     sections: list[dict]          # [{"id", "name", "items": [SummaryItem]}]
     ai_used: bool
-    model: str = ""
+    model: str = ""               # 누가(어떤 AI 모델로) 요약했는지
+    summarized_at: str = ""       # 언제 요약했는지 (한국 시간)
+    market_overview: str = ""
+    market_items: list[MarketItem] = field(default_factory=list)
 
 
 # ---------------------------------------------------------------------------
@@ -190,7 +228,21 @@ def parse_result(data: dict, sections: list[dict], numbered: list[Article]) -> B
             points = [p.strip() for p in iss.get("points", []) if p and p.strip()][:3]
             items.append(SummaryItem(headline=iss.get("title", "").strip(), points=points, links=links, tag=tag))
         out_sections.append({"id": sec["id"], "name": sec["name"], "items": items})
-    return Briefing(top3=top3, sections=out_sections, ai_used=True)
+    mi = data.get("market_impact") or {}
+    market_items = []
+    for m in (mi.get("items") or [])[:6]:
+        links, _ = links_for(m.get("source_ids"), numbered, 3)
+        if m.get("text"):
+            market_items.append(MarketItem(text=m["text"], direction=m.get("direction", "혼재"),
+                                           sectors=m.get("sectors", ""), links=links))
+    return Briefing(top3=top3, sections=out_sections, ai_used=True, summarized_at=now_kst_label(),
+                    market_overview=(mi.get("overview") or "").strip(), market_items=market_items)
+
+
+def now_kst_label() -> str:
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("Asia/Seoul")).strftime("%m월 %d일 %H:%M")
 
 
 def headlines_only(sections: list[dict], per_section: int) -> Briefing:
@@ -221,7 +273,7 @@ def call_gemini(model: str, prompt: str, schema: dict, llm_cfg: dict, usage: Usa
     def ask(with_schema: bool):
         return client.models.generate_content(
             model=model,
-            contents=prompt if with_schema else prompt + "\n\n반드시 top3, sections 키를 가진 JSON 하나만 출력하세요.",
+            contents=prompt if with_schema else prompt + "\n\n반드시 top3, sections, market_impact 키를 가진 JSON 하나만 출력하세요.",
             config=types.GenerateContentConfig(
                 system_instruction=SYSTEM_PROMPT,
                 response_mime_type="application/json",
@@ -341,7 +393,8 @@ def save_inputs(folder, date_key: str, date_label: str, sections: list[dict], ll
     (folder / f"{date_key}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     prompt, _ = build_prompt(sections, llm_cfg)
     (folder / f"{date_key}.prompt.txt").write_text(
-        "[작성 규칙]\n" + SYSTEM_PROMPT + "\n\n[출력 형식] top3, sections 키를 가진 JSON\n\n" + prompt,
+        "[작성 규칙]\n" + SYSTEM_PROMPT + "\n\n[출력 형식] 아래 JSON 스키마를 따르는 JSON 하나. 맨 위에 \"model\" 키로 요약한 AI 모델 이름도 넣으세요.\n"
+        + json.dumps(output_schema([s["id"] for s in sections]), ensure_ascii=False) + "\n\n" + prompt,
         encoding="utf-8")
 
 
