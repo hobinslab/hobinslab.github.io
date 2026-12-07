@@ -11,6 +11,12 @@ settings:
   max_items_per_section: 15     # 국가(섹션) 하나당 AI에게 보낼 최대 기사 수
   snippet_max_chars: 300        # 기사 요약문을 몇 글자까지만 AI에 보낼지 (비용 절감)
   title_similarity: 0.85        # 제목이 이 정도 이상 비슷하면 같은 기사로 보고 합침 (0~1)
+  exclude_keywords:             # 제목에 이 단어가 있으면 뉴스가 아니라고 보고 뺌
+    - "[알림]"
+    - "[게시판]"
+    - "[인사]"
+    - "[부고]"
+    - "[포토]"
 
 llm:
   model: "claude-haiku-5-5"     # 가볍고 저렴한 Claude 모델

@@ -125,6 +125,8 @@ def fetch_feed(feed: dict, settings: dict, now: datetime, log=print) -> list[Art
             continue
 
         title, publisher = split_google_title(clean_text(entry.get("title", ""), 300), entry)
+        if any(k in title for k in settings.get("exclude_keywords", [])):
+            continue
         articles.append(
             Article(
                 title=title,
