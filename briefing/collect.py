@@ -122,6 +122,10 @@ def fetch_feed(feed: dict, settings: dict, now: datetime, log=print) -> list[Art
     """피드 하나를 읽어서 '최근 N시간' 기사만 Article 목록으로 돌려줍니다."""
     cutoff = now - timedelta(hours=settings["hours_window"])
     parsed = feedparser.parse(feed["url"], agent=USER_AGENT)
+    if parsed.bozo and not parsed.entries:
+        import time
+        time.sleep(3)  # 가끔 생기는 일시적 오류는 한 번 더 시도
+        parsed = feedparser.parse(feed["url"], agent=USER_AGENT)
 
     if parsed.bozo and not parsed.entries:
         log(f"   ⚠️  '{feed['name']}' 피드를 읽지 못했어요: {parsed.bozo_exception}")
