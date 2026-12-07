@@ -10,7 +10,7 @@
       "items": [
         {
           "headline": "[속보] LG엔솔 “사이버공격 받아 시스템 차단”···전세계 생산라인 올스톱",
-          "summary": "관련 보도: [사설]LG엔솔 글로벌 15개 공장 동시 셧다운… 해킹 안전지대 없다 (동아일보) / 배터리 셧다운 \"최악의 충격\"… 사이버 공격이 반도체 향한다면? (머니투데이) / LG 엔솔 이어 LG CNS ‘사이버 공격’ 의심 정황…주요 계열사도 비상 (한겨레) / LG CNS, VDI 환경 해킹 정황... 어떤 업무에 VDI 썼는지 관건 (보안뉴스)",
+          "summary": "관련 보도: LG CNS, VDI 환경 해킹 정황... 어떤 업무에 VDI 썼는지 관건 (보안뉴스) / [사설] LG엔솔 ‘글로벌 셧다운’…K제조업 보안 총력전 나서야 (서울경제) / 전 세계 생산라인까지 ‘셧다운’, LG엔솔에 무슨 일이? (네이버페이 머니스토리) / 배터리 셧다운 \"최악의 충격\"… 사이버 공격이 반도체 향한다면? (머니투데이)",
           "points": [],
           "links": [
             {
@@ -18,20 +18,20 @@
               "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01S3BZRk5xMkZCUGREZ2NTelphYUVMeXBvcjUzTmFncE1qT0Y0eFVWWEpJMi0tenB4YUthZExXUzVjV0c3ZndpOUhiRHowWWNvTkE4WkVUNnd4Z9IBX0FVX3lxTE9BT0FyMHhVLUtsTmJHMmlVYzR5dFFCRUdhbnRwQkJOX1pRRXc3SE0zZW92cTBMdGotcjJjUk5JT0pnbUlrd1JwSUdGR1BtTkcxZWhVTXpCSEp6cmxEV240?oc=5"
             },
             {
-              "name": "동아일보",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tWFNOTWlQNlRFcURLbXpMZWh3Y0paV3VoOEUwdkF4bUJMMDFrams5RlQxOHFnLUpfSW5JVWlwU3Q1MklKQTJnQ1cwZ0o4cFNDa3ppOGY5V2t5UzVFLU9xVnpKVkR5THY4bnBYTmFPRm9rNmJZSGfSAWZBVV95cUxPX01nUldwX2xmLUtuMzR5R0g4VlZDeWlNcFVwT0MzR3dnZXBhSlpqMktySG12dnU5c3l6a290WWFUZVJwVkpSZ055NHE0aHZULUFzVGxnakp4am1UYUNmT1pOWEZMVmc?oc=5"
+              "name": "보안뉴스",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BVEJKSVdJdnBwak9RSDVPRU5DcERXSDdLWkdIWDlXV3B6NVp1a00zeV9oZHN4VnN3XzkwV3ZYalBFblVQaTFJVmhzbG84UnNGam5OYml5UGdHTGF3R21iNERnYV94eHpENGlB?oc=5"
+            },
+            {
+              "name": "서울경제",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5MGJVdldmZTF2NWxUZ1ZEWXFhRW45cjVZaGdmeHM1Y0w5MGgwNl85N2VCV3lrWEladThUTlZsZ1Q1NDNqa0FtM1hnUWlERk3SAVNBVV95cUxNVm1JMmp6WFU4S0xBRlNGenJnNVVuMGd2S1ZvWk53QkRFWTJPR3NzSThJYVN6VFkzdWFHRVdRNEZiUzliS3NaMkNEdXI2TFVHdEZRdw?oc=5"
+            },
+            {
+              "name": "네이버페이 머니스토리",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53SmdXUVN0SHRNYUF6WDV5dThZWXVaa0ZjV0xQQ3VVMGZ6dVhBY0hpUTdCSjE5b2tVQVViWFR6RE1ETFJnbFYxdFY1RURWM2FhVkdHQmh2UEU?oc=5"
             },
             {
               "name": "머니투데이",
               "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwZ0dFaXQ5aDd4LTlaTHk2M2JieF9LM2otX2I2RDJEV3BuZFEwNHNuMmI1MGtxX0YxZGdSR2VURFBNcVpDcjV1ZlJSYVFTZ0hmLVFvRVZ4ejJBZTBBQTdTeEIzbmxMV1NjQnVoNdIBckFVX3lxTE56VUthTEU5b1lwSkg2Q2MwR0JiM3kyemVNSUk3VHdvRWNUNnFJUnY2SmYxMWZTT2tJLVVocTh1YXd0aFlvcDlSbFBvTFR3LTVSdk5rbm1MLUNGTHZ3TWxLVnFxa0NqbndZQzQzWlBiM2EwQQ?oc=5"
-            },
-            {
-              "name": "한겨레",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ROWtVZXgwNHZNWU44anVXejNIMElLQ05aazBOdnI4cjZaZGExSXBfQV9VcVUtMzZhNjZqTFF1eUF0MW9MTXdEWEpsaW1VNHlkX0dlaUMzUDhpMUFXdnIxLQ?oc=5"
-            },
-            {
-              "name": "보안뉴스",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BVEJKSVdJdnBwak9RSDVPRU5DcERXSDdLWkdIWDlXV3B6NVp1a00zeV9oZHN4VnN3XzkwV3ZYalBFblVQaTFJVmhzbG84UnNGam5OYml5UGdHTGF3R21iNERnYV94eHpENGlB?oc=5"
             }
           ],
           "tag": ""
@@ -121,36 +121,8 @@
           "tag": ""
         },
         {
-          "headline": "‘흉기 사건’ 중학교 다시 등교…교육청·경찰 ‘학생 안정’ 도와",
-          "summary": "관련 보도: 모든 학교에 전문경비인력 배치…방문예약 없으면 출입 금지 (대한민국 정책브리핑) / 위치 추적·관계 강요도 '스토킹 행위'로‥법사위 소위 통과 (MBC 뉴스) / 교내 비상벨·대피 대책 밝힌 교육당국…정작 일선 학교 ‘학생 대피훈련’ 체계는 전무 (경기일보) / 흉기난동 김건학도, 학교근무 스토킹 피해자도 모두 '저위험' 분류됐다 (연합뉴스)",
-          "points": [],
-          "links": [
-            {
-              "name": "경향신문",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FLTZzbEdTeWNjN08zRXlzVzZQQUxYb2RiR1E5T29aNk8wYVloODlhTWx0c3VoR01WaGlfVm9NU1E0UG1la0RZcmhXZzFzZ2h5TlZfN3EtNFVlQdIBX0FVX3lxTE5DajFmV3VQdjRYMkR5YUF6eGpBV3BWcTRHVGVXSXZrcFljLVFrUWtIV29qNkEyVHZqVGNCSENXOWRLRXl0SjFnbE4xcmllZFhjNmtmZ04yNlg3RllRckln?oc=5"
-            },
-            {
-              "name": "대한민국 정책브리핑",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZ2xfbUV6Wl93aXpqMk5LX203aHVrcnFYTG54UjFMN194Z2pNLW1wU1k2anM5cFdyYVZYYzhvMnBJQ3JnZmZYNUJFbmdXN0tfRzVGTmF4c2lwMTFKZVpjWjBPVEFwU211eFZTZg?oc=5"
-            },
-            {
-              "name": "MBC 뉴스",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CSV9XYXZWTVVzdWh5al84Slp4MjR1aFlvdnRBTURyVzZCbVlacWx0b2hYb1hiOFJfYy1vWVItaGtlOWtXN1JhbDlXXzg3S0hRSHM5QkhtZmIzUE90ZXFpdldwY2c1LWRvLV9LTWxtWnpxYmhVYjR5ZtIBeEFVX3lxTE1JN01JRC02S0h6V0J5TzFQVmt4QXpBWS1KM3VYS1czVGdVZUY5UWg2cVFzMC1vaEc3b2paZE12U2JINXlOLWZVMzJLbS1hN1lPdHlIOTZyN0c4WEYzQWV1WV9nNWxkWjZlLUJqR2VYQVFpME9HbkZCbA?oc=5"
-            },
-            {
-              "name": "경기일보",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlM3Bvc05ELW5NTkpxUGNfcW9iR3l5SzZjaUZmWnFtb3l1T0dfd3hZckx1MzFaRTQ2eWlkRnlnMTVsWmV1bjB3ejRSVWhzNG91a09nRG8ySmZiTVk?oc=5"
-            },
-            {
-              "name": "연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByTzRqRGRnYWVTRl9FUlpzOEdrYVR6Nm5MV2k1SGhQVGVwYUsya3lNZWdjbnAzX1lJcTNhSU8wazVmclZOa0JsREQySm1BX2hiX01EbWY2cjJSSGfSAWBBVV95cUxORms5UTMwMGtxQ1p3bGVJeU1LV3RodV9Td3ViYWxjbVNWY2o3SmFjTlNOYzkzTEdiQWY3MENPdGp3djd6TkxRWkhnVW11WTM0Q0d4QVdERXBQR3dTQlN2cVY?oc=5"
-            }
-          ],
-          "tag": ""
-        },
-        {
           "headline": "따뜻한 겨울이 부른 4㎝ ‘골프공 우박’…축구장 8천개 면적 피해",
-          "summary": "관련 보도: [사설] 우박 직격 농작물 신속한 피해 조사·복구를 (한라일보) / 제주 감귤밭에 쏟아진 주먹만한 우박...정부 긴급 점검 나서 (JTBC) / 잦은 비에 우박까지…농가는 ‘시름’ (KBS 뉴스) / 난데없는 우박에 쓰러지는 농심 (제민일보)",
+          "summary": "관련 보도: 제주 감귤밭에 쏟아진 주먹만한 우박...정부 긴급 점검 나서 (JTBC) / [사설] 우박 직격 농작물 신속한 피해 조사·복구를 (한라일보) / [쇼츠] 감귤 터지고 창고 지붕 '송송'…'겨울장마'에 피해 속출 (연합뉴스) / 잦은 비에 우박까지…농가는 ‘시름’ (KBS 뉴스)",
           "points": [],
           "links": [
             {
@@ -158,20 +130,20 @@
               "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qYW1NM1FDQzh6ZFNjcXIzYmQ5RWxhRF9GUnlLaElMUWZIWk1DQ1l0TjBNaFl1Q0QwT1E2LXFkM3IyTTZaQWQwdXJrYzZ2NEpXY0hxSkFNSXBsVVdtSlRn?oc=5"
             },
             {
-              "name": "한라일보",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12SE9vNER1MEt6UExZa2RHR29LLU9SRnZoQVRTRGdpUmtYRmMyX2Y5Yk9DeTA4dG9Gc1Bpc3M1MHdIWDczRE83dTdvRTJ1bWplSkF0NURnNlg5Tk1VUHlHcXJVTmNVaDh5cGc?oc=5"
-            },
-            {
               "name": "JTBC",
               "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XVE1HSk5NR0Y5T08zRlVQdDQ5WnpsY2czZFhMell4R1NKaktablNydGFpTlFhUTRxSE9jT3ZjNkJVT3N0X1F2MVplTXF5M0QwVEdCZw?oc=5"
             },
             {
-              "name": "KBS 뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Z2R0N2YwT2VnYWVVQlFDdFBqS1hfVnNXaU8ydDdfNjB6bVA4cXN0RW9NUW5CZXhIdVNVUlhPMGNwSDJ5T19Wbm96VWFyb3RwNmdoVThibS1wUHM?oc=5"
+              "name": "한라일보",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12SE9vNER1MEt6UExZa2RHR29LLU9SRnZoQVRTRGdpUmtYRmMyX2Y5Yk9DeTA4dG9Gc1Bpc3M1MHdIWDczRE83dTdvRTJ1bWplSkF0NURnNlg5Tk1VUHlHcXJVTmNVaDh5cGc?oc=5"
             },
             {
-              "name": "제민일보",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UTVQ3am8wajgwZ2xRSUFzZDFTdzNuRjNNY0RjUkt6akdxd2NtVUJSQVM1VXFDN2dPQVJTenlQZ1JTc0QyRm9YNE9KaVdBTEEwbzQzY1gwTGJ5MjFzLVZ3WWJnTV9ORzg?oc=5"
+              "name": "연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mVWRnVWlmc05tdnFtamRVVl81a1ZyQmRUeUNrLW5WNDhUWGo4ejE5Y3ptSEFsZ28tSlVyZVVqSDgyaHRLNlJCN3U0Y0pkOUUwSkMyVzNoRkt2elHSAWBBVV95cUxPS0NSSjA0QkxtLVVobkI5bTJZRjlyYmtoT3lwQVV6cjk5M2hHWEZIQVgzc3phT1cxSEFzY2JfNnJWczlVUW1fV1ZEWlB3ZHd3NjNKMDdodTFVTllWdXFCb2s?oc=5"
+            },
+            {
+              "name": "KBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Z2R0N2YwT2VnYWVVQlFDdFBqS1hfVnNXaU8ydDdfNjB6bVA4cXN0RW9NUW5CZXhIdVNVUlhPMGNwSDJ5T19Wbm96VWFyb3RwNmdoVThibS1wUHM?oc=5"
             }
           ],
           "tag": ""
@@ -231,6 +203,34 @@
             }
           ],
           "tag": ""
+        },
+        {
+          "headline": "이기인 \"제 단식 동력 삼아달라\"‥장동혁 \"함께 싸울 방법 고민\"",
+          "summary": "관련 보도: 단식 8일째 이기인, 아무도 안 온 민주당 겨냥 “냉혈한 같다” (동아일보) / 생각에 잠긴 장동혁 국민의힘 대표 (뉴시스) / 장동혁, 개혁신당 단식장 방문…‘조희대 탄핵’ 야권 공조 주목 (주간경향) / [오마이포토] '단식 8일차' 이기인 농성장 찾은 장동혁 (OhmyNews)",
+          "points": [],
+          "links": [
+            {
+              "name": "MBC 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sclBWV191WDVRQmtkV0QwUndOSHpvQkdYZ1pJSVJodUFfRVVRRU9jdllkXzhEdGVEdC1QY2xrWHlOS1FEdGZmbjlCM21YeHFDYmN4WXkwd3JsSkc2dU9TV1dxU2V1aGVOandpSjB4blNXRXJZLWNjetIBeEFVX3lxTE5FbmpySVFZM2VlM05DN1hkRGVCTTZxMW0zS3FmNm9ZZzdBT1puYXZfYUJINW03RzVPdl9GblhuYk5DbU9BalZ2SE5tSkRVV29jMWhxdUJmQ3FTSzE2SktETkVIQ2tVYjRtVHR3YnVCUXpTa1RjRlR1NA?oc=5"
+            },
+            {
+              "name": "동아일보",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfcnl1QjhDZDhPN2NYRlFNYkxBdFIxTV9hMFVTazNWWG5CamlpZm1WMWFmdXh3elJWWFR2WFlhWmxJb0xDTzU0UTg5cDBZTVhaM2V5ZlpMbjk1VU5ya3MzSFE3bk4xNS1CTUFaNzBLUkxWcUZ0QUxB0gFmQVVfeXFMUDVucmc5QkNLTDRfSVRIRDhmQ1BpYlAyZW5VMnNhdmdEb21mc2hLTzVPWFByN2VlNERQQWFUR21zbXhhcGdZWmdpZzlxZXBPendld1FFd3pBRHF1aVNlU0lGQ1BHUDhn?oc=5"
+            },
+            {
+              "name": "뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lT3pwQ1hOZFRHOE5waFpLQy1JdXdnOVJjeExJVmkzcm00dDBHZTRUUFh4OHFsSkxaMjgwaWdIZmZuc184NnIxTkJHR1BIakVPaG54VDcwR1pWNzRPbzJlY1g4MXJaUQ?oc=5"
+            },
+            {
+              "name": "주간경향",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11SnhmOEJ6UWhWekkyLUZGSTFzQ2lOZlFxU3VGRjZiV1NrM3gxYUo5amFQUGx1NGtONmpPcEdmSXB1S3haYngxUV9MSDRhRDVPaVoyRGl6MUZ2aGNlSHc?oc=5"
+            },
+            {
+              "name": "OhmyNews",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcEtVaGE0YjF0cHhMVTI0eDNSV09YVDNQUW12ZHZrU1V5cDZ1NWdvYXhBWVRPUTZsWlFtYkkwYmtKTktFdmNTM0F1NHFhVlU0TmVQaVo0R2RUaWMwcTA4d1YzdldGRlItOG5Ga3ZrMExYVV8yaGI4cFlZaUtUNWUxd1B3Q1NpeTFtNXotdmpn0gF0QVVfeXFMTW1oOVdQUTQ4ME15c3BqT0t3aldodTNvQUpoQWxqWTFIbmtzSU85VXNXX2w2SWxNNUlVZkFUajctUjY0TzFMMU95YWFrMjBBUkhaaE9jUldUN1hrYWpwWkQzTWFlZlloNllSZjJlNWZNQUh2aTM?oc=5"
+            }
+          ],
+          "tag": ""
         }
       ]
     },
@@ -239,13 +239,13 @@
       "name": "미국",
       "items": [
         {
-          "headline": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End — Live Updates",
-          "summary": "관련 보도: SpaceX and Tesla terminate merger talks after valuation clash (CNBC) / Elon Musk Loses Nearly $20 Billion As Tesla-SpaceX Merger Talks Crumble (Forbes) / SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth (Ars Technica) / Tesla and SpaceX End Merger Talks. A Buried…",
+          "headline": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+          "summary": "관련 보도: SpaceX and Tesla terminate merger talks after valuation clash (CNBC) / Elon Musk Loses Nearly $20 Billion As Tesla-SpaceX Merger Talks Crumble (Forbes) / Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End — Live Updates (WSJ) / SpaceX and Tesla abandon merger, can't agree…",
           "points": [],
           "links": [
             {
-              "name": "WSJ",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlZvQnkta2NVaUs4NWg2cGRfUVFmS2ZteXI5bUxfTTJVLVFfeURlcmZENWJDaDRXbUtqMGxPMmR1V3BaRUs5OHhldHdoN2plT2VRWDJ5VjBpREoxSjhjSFlwUkRIV0RCQ1U4MFl4R2VMeVkza2llbzhuQnAwdU5ETnF6dXJGT0U?oc=5"
+              "name": "NBC News",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5"
             },
             {
               "name": "CNBC",
@@ -256,12 +256,12 @@
               "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSkcxaEFiOFBHQ281UnU3MkxTZnAyU2RxRkt1aHJfQjJwNEFCYzRDV2tJcTk1WS1RLTBEUnB5OFZ0QTBLMjlyZGFNN0xnNlkzQmRLOTVDUk9PS3lkOGk3ZVB4V1Y1TElTT0M3MmFNeEpvLXNfNFNLcS1mUlozZnk4QU5vMjdmVmttUXJCa2l3Y09DTkNJV1FEaVRCc29qeGx1RWc1Z043d19RXzhwOEYzQkVFdGZlaUhhUGZGeHlZdF8?oc=5"
             },
             {
-              "name": "Ars Technica",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlpETnhQWnU2bzQ5THVDcFYxdGVGMTMxcWFONnJvb3dvZWszSm5KOTJKMV9RLURHSW95YWdNYy1RaUhSY3p3OEhQaURfdkt1d3VWWnlFMFpIWFVuNk5fUTM0Tmx1d1N3eUlMc0M3dkZ3Uk0xR0RIWC1xd0lxYnVTYm9HXzJOUnVZSjBlSGFNdGMyR3otNlI5Uk9fSlpNc1RVM1ZhYWxFQzg1MkNL?oc=5"
+              "name": "WSJ",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlZvQnkta2NVaUs4NWg2cGRfUVFmS2ZteXI5bUxfTTJVLVFfeURlcmZENWJDaDRXbUtqMGxPMmR1V3BaRUs5OHhldHdoN2plT2VRWDJ5VjBpREoxSjhjSFlwUkRIV0RCQ1U4MFl4R2VMeVkza2llbzhuQnAwdU5ETnF6dXJGT0U?oc=5"
             },
             {
-              "name": "Inc.com",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tc1RhS0FYSTgzQTB0enUtNnRpdXZuTlBzdkE5TVZvcHhJbjhrNTh1a0xmZW5mcTRvejc0b3hBN00yd25hS0hPcDBmRk11SDJmVl95YjJBZm82WGdYcE1Zc2czSWFNUlkwN050XzRNRzU2dTAyUjJuazRfRQ?oc=5"
+              "name": "Ars Technica",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlpETnhQWnU2bzQ5THVDcFYxdGVGMTMxcWFONnJvb3dvZWszSm5KOTJKMV9RLURHSW95YWdNYy1RaUhSY3p3OEhQaURfdkt1d3VWWnlFMFpIWFVuNk5fUTM0Tmx1d1N3eUlMc0M3dkZ3Uk0xR0RIWC1xd0lxYnVTYm9HXzJOUnVZSjBlSGFNdGMyR3otNlI5Uk9fSlpNc1RVM1ZhYWxFQzg1MkNL?oc=5"
             }
           ],
           "tag": ""
@@ -324,7 +324,7 @@
         },
         {
           "headline": "Who is Israel’s Gadi Eisenkot, and who might be in his government?",
-          "summary": "관련 보도: 5 Things to Know About Gadi Eisenkot, Israel’s Likely Next Leader (The New York Times) / Israel’s parliament to vote within 7 days on a coalition government, and other Mideast news (WRAL) / Netanyahu on course to be ousted as Gadi Eisenkot announces new government, but challenges remain…",
+          "summary": "관련 보도: 5 Things to Know About Gadi Eisenkot, Israel’s Likely Next Leader (The New York Times) / Israel’s parliament to vote within 7 days on a coalition government, and other Mideast news (WRAL) / Israel’s Eisenkot says he has formed a new government for parliament approval (AP News) / Netanyahu on…",
           "points": [],
           "links": [
             {
@@ -340,18 +340,18 @@
               "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNTBSdmtOd3lLeWVYTlR0MTlEelNXdHBQRm5QQS1jdGF1NGNDUFVEc0d1eDhtQUZ1RW1ZUG9XNS13R19XTDY2d0x0LVpUeGo1Rms1aWlkN1JQOXUzcDF0ZUluMTYtS0RMOFZOUVdlbXRhcVQ1S3pTYTduRnZ2UF9GTnpXMUtaM2NaVm5JZm53ODNhMTN6UnZNVkpBTVZLMG5pS1JIOFI0Z3JqRXZNODNDNWdPS25kOUhHX3VxN1A1d3JpZTBN?oc=5"
             },
             {
-              "name": "CNN",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVlLdmwwTFdYbEhwRHhqUDBsRXcxYl9fXzZVMFRWS3dBS0Z0aHBBd1JtZGZPR2tPWFBERldYTEg1dEFHV0dyZ1lNem51azU1Xy0tS2dXbzNwMmhIbmxsS20xc0tBRHFTWFlycjQ5Yl92OEp4bkQzTy1vUDRZQWlVUXU1b0dFZHJJU29hWmtMMkFwbEFRc2FncXdVcXdHdw?oc=5"
-            },
-            {
               "name": "AP News",
               "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5"
+            },
+            {
+              "name": "CNN",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVlLdmwwTFdYbEhwRHhqUDBsRXcxYl9fXzZVMFRWS3dBS0Z0aHBBd1JtZGZPR2tPWFBERldYTEg1dEFHV0dyZ1lNem51azU1Xy0tS2dXbzNwMmhIbmxsS20xc0tBRHFTWFlycjQ5Yl92OEp4bkQzTy1vUDRZQWlVUXU1b0dFZHJJU29hWmtMMkFwbEFRc2FncXdVcXdHdw?oc=5"
             }
           ],
           "tag": ""
         },
         {
-          "headline": "The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year",
+          "headline": "The Hottest Destination Wedding of 2027: Stonehenge",
           "summary": "관련 보도: Weddings at Stonehenge to be permitted for the first time ever in 2027 (CBS News) / Stonehenge to hold weddings inside stone circle from 2027 (BBC) / Stonehenge to Allow Couples to Marry at Iconic Landmark for First Time in 5,000 Years (People.com) / A monumental day: couples to get the…",
           "points": [],
           "links": [
@@ -408,7 +408,7 @@
         },
         {
           "headline": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
-          "summary": "관련 보도: Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit (ABC News - Breaking News, Latest News and Videos) / Zelensky interview: Putin hates Britain (The Telegraph) / UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of…",
+          "summary": "관련 보도: Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit (ABC News - Breaking News, Latest News and Videos) / UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live (The Guardian) / Zelensky…",
           "points": [],
           "links": [
             {
@@ -420,16 +420,16 @@
               "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc0tzX3Z2LVdiR3R5TzZJdEstV1BpRjA3SFcxZEtMNUVEb29na1gyLUU5RlQxeFdkYlNNNVhfREVJT2dvRnp3LTk1VC1hRnE1eGtWSm5FS0RNNy1nczRjYmtCX05kRzJTQjI4aVcySDllZTJwOTdCeUxlLUhhTUNScDBTWS1EYjAzaGdRR0NfWlFMNmxQcmZsRlkwS3F4TGxpRUd0U055TWo0TlROWVI00gG0AUFVX3lxTE9ySXZ2YjBtRzF6ZHJiMWVHdHE4WW1KbzFiLUViVGRaNHR4aHdsSE83bThEVHV1c1N6X2FfN2Z5QW03cmNyR3dwbU1ITDd6d01fRlUxZFh6TXFGUm1ncEk1WEk4Y1V4VzEwYWR5Nkc5TmNzMjc5VERMTWJDZjFTQVBsUHNHaHU3dU1uN012RFdjVG80aUJtLUNmclNRUkhaMTlwaWtMREVGbXNNeXhxUFFibnY4NQ?oc=5"
             },
             {
-              "name": "The Telegraph",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUmd4Qk4wT3BjVU1IeTBlZmZUUE9WWTRqcndHeTVVci1NNnBIWlVwbVdMaXBITEtLR3FSbXR3cjloUEc2UWtkRk9QTzg5QmxwblpkNEo3eWE5Tm1DNTRNWHk0RXpNY3N4QmdKU2tiWmNyQmxwNzkzc3UwQjlHMFdYNTdJTzN2NEdqVmpxU09NUTJNNmhN?oc=5"
-            },
-            {
               "name": "The Guardian",
               "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSVFpNy1yRXNnQ0x6Z19lbVBPUHJUUTNjN0prZmNBMlEtRkkzUXB0dmJXYy1GSFcwQmVua2NzQmRwOVpQQlJiMk1WUFJwVWEtV2ZsZ1VJRE5IRGVJQURXQ0lNclU2dnRBQUJMNzNJQVlCUFkxSU5YMHNqd0tDUlotaW5Wclh1ZHV3R1JDTWJGS2ZlQ1NtTlItZnZhX3NLWmdKdW5qSGE4UHN5VE5fdmJrdkZRdDRGbmFFS3BWcWplMUhfaERqOFBTaVVwYi0wZ2lqdGRMcThfdW5LZXNxN3NnQjlB?oc=5"
             },
             {
-              "name": "Euronews.com",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNGJxd2FuelJOVC1tRG5ZZ0UteC1FbWRGRWhjb0hobVlOMmROQk1Zc3RNdVY3c0xlZ2JDbXJQOXBxbzg5WlFoTTR1em9ROWR5ek93NHpMTVI0ZGEyMnIxVzhtbV9xQ3FWN2w2ZHQzVXZRTEZOalducGEtY3RFOGV4cDhiZ01EVnRTY3QwOUhFb2ZmbTBiV0RZTkY2UnZFQkg3VzhEVw?oc=5"
+              "name": "The Telegraph",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUmd4Qk4wT3BjVU1IeTBlZmZUUE9WWTRqcndHeTVVci1NNnBIWlVwbVdMaXBITEtLR3FSbXR3cjloUEc2UWtkRk9QTzg5QmxwblpkNEo3eWE5Tm1DNTRNWHk0RXpNY3N4QmdKU2tiWmNyQmxwNzkzc3UwQjlHMFdYNTdJTzN2NEdqVmpxU09NUTJNNmhN?oc=5"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2VUNG5ZVDhNRGtLS2h0Wm9mV0RCaGVpWXhpdzVXWUJKV0NubHJLb3h1b2l0OVU4aEt5MjZEZ0lnT1ZxMFVWYjRZdnFfVlNrSHF6NWZzVk1BVWRadEtxYkZfQ2pCNTNGOTFrN1FmOTFpR1RBZ1gtLUtxc2RDNXpCZGZpenJpWHdvc3lvR3J1eWYzQlphSHZkbEZnc3M4em1uaU9hREJ0QTBycTlTbGNBbUJvcVDSAboBQVVfeXFMT3NxNDJkYkxBcDl0X2I1cWVoSDNQX2JmY1luOWxwNWVjd05QT3pOQkhILXVOWXBaOXg5Qm9NTHB5QW1NeHk2cjlPUzBJb0FBRXI5NUJjdGV4Mi1vU2J2Rm9KaktWMjZ3TGt1YW1YbkszZnRYdVAtMkpPX2VuMVgtQWp2amN0c1BtNmJGN1c0TDcwLUpSMkJ6c0hRVzFjRTBBVlJTSXBSRjBGV2JlcEtwWUptMVZBcm5CRUxR?oc=5"
             }
           ],
           "tag": ""
@@ -699,33 +699,37 @@
       "name": "오늘의 주요 경제인 & 기업 동향",
       "items": [
         {
-          "headline": "Elon Musk's Tesla and SpaceX call off merger talks",
+          "headline": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
           "summary": "",
           "points": [],
           "links": [
             {
-              "name": "BBC",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EcmxGaGxKYUhWZ1ZUdnpWSlNDSU9JY3I5VUJPcUh5WnA0dkVfUmRnZjF1ZDZiMHRvTHBoNDh5aEtuWnMxSTlsTHh3TF8wWmljWnFBWUhacExFNFU?oc=5"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0xwMTVyWmxmZEh2dzFmY0M1M2NMMDFMX0RTVExSSGN0emdNV0hVLThEYVpyTDZwMGFzRmk3YnZYMVpmRFpGMldJeWU1VlRMUER1TUVTUG5ZMjFQVGpndVlNQ0lHSU81dFhuM3VlRTdPN3pvd0F6TmVxdWZxTy10Zy01d3U2UzU2UzRyeFhZS3ZzWWZC?oc=5"
+              "name": "NBC News",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5"
             }
           ],
-          "tag": "일론 머스크"
+          "tag": "테슬라"
         },
         {
-          "headline": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
+          "headline": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
           "summary": "",
           "points": [],
           "links": [
             {
-              "name": "The Globe and Mail",
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWGN0OUxWVmlYLVM0VGNlQlVmMDRTWjdjckYtUll5S2NCZTh4RjhMV2UyOGYtelhaTmJXVzNQeVA1bk4zYUdHSjYwSFN2T3NjY0d4VDZUWjR5WXYzcEYxMGZFOHYwX0hTZEY2b0tBT0M2SXI5NEZ6QWhEdjVQVnlDNi1LUzUzc3JqeEVQcVpiZW1BaDdZWF81aUJrRVJETWlDVHdxRWlRaGpSZE9wUnNJM196R3VEZDVvcVJvTFNPSm4zQ0JUWkhDaUFFZW9xNU5VRUJJUWdOS1MxNGdYX1hHWHVQa0dvSjFsQXFXSTJSVQ?oc=5"
-            },
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5"
+            }
+          ],
+          "tag": "테슬라"
+        },
+        {
+          "headline": "FSU finance expert available for interviews on Federal Reserve’s 2027 economic outlook",
+          "summary": "",
+          "points": [],
+          "links": [
             {
-              "name": "The Motley Fool",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2VyYW56VVZCVmQzNFlsaVF1eW5DX1FWeDRLcWRXRGFuaFp1aXlzc3gzZVdZc1huOGhkMWFrSkgxX2E2ZHNmbWVSM0YweDVzUk40b1NSSXJ2aE14NmM5V1MwcFpraWdQRTVnYXN3UWlVSHl6WnFHZ0VMQWpCUEhtMjhjaGRrdnlHd1Etd29LS0lQOXdKUmdqenV5enZDN0tfcEYxUld3MGV1WWJQVm1rbnZjMGlVMTQ?oc=5"
+              "name": "Florida State University News",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOamVwTlEzTDBMRE9zNVY0RVlmOF9FeWpuMnlleFRESUMwdHdVZFBnRndrYzJkczFvUjU1YW8wTFlQSUFHbFp2S0ZYLXE0RnV5VlFYcGJWTVFXSll1SEJmbVAtY0gySGRaRFhqQldEUTExc0g1TVQ1cGVQZ0dvR0VyRjc0VzdVY0VXbWJwZlA5VWdUUnMzSWh6Z1ZnYXhMUVdpVXVwN1phUnB6dGJJWEdWTTBtMGY0MUZJUjdYZ0hxMG95Uko4MEpWN2RpMDNwX0o4bzJJbA?oc=5"
             }
           ],
           "tag": "연준 의장"
@@ -789,18 +793,6 @@
             }
           ],
           "tag": "ECB 총재"
-        },
-        {
-          "headline": "Meta launches Muse AI agent in EU",
-          "summary": "",
-          "points": [],
-          "links": [
-            {
-              "name": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5"
-            }
-          ],
-          "tag": "마크 저커버그"
         }
       ]
     }
