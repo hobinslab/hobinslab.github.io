@@ -5,6 +5,16 @@ on:
   schedule:
     - cron: "0 22 * * *"   # 매일 UTC 22:00 = 한국 시간 오전 7:00 (GitHub 사정으로 몇 분~수십 분 늦을 수 있음)
   workflow_dispatch:        # Actions 탭에서 "Run workflow" 버튼으로 바로 실행 가능
+    inputs:
+      mode:
+        description: "요약 방식 (default = config.yaml 설정대로)"
+        type: choice
+        default: default
+        options:
+          - default
+          - gemini
+          - claude
+          - claude_api
 
 permissions:
   contents: write           # 만든 웹페이지를 저장소에 다시 저장하기 위해 필요
@@ -35,6 +45,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          SUMMARY_MODE: ${{ (github.event.inputs.mode != 'default' && github.event.inputs.mode) || '' }}
         run: python main.py
 
       - name: Save website

@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import sys
 from datetime import datetime, timezone
@@ -51,7 +52,9 @@ def main() -> None:
     weekday = "월화수목금토일"[local_now.weekday()]
     date_label = local_now.strftime(f"%Y년 %m월 %d일 ({weekday})")
 
-    mode = cfg.get("summary_mode", "auto")
+    # Actions 의 "Run workflow" 에서 고른 모드가 있으면 그걸 우선 씁니다.
+    mode = (os.environ.get("SUMMARY_MODE") or "").strip() or cfg.get("summary_mode", "auto")
+    print(f"ℹ️  요약 모드: {mode}")
     if mode == "claude_api":
         llm_cfg = dict(llm_cfg, provider="claude")   # 유료 Claude API 로 바로 요약
     elif mode in ("auto", "gemini"):
@@ -99,8 +102,19 @@ def main() -> None:
         notice = "오늘은 AI 요약 없이 각국 언론의 원문 제목·소개문과 링크를 모아 보여 줍니다."
 
     # ---- 3) 웹페이지 저장 ----
-    page = save_site(ROOT / "docs", date_key, date_label, briefing, notice)
-    print(f"\n🌐 웹페이지 저장 완료: {page}")
+    # 이미 AI 요약본이 올라가 있는데 이번 요약이 실패했다면, 기존 요약본을 지우지 않고 그대로 둡니다.
+    existing = ROOT / "docs" / "data" / f"{date_key}.json"
+    keep_old = False
+    if not briefing.ai_used and existing.exists():
+        try:
+            keep_old = json.loads(existing.read_text(encoding="utf-8")).get("ai_used", False)
+        except (ValueError, OSError):
+            keep_old = False
+    if keep_old:
+        print("\n🌐 이번 AI 요약은 실패했지만, 오늘 이미 올라간 요약본이 있어서 그대로 둡니다.")
+    else:
+        page = save_site(ROOT / "docs", date_key, date_label, briefing, notice)
+        print(f"\n🌐 웹페이지 저장 완료: {page}")
 
     if briefing.ai_used:
         print(f"💰 AI 사용량 ({usage.model}): 호출 {usage.calls}회, 입력 {usage.input_tokens:,} / 출력 {usage.output_tokens:,} 토큰"
