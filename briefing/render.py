@@ -17,12 +17,10 @@ from pathlib import Path
 from .summarize import Briefing, SummaryItem
 
 CSS = """
+html{color-scheme:light}
 :root{--ink:#111214;--sub:#4b4f58;--muted:#8b909a;--line:rgba(17,18,20,.07);--card:rgba(255,255,255,.62);
       --card-solid:#fff;--chip:rgba(255,255,255,.7);--up:#0e8a55;--upbg:#dcf3e6;--down:#d1352b;--downbg:#fde3e0;
       --mixbg:#eef0f4;--bg1:#cfe0ff;--bg2:#fff1b8;--bg3:#e6ecff;--shadow:0 10px 30px rgba(40,60,110,.08)}
-@media (prefers-color-scheme:dark){:root{--ink:#f2f3f5;--sub:#b9bdc6;--muted:#7f8590;--line:rgba(255,255,255,.08);
-      --card:rgba(30,32,38,.6);--card-solid:#1d1f24;--chip:rgba(40,42,50,.7);--up:#5ad69a;--upbg:#173326;--down:#ff8b7f;
-      --downbg:#3a1c1a;--mixbg:#2a2d34;--bg1:#1b2a4d;--bg2:#3d3315;--bg3:#15171c;--shadow:0 10px 30px rgba(0,0,0,.35)}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;color:var(--ink);background:var(--bg3);
@@ -35,7 +33,6 @@ a{color:inherit}
 .wrap{max-width:680px;margin:0 auto;padding:20px 16px 64px}
 .card{background:var(--card);backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);
       border:1px solid rgba(255,255,255,.55);border-radius:26px;box-shadow:var(--shadow);padding:22px 20px;margin:0 0 14px}
-@media (prefers-color-scheme:dark){.card{border-color:rgba(255,255,255,.06)}}
 header.hero{padding:26px 22px 22px}
 .topline{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
 .brand{font-weight:800;font-size:15px;letter-spacing:-0.02em}
