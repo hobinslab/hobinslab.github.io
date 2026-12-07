@@ -21,7 +21,7 @@ import yaml
 from briefing.collect import collect_people_companies, collect_section
 from briefing.mailer import email_configured, send_email
 from briefing.render import build_html, build_text, save_site
-from briefing.summarize import Usage, api_key_present, make_briefing
+from briefing.summarize import Usage, api_key_present, make_briefing, save_inputs
 
 ROOT = Path(__file__).parent
 
@@ -77,6 +77,9 @@ def main() -> None:
     if not any(s["articles"] for s in raw_sections):
         print("\n❌ 수집된 기사가 하나도 없어요. 인터넷 연결이나 config.yaml 의 피드 주소를 확인해 주세요.")
         sys.exit(1)
+
+    # ---- 1.5) 수집 결과 저장 (AI가 실패한 날 Claude가 같은 입력으로 대신 요약할 수 있게) ----
+    save_inputs(ROOT / "inputs", date_key, date_label, raw_sections, llm_cfg)
 
     # ---- 2) 전체를 한 번에 AI 요약 ----
     print()

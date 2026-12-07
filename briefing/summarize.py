@@ -317,3 +317,43 @@ def api_key_present(llm_cfg: dict) -> bool:
     if llm_cfg.get("provider", "gemini") == "gemini":
         return bool(os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY"))
     return bool(os.getenv("ANTHROPIC_API_KEY"))
+
+
+# ---------------------------------------------------------------------------
+# AI가 실패한 날을 위한 '대신 요약' 지원
+# ---------------------------------------------------------------------------
+
+def save_inputs(folder, date_key: str, date_label: str, sections: list[dict], llm_cfg: dict) -> None:
+    """오늘 모은 기사(제목·소개문·링크)와 AI에게 보낼 입력문을 저장합니다."""
+    from pathlib import Path
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    data = {
+        "date_key": date_key,
+        "date_label": date_label,
+        "sections": [
+            {"id": s["id"], "name": s["name"], "articles": [
+                {"title": a.title, "snippet": a.snippet, "tag": a.tag, "published": a.published.isoformat(),
+                 "sources": [{"name": x.name, "url": x.url} for x in a.sources]}
+                for a in s["articles"]]}
+            for s in sections],
+    }
+    (folder / f"{date_key}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    prompt, _ = build_prompt(sections, llm_cfg)
+    (folder / f"{date_key}.prompt.txt").write_text(
+        "[작성 규칙]\n" + SYSTEM_PROMPT + "\n\n[출력 형식] top3, sections 키를 가진 JSON\n\n" + prompt,
+        encoding="utf-8")
+
+
+def load_inputs(path) -> tuple[str, str, list[dict]]:
+    from datetime import datetime
+    from pathlib import Path
+    from .collect import Source
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    sections = []
+    for s in data["sections"]:
+        arts = [Article(title=a["title"], snippet=a["snippet"], tag=a.get("tag", ""),
+                        published=datetime.fromisoformat(a["published"]),
+                        sources=[Source(**x) for x in a["sources"]]) for a in s["articles"]]
+        sections.append({"id": s["id"], "name": s["name"], "articles": arts})
+    return data["date_key"], data["date_label"], sections
