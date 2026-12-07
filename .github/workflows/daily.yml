@@ -4,6 +4,7 @@ name: Daily news briefing
 on:
   schedule:
     - cron: "0 22 * * *"   # 매일 UTC 22:00 = 한국 시간 오전 7:00 (GitHub 사정으로 몇 분~수십 분 늦을 수 있음)
+    - cron: "25 22 * * *"  # 07:25 제미나이 재시도 (이미 요약됐으면 아무것도 안 함)
   workflow_dispatch:        # Actions 탭에서 "Run workflow" 버튼으로 바로 실행 가능
     inputs:
       mode:
@@ -46,6 +47,7 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           SUMMARY_MODE: ${{ (github.event.inputs.mode != 'default' && github.event.inputs.mode) || '' }}
+          SKIP_IF_DONE: ${{ (github.event.schedule == '25 22 * * *' && '1') || '' }}
         run: python main.py
 
       - name: Save website

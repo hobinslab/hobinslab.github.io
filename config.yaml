@@ -23,19 +23,26 @@ settings:
 
 # =====================================================================
 #  요약 모드 (이 한 줄만 바꾸면 됩니다)
-#   "claude"     : 매일 07:40 Claude가 직접 요약 (Claude 구독 사용량, 추가 요금 없음)  ← 지금 기본
+#   "claude"     : 매일 07:40 Claude가 직접 요약 (Claude 구독 사용량, 추가 요금 없음)
 #   "claude_api" : Claude API로 요약 (유료, 한 달 수천 원 이하. ANTHROPIC_API_KEY 필요)
-#   "auto"       : 제미나이 무료 API로 먼저 요약하고, 실패한 날만 Claude 구독으로 대신 요약
+#   "auto"       : 제미나이 무료 API로 먼저 요약(07:00, 07:25 두 번 시도)하고, 실패한 날만 07:40에 Claude 구독으로 대신 요약  ← 지금 기본
 #   "gemini"     : 제미나이 무료 API만 사용 (실패한 날은 제목 모음)
 # =====================================================================
-summary_mode: "claude"
+summary_mode: "auto"
+
+# Claude 구독 사용량 아끼기: Claude가 요약할 때 읽는 양의 최대 한도 (하루 1번, 07:40에만 실행)
+claude_limits:
+  max_articles_per_section: 12  # 섹션마다 중요한 기사 몇 개까지만 Claude에게 줄지
+  snippet_max_chars: 200        # 기사 소개문을 몇 글자까지만 줄지
+  max_prompt_chars: 30000       # Claude 입력문 전체 최대 글자 수 (넘으면 기사 수를 더 줄임)
 
 llm:
   provider: "gemini"            # API로 요약할 때 쓸 AI: "gemini" (무료) 또는 "claude" (API 키 필요, 유료)
   # 제미나이: 앞에서부터 시도하고, 한도 초과 등으로 실패하면 다음 모델로 넘어갑니다.
   #  - gemini-3.8-flash : 품질 좋음, 무료는 하루 20회 정도
   #  - gemini-3.5-flash-lite : 조금 가벼움, 무료는 하루 500회 정도
-  gemini_models: ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+  gemini_models: ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite",
+                  "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite"]
   retry_waits_sec: [20, 60]     # 서버가 바쁠 때 다시 시도하기 전 기다리는 시간(초)
   claude_model: "claude-haiku-5-5"    # claude_api 모드에서 쓸 모델 (가볍고 저렴)
   effort: "low"                 # (클로드 전용) 생각 깊이

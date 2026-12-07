@@ -375,9 +375,32 @@ def api_key_present(llm_cfg: dict) -> bool:
 # AI가 실패한 날을 위한 '대신 요약' 지원
 # ---------------------------------------------------------------------------
 
-def save_inputs(folder, date_key: str, date_label: str, sections: list[dict], llm_cfg: dict) -> None:
-    """오늘 모은 기사(제목·소개문·링크)와 AI에게 보낼 입력문을 저장합니다."""
+def limit_for_claude(sections: list[dict], limits: dict | None) -> list[dict]:
+    """Claude 구독 사용량을 아끼려고, Claude에게 줄 기사 수와 글자 수를 한도 안으로 줄입니다 (원본은 그대로)."""
+    from dataclasses import replace
+    if not limits:
+        return sections
+    per = int(limits.get("max_articles_per_section", 12))
+    snip = int(limits.get("snippet_max_chars", 200))
+    cap = int(limits.get("max_prompt_chars", 30000))
+    out = [{**s, "articles": [replace(a, snippet=(a.snippet or "")[:snip]) for a in s["articles"][:per]]}
+           for s in sections]
+    def size():
+        return sum(len(a.title) + len(a.snippet or "") + 60 for s in out for a in s["articles"]) + 9000
+    while size() > cap:
+        biggest = max(out, key=lambda s: len(s["articles"]))
+        if len(biggest["articles"]) <= 3:
+            break
+        biggest["articles"].pop()
+    return out
+
+
+def save_inputs(folder, date_key: str, date_label: str, sections: list[dict], llm_cfg: dict,
+                claude_limits: dict | None = None) -> None:
+    """오늘 모은 기사(제목·소개문·링크)와 AI에게 보낼 입력문을 저장합니다.
+    이 파일은 Claude 구독으로 요약할 때만 쓰이므로 claude_limits 한도만큼만 담습니다."""
     from pathlib import Path
+    sections = limit_for_claude(sections, claude_limits)
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
     data = {

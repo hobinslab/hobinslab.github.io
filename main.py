@@ -55,6 +55,17 @@ def main() -> None:
     # Actions 의 "Run workflow" 에서 고른 모드가 있으면 그걸 우선 씁니다.
     mode = (os.environ.get("SUMMARY_MODE") or "").strip() or cfg.get("summary_mode", "auto")
     print(f"ℹ️  요약 모드: {mode}")
+    done_file = ROOT / "docs" / "data" / f"{date_key}.json"
+    if os.environ.get("SKIP_IF_DONE") and done_file.exists():
+        try:
+            if json.loads(done_file.read_text(encoding="utf-8")).get("ai_used"):
+                print("✅ 오늘 요약본이 이미 있어서 다시 만들지 않습니다.")
+                return
+        except (ValueError, OSError):
+            pass
+    if os.environ.get("SKIP_IF_DONE") and mode not in ("auto", "gemini"):
+        print("ℹ️  재시도는 제미나이 모드에서만 합니다.")
+        return
     if mode == "claude_api":
         llm_cfg = dict(llm_cfg, provider="claude")   # 유료 Claude API 로 바로 요약
     elif mode in ("auto", "gemini"):
@@ -89,7 +100,7 @@ def main() -> None:
         sys.exit(1)
 
     # ---- 1.5) 수집 결과 저장 (AI가 실패한 날 Claude가 같은 입력으로 대신 요약할 수 있게) ----
-    save_inputs(ROOT / "inputs", date_key, date_label, raw_sections, llm_cfg)
+    save_inputs(ROOT / "inputs", date_key, date_label, raw_sections, llm_cfg, cfg.get("claude_limits"))
 
     # ---- 2) 전체를 한 번에 AI 요약 ----
     print()
