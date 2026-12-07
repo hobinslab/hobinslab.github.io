@@ -14,7 +14,7 @@ from dataclasses import asdict
 from html import escape
 from pathlib import Path
 
-from .summarize import SummaryItem
+from .summarize import Briefing, SummaryItem
 
 CSS = """
 body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
@@ -29,19 +29,45 @@ h2{font-size:19px;border-bottom:2px solid #1f2328;padding-bottom:6px;margin:32px
 .notice{background:#fff8c5;padding:10px 14px;border-radius:6px;font-size:14px}
 footer{margin-top:40px;font-size:12px;color:#656d76;border-top:1px solid #d0d7de;padding-top:12px}
 nav a{font-size:14px;color:#0969da}
+.top3{background:#f0f6ff;border:1px solid #c8dcff;border-radius:10px;padding:14px 18px;margin:8px 0 8px}
+.top3 h2{border:none;margin:0 0 8px;padding:0;font-size:17px}
+.top3 ol{margin:0;padding-left:20px} .top3 li{margin:0 0 8px;font-weight:600}
+.top3 .links{font-weight:400}
+.item ul{margin:4px 0 6px;padding-left:18px} .item li{margin:0 0 2px}
+details summary{cursor:pointer;color:#656d76;font-size:13px}
 """
 
 
-def _item_html(item: SummaryItem) -> str:
-    badge = ('<span class="badge multi">복수 출처</span>' if item.verified
-             else '<span class="badge single">단일 출처</span>')
-    tag = f'<div class="tag">{escape(item.tag)}</div>' if item.tag else ""
-    links = " ".join(
+def _links_html(item: SummaryItem) -> str:
+    return " ".join(
         f'<a href="{escape(l["url"], quote=True)}" target="_blank" rel="noopener">{escape(l["name"])} ↗</a>'
         for l in item.links if l["url"].startswith(("http://", "https://"))
     )
-    return (f'<div class="item">{tag}<h3>{escape(item.headline)}{badge}</h3>'
-            f'<p>{escape(item.summary)}</p><div class="links">출처: {links}</div></div>')
+
+
+def _item_html(item: SummaryItem) -> str:
+    n = item.outlet_count
+    badge = (f'<span class="badge multi">{n}개 언론 보도</span>' if item.verified
+             else '<span class="badge single">단일 출처</span>')
+    tag = f'<div class="tag">{escape(item.tag)}</div>' if item.tag else ""
+    if item.points:
+        body = "<ul>" + "".join(f"<li>{escape(p)}</li>" for p in item.points) + "</ul>"
+    else:
+        body = f"<p>{escape(item.summary)}</p>" if item.summary else ""
+    return (f'<div class="item">{tag}<h3>{escape(item.headline)}{badge}</h3>{body}'
+            f'<div class="links">출처: {_links_html(item)}</div></div>')
+
+
+def _top3_html(items: list[SummaryItem]) -> str:
+    if not items:
+        return ""
+    lis = "".join(f'<li>{escape(i.headline)}<div class="links">{_links_html(i)}</div></li>' for i in items)
+    return f'<div class="top3"><h2>⚡ 오늘 꼭 알아야 할 3가지</h2><ol>{lis}</ol></div>'
+
+
+FOOTER = ("각 항목은 원문 기사의 제목과 공개 소개문을 바탕으로 정리한 것이며, 원문 전문을 싣지 않습니다. "
+          "AI 요약은 틀릴 수 있으니 정확한 내용은 출처 링크의 원문을 확인해 주세요. "
+          "'N개 언론 보도'는 서로 다른 언론사 N곳이 같은 사건을 다뤘다는 뜻입니다.")
 
 
 def app_head(base: str) -> str:
@@ -54,10 +80,10 @@ def app_head(base: str) -> str:
             f'<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("{base}sw.js");</script>')
 
 
-def build_html(date_label: str, sections: list[dict], notice: str = "", nav: str = "",
+def build_html(date_label: str, briefing: Briefing, notice: str = "", nav: str = "",
                app_base: str | None = None) -> str:
-    body = []
-    for sec in sections:
+    body = [_top3_html(briefing.top3)]
+    for sec in briefing.sections:
         body.append(f"<h2>{escape(sec['name'])}</h2>")
         if sec["items"]:
             body.extend(_item_html(it) for it in sec["items"])
@@ -71,29 +97,31 @@ def build_html(date_label: str, sections: list[dict], notice: str = "", nav: str
 <style>{CSS}</style>{app_head(app_base) if app_base is not None else ""}</head>
 <body>
 <h1>🌏 글로벌 팩트 브리핑</h1>
-<p class="date">{escape(date_label)} · 여러 언론 보도를 바탕으로 사실 중심으로 정리했습니다</p>
+<p class="date">{escape(date_label)} · 세계 주요 언론 보도를 사실 중심으로 묶어 정리했습니다</p>
 {nav}{notice_html}
 {''.join(body)}
-<footer>각 항목은 원문 기사의 제목과 공개 소개문을 바탕으로 정리한 것이며, 원문 전문을 싣지 않습니다.
-정확한 내용은 출처 링크의 원문을 확인해 주세요. '복수 출처'는 서로 다른 언론사 2곳 이상이 같은 사건을 보도했다는 뜻입니다.</footer>
+<footer>{escape(FOOTER)}</footer>
 </body></html>"""
 
 
-def build_text(date_label: str, sections: list[dict]) -> str:
+def build_text(date_label: str, briefing: Briefing) -> str:
     """HTML을 못 보는 메일 프로그램용 글자 버전."""
     out = [f"글로벌 팩트 브리핑 · {date_label}", ""]
-    for sec in sections:
+    if briefing.top3:
+        out += ["⚡ 오늘 꼭 알아야 할 3가지"] + [f"{n}. {t.headline}" for n, t in enumerate(briefing.top3, 1)] + [""]
+    for sec in briefing.sections:
         out += [f"■ {sec['name']}", ""]
         for it in sec["items"]:
             out.append(f"- {it.headline}")
-            out.append(f"  {it.summary}")
+            for p in it.points or ([it.summary] if it.summary else []):
+                out.append(f"  · {p}")
             for l in it.links:
                 out.append(f"  · {l['name']}: {l['url']}")
             out.append("")
     return "\n".join(out)
 
 
-def save_site(docs_dir: Path, date_key: str, date_label: str, sections: list[dict], notice: str = "") -> Path:
+def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing, notice: str = "") -> Path:
     archive = docs_dir / "archive"
     data = docs_dir / "data"
     archive.mkdir(parents=True, exist_ok=True)
@@ -102,16 +130,20 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, sections: list[dic
     # 1) 데이터(JSON) 저장
     payload = {
         "date": date_key,
-        "sections": [{"id": s["id"], "name": s["name"], "items": [asdict(i) for i in s["items"]]} for s in sections],
+        "ai_used": briefing.ai_used,
+        "model": briefing.model,
+        "top3": [asdict(i) for i in briefing.top3],
+        "sections": [{"id": s["id"], "name": s["name"], "items": [asdict(i) for i in s["items"]]}
+                     for s in briefing.sections],
     }
     (data / f"{date_key}.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # 2) 오늘 페이지 + 보관본
     (docs_dir / "index.html").write_text(
-        build_html(date_label, sections, notice, nav='<nav><a href="archive/">지난 브리핑 보기 →</a></nav>', app_base=""),
+        build_html(date_label, briefing, notice, nav='<nav><a href="archive/">지난 브리핑 보기 →</a></nav>', app_base=""),
         encoding="utf-8")
     (archive / f"{date_key}.html").write_text(
-        build_html(date_label, sections, notice, nav='<nav><a href="./">← 목록</a></nav>', app_base="../"),
+        build_html(date_label, briefing, notice, nav='<nav><a href="./">← 목록</a></nav>', app_base="../"),
         encoding="utf-8")
 
     # 3) 보관 목록 페이지

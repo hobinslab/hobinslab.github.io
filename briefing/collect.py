@@ -84,6 +84,23 @@ def split_google_title(title: str, entry) -> tuple[str, str | None]:
     return title.strip(), publisher
 
 
+GOOGLE_ITEM = re.compile(
+    r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>(?:\s|&nbsp;|\xa0)*<font[^>]*>(.*?)</font>', re.S)
+
+
+def parse_google_cluster(raw_summary: str) -> list[tuple[str, str, str]]:
+    """Google News 소개문에는 '같은 사건을 다룬 다른 언론사 기사' 목록이 들어 있어요.
+    이걸 (링크, 제목, 언론사) 목록으로 꺼내면 교차검증 출처가 늘어납니다."""
+    text = html.unescape(raw_summary or "")
+    out = []
+    for url, title, pub in GOOGLE_ITEM.findall(text):
+        title = clean_text(title, 200)
+        pub = clean_text(pub, 60)
+        if url.startswith(("http://", "https://")) and title:
+            out.append((url, title, pub))
+    return out
+
+
 def entry_time(entry) -> datetime | None:
     """기사의 발행 시각을 UTC로 읽습니다. 없으면 None."""
     for key in ("published_parsed", "updated_parsed"):
@@ -127,14 +144,21 @@ def fetch_feed(feed: dict, settings: dict, now: datetime, log=print) -> list[Art
         title, publisher = split_google_title(clean_text(entry.get("title", ""), 300), entry)
         if any(k in title for k in settings.get("exclude_keywords", [])):
             continue
-        articles.append(
-            Article(
-                title=title,
-                snippet=clean_text(entry.get("summary", ""), settings["snippet_max_chars"]),
-                published=published,
-                sources=[Source(name=publisher or feed["name"], url=link)],
-            )
-        )
+
+        sources = [Source(name=publisher or feed["name"], url=link)]
+        snippet = clean_text(entry.get("summary", ""), settings["snippet_max_chars"])
+        if "news.google.com" in feed["url"]:
+            cluster = parse_google_cluster(entry.get("summary", ""))
+            if cluster:
+                # 첫 번째는 대표 기사, 나머지는 같은 사건을 다룬 다른 언론사
+                related = []
+                for url, rtitle, pub in cluster[1:]:
+                    if pub and all(src.name != pub for src in sources):
+                        sources.append(Source(name=pub, url=url))
+                        related.append(f"{rtitle} ({pub})")
+                snippet = clean_text("관련 보도: " + " / ".join(related), settings["snippet_max_chars"]) if related else ""
+
+        articles.append(Article(title=title, snippet=snippet, published=published, sources=sources))
         if len(articles) >= settings["max_items_per_feed"]:
             break
 
@@ -174,10 +198,20 @@ def deduplicate(articles: list[Article], similarity: float) -> list[Article]:
     return merged
 
 
-def rank_and_cut(articles: list[Article], limit: int) -> list[Article]:
-    """여러 언론사가 다룬 기사 → 최신 기사 순으로 정렬하고 개수를 제한합니다."""
+def rank_and_cut(articles: list[Article], limit: int, max_per_outlet: int = 99) -> list[Article]:
+    """여러 언론사가 다룬 기사 → 최신 기사 순으로 정렬하고 개수를 제한합니다.
+    한 언론사(예: 연합뉴스)가 섹션을 도배하지 않도록 언론사당 개수도 제한합니다."""
     articles.sort(key=lambda a: (a.source_count, a.published), reverse=True)
-    return articles[:limit]
+    picked, per_outlet = [], {}
+    for a in articles:
+        main = a.sources[0].name
+        if per_outlet.get(main, 0) >= max_per_outlet:
+            continue
+        per_outlet[main] = per_outlet.get(main, 0) + 1
+        picked.append(a)
+        if len(picked) >= limit:
+            break
+    return picked
 
 
 def collect_section(feeds: list[dict], settings: dict, now: datetime, log=print) -> list[Article]:
@@ -186,7 +220,7 @@ def collect_section(feeds: list[dict], settings: dict, now: datetime, log=print)
         all_articles.extend(fetch_feed(feed, settings, now, log))
     unique = deduplicate(all_articles, settings["title_similarity"])
     log(f"   → 중복 정리 후 {len(unique)}건")
-    return rank_and_cut(unique, settings["max_items_per_section"])
+    return rank_and_cut(unique, settings["max_items_per_section"], settings.get("max_per_outlet", 99))
 
 
 def google_news_search_url(query: str) -> str:
@@ -206,4 +240,4 @@ def collect_people_companies(cfg: dict, settings: dict, now: datetime, log=print
     unique = deduplicate(all_articles, settings["title_similarity"])
     log(f"   → 중복 정리 후 {len(unique)}건")
     # 인물/기업은 대상이 많아서 섹션 한도를 2배로
-    return rank_and_cut(unique, settings["max_items_per_section"] * 2)
+    return rank_and_cut(unique, settings["max_items_per_section"] * 2, settings.get("max_per_outlet", 99) * 2)

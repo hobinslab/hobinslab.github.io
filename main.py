@@ -21,7 +21,7 @@ import yaml
 from briefing.collect import collect_people_companies, collect_section
 from briefing.mailer import email_configured, send_email
 from briefing.render import build_html, build_text, save_site
-from briefing.summarize import Usage, headlines_only, summarize_section
+from briefing.summarize import Usage, api_key_present, make_briefing
 
 ROOT = Path(__file__).parent
 
@@ -52,58 +52,44 @@ def main() -> None:
     date_label = local_now.strftime(f"%Y년 %m월 %d일 ({weekday})")
 
     use_llm = not args.no_llm
-    notice = ""
-    client = None
-    if use_llm:
-        if not os.getenv("ANTHROPIC_API_KEY"):
-            print("⚠️  ANTHROPIC_API_KEY 가 없어서 AI 요약 없이 제목만 정리합니다.")
-            use_llm = False
-        else:
-            import anthropic
-            client = anthropic.Anthropic()
-    if not use_llm:
-        notice = "현재 무료 버전: AI 요약 없이 각국 언론의 원문 제목·소개문과 링크를 모아 보여 줍니다."
+    if use_llm and not api_key_present(llm_cfg):
+        print("⚠️  AI API 키(GEMINI_API_KEY)가 없어서 AI 요약 없이 제목만 정리합니다.")
+        use_llm = False
 
     usage = Usage()
-    sections: list[dict] = []
+    raw_sections: list[dict] = []
 
-    # ---- 1) 국가별 ----
+    # ---- 1) 수집: 국가별 ----
     for country in cfg["countries"]:
         if not country.get("enabled") or (only and country["id"] not in only):
             continue
         print(f"\n📥 [{country['name']}] 수집 중...")
         articles = collect_section(country["feeds"], settings, now)
-        if use_llm:
-            print(f"🤖 [{country['name']}] AI 요약 중... (기사 {len(articles)}건)")
-            items = summarize_section(client, f"{country['name']} 국가별 팩트 요약", articles, llm_cfg, usage)
-        else:
-            items = headlines_only(articles, llm_cfg["max_output_items"])
-        sections.append({"id": country["id"], "name": f"{country['name']}", "items": items})
+        raw_sections.append({"id": country["id"], "name": country["name"], "articles": articles})
 
-    # ---- 2) 인물 & 기업 ----
+    # ---- 1) 수집: 인물 & 기업 ----
     pc = cfg.get("people_companies", {})
     if pc.get("enabled") and (not only or "people" in only):
         print(f"\n📥 [{pc['name']}] 수집 중...")
         articles = collect_people_companies(pc, settings, now)
-        if use_llm:
-            print(f"🤖 [{pc['name']}] AI 요약 중... (기사 {len(articles)}건)")
-            pc_llm = dict(llm_cfg, max_output_items=llm_cfg["max_output_items"] * 2)
-            items = summarize_section(client, pc["name"], articles, pc_llm, usage)
-        else:
-            items = headlines_only(articles, llm_cfg["max_output_items"] * 2)
-        sections.append({"id": "people", "name": pc["name"], "items": items})
+        raw_sections.append({"id": "people", "name": pc["name"], "articles": articles})
 
-    if not any(s["items"] for s in sections):
+    if not any(s["articles"] for s in raw_sections):
         print("\n❌ 수집된 기사가 하나도 없어요. 인터넷 연결이나 config.yaml 의 피드 주소를 확인해 주세요.")
         sys.exit(1)
 
+    # ---- 2) 전체를 한 번에 AI 요약 ----
+    print()
+    briefing = make_briefing(raw_sections, llm_cfg, usage, use_llm)
+    notice = "" if briefing.ai_used else "오늘은 AI 요약 없이 각국 언론의 원문 제목·소개문과 링크를 모아 보여 줍니다."
+
     # ---- 3) 웹페이지 저장 ----
-    page = save_site(ROOT / "docs", date_key, date_label, sections, notice)
+    page = save_site(ROOT / "docs", date_key, date_label, briefing, notice)
     print(f"\n🌐 웹페이지 저장 완료: {page}")
 
-    if use_llm:
-        print(f"💰 AI 사용량: 호출 {usage.calls}회, 입력 {usage.input_tokens:,} / 출력 {usage.output_tokens:,} 토큰"
-              f" → 약 ${usage.cost_usd(llm_cfg):.4f}")
+    if briefing.ai_used:
+        print(f"💰 AI 사용량 ({usage.model}): 호출 {usage.calls}회, 입력 {usage.input_tokens:,} / 출력 {usage.output_tokens:,} 토큰"
+              f" → {'무료 한도 사용' if llm_cfg.get('provider','gemini')=='gemini' else f'약 ${usage.cost_usd(llm_cfg):.4f}'}")
 
     # ---- 4) 이메일 ----
     if args.no_email:
@@ -112,8 +98,8 @@ def main() -> None:
         print("✉️  이메일 설정(SMTP_USER / SMTP_PASSWORD / EMAIL_TO)이 없어서 건너뜁니다.")
     else:
         send_email(f"[글로벌 팩트 브리핑] {date_label}",
-                   build_html(date_label, sections, notice),
-                   build_text(date_label, sections))
+                   build_html(date_label, briefing, notice),
+                   build_text(date_label, briefing))
         print("✉️  이메일 발송 완료!")
 
     print("\n✅ 끝!")

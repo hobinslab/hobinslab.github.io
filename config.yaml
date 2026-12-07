@@ -7,9 +7,10 @@
 settings:
   timezone: "Asia/Seoul"        # 날짜 표시 기준 (한국 시간)
   hours_window: 24              # 최근 몇 시간 안에 나온 기사만 모을지 (당일 필터)
-  max_items_per_feed: 10        # 피드 하나에서 최대 몇 개까지 가져올지
-  max_items_per_section: 15     # 국가(섹션) 하나당 AI에게 보낼 최대 기사 수
+  max_items_per_feed: 15        # 피드 하나에서 최대 몇 개까지 가져올지
+  max_items_per_section: 18     # 국가(섹션) 하나당 AI에게 보낼 최대 기사 수
   snippet_max_chars: 300        # 기사 요약문을 몇 글자까지만 AI에 보낼지 (비용 절감)
+  max_per_outlet: 3             # 한 섹션에서 같은 언론사 기사는 최대 몇 개까지 (도배 방지)
   title_similarity: 0.85        # 제목이 이 정도 이상 비슷하면 같은 기사로 보고 합침 (0~1)
   exclude_keywords:             # 제목에 이 단어가 있으면 뉴스가 아니라고 보고 뺌
     - "[알림]"
@@ -19,11 +20,17 @@ settings:
     - "[포토]"
 
 llm:
-  model: "claude-haiku-5-5"     # 가볍고 저렴한 Claude 모델
-  effort: "low"                 # 생각을 얼마나 깊게 할지: low(저렴) / medium / high
-  max_tokens: 8000              # 한 번 답변의 최대 길이 (안전장치)
-  max_output_items: 6           # 섹션당 요약 항목 최대 개수
-  # 비용 계산용 단가 (달러 / 100만 토큰). 가격이 바뀌면 여기만 고치세요.
+  provider: "gemini"            # "gemini" (무료) 또는 "claude" (유료, 품질 안정적)
+  # 제미나이: 앞에서부터 시도하고, 한도 초과 등으로 실패하면 다음 모델로 넘어갑니다.
+  #  - gemini-3.8-flash : 품질 좋음, 무료는 하루 20회 정도
+  #  - gemini-3.5-flash-lite : 조금 가벼움, 무료는 하루 500회 정도
+  gemini_models: ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
+  claude_model: "claude-haiku-5-5"
+  effort: "low"                 # (클로드 전용) 생각 깊이
+  max_tokens: 16000             # 답변 최대 길이 (안전장치)
+  max_issues_per_section: 6     # 섹션당 이슈(묶음) 최대 개수
+  fallback_items_per_section: 8 # AI가 실패했을 때 섹션당 보여 줄 제목 수
+  # 클로드 비용 계산용 단가 (달러 / 100만 토큰)
   price_input_per_million: 0.10
   price_output_per_million: 0.50
 
@@ -139,12 +146,28 @@ countries:
 people_companies:
   enabled: true
   name: "오늘의 주요 경제인 & 기업 동향"
-  max_items_per_entity: 4
+  max_items_per_entity: 3
   entities:
+    # --- 중앙은행·정책 (사람이 바뀌어도 되도록 직함으로 검색) ---
     - { name: "연준 의장", query: "\"Fed Chair\" OR \"Federal Reserve Chair\"" }
+    - { name: "미국 재무장관", query: "\"Treasury Secretary\"" }
+    - { name: "ECB 총재", query: "\"ECB President\"" }
+    - { name: "일본은행 총재", query: "\"BOJ Governor\" OR \"Bank of Japan Governor\"" }
+    - { name: "한국은행 총재", query: "한국은행 총재" }
+    # --- 경제인 ---
     - { name: "일론 머스크", query: "\"Elon Musk\"" }
     - { name: "젠슨 황", query: "\"Jensen Huang\"" }
+    - { name: "샘 올트먼", query: "\"Sam Altman\"" }
+    - { name: "팀 쿡", query: "\"Tim Cook\"" }
+    - { name: "사티아 나델라", query: "\"Satya Nadella\"" }
+    - { name: "마크 저커버그", query: "\"Mark Zuckerberg\"" }
+    - { name: "제이미 다이먼", query: "\"Jamie Dimon\"" }
+    - { name: "래리 핑크", query: "\"Larry Fink\"" }
+    - { name: "이재용", query: "이재용 삼성" }
+    - { name: "손정의", query: "\"Masayoshi Son\"" }
+    # --- 기업 ---
     - { name: "애플", query: "Apple Inc" }
     - { name: "마이크로소프트", query: "Microsoft" }
     - { name: "테슬라", query: "Tesla" }
     - { name: "엔비디아", query: "Nvidia" }
+    - { name: "삼성전자", query: "Samsung Electronics" }

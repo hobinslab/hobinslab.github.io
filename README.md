@@ -14,7 +14,8 @@
  ① 수집   collect.py    나라별 뉴스 RSS에서 '최근 24시간' 기사 제목·소개문·링크만 가져옴
         │                → 같은 기사/비슷한 제목은 합치고 "몇 개 언론사가 보도했는지" 기록
         ▼
- ② 요약   summarize.py  나라마다 Claude(AI)를 1번만 불러 한국어 팩트 요약
+ ② 요약   summarize.py  모든 기사를 통째로 AI(제미나이, 무료)에 1번 보내 하나의 브리핑으로 요약
+        │                → '오늘 꼭 알아야 할 3가지' + 섹션별 이슈마다 핵심 3줄
         │                → AI는 기사 '번호'만 답하고, 실제 링크는 프로그램이 붙임 (가짜 링크 불가)
         ▼
  ③ 저장   render.py     docs/ 폴더에 웹페이지(HTML)와 데이터(JSON) 저장 → GitHub Pages 웹사이트
@@ -80,10 +81,11 @@ world-news-briefing/
 
 ### 4-3. 비밀값 2가지 준비하기
 
-**① Claude API 키**
-1. https://console.anthropic.com 에 가입/로그인 (claude.ai 계정과는 별개예요)
-2. **Billing** 에서 크레딧을 충전합니다 ($5면 이 프로젝트로 몇 달 이상 충분해요)
-3. **API Keys → Create Key** → `sk-ant-...` 로 시작하는 키를 복사해 둡니다. (한 번만 보여 주니 꼭 복사!)
+**① 제미나이 API 키 (무료)**
+1. https://aistudio.google.com/apikey 에 구글 계정으로 로그인
+2. **API 키 만들기(Create API key)** → 나온 키를 복사해 둡니다.
+3. 무료 사용분의 입력 내용은 구글이 서비스 개선에 쓸 수 있어요. (공개 뉴스 제목만 보내므로 문제없음)
+4. (선택) Claude를 쓰고 싶으면 `config.yaml` 의 `provider` 를 `claude` 로 바꾸고 `ANTHROPIC_API_KEY` 를 등록하세요.
 
 **② Gmail 앱 비밀번호** (이메일 발송용)
 1. Google 계정에 **2단계 인증**이 켜져 있어야 합니다: https://myaccount.google.com/security
@@ -96,7 +98,7 @@ world-news-briefing/
 
 | Name (정확히 이대로) | Secret (값) |
 |---|---|
-| `ANTHROPIC_API_KEY` | 4-3 ①에서 복사한 `sk-ant-...` 키 |
+| `GEMINI_API_KEY` | 4-3 ①에서 복사한 제미나이 키 |
 | `SMTP_USER` | 보내는 Gmail 주소 |
 | `SMTP_PASSWORD` | 4-3 ②의 16자리 앱 비밀번호 |
 | `EMAIL_TO` | 받을 주소 (여러 명이면 `a@gmail.com,b@naver.com`) |
