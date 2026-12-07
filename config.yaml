@@ -24,7 +24,8 @@ llm:
   # 제미나이: 앞에서부터 시도하고, 한도 초과 등으로 실패하면 다음 모델로 넘어갑니다.
   #  - gemini-3.8-flash : 품질 좋음, 무료는 하루 20회 정도
   #  - gemini-3.5-flash-lite : 조금 가벼움, 무료는 하루 500회 정도
-  gemini_models: ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
+  gemini_models: ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+  retry_waits_sec: [20, 60]     # 서버가 바쁠 때 다시 시도하기 전 기다리는 시간(초)
   claude_model: "claude-haiku-5-5"
   effort: "low"                 # (클로드 전용) 생각 깊이
   max_tokens: 16000             # 답변 최대 길이 (안전장치)

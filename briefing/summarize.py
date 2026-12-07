@@ -279,10 +279,26 @@ def make_briefing(sections: list[dict], llm_cfg: dict, usage: Usage, use_llm: bo
     caller = call_gemini if provider == "gemini" else call_claude
     models = llm_cfg["gemini_models"] if provider == "gemini" else [llm_cfg["claude_model"]]
 
+    import time
+
+    def call_with_retry(model):
+        """서버가 바쁘다(503)·한도 초과(429) 같은 일시적 오류면 잠깐 쉬었다가 다시 시도."""
+        waits = llm_cfg.get("retry_waits_sec", [20, 60])
+        for attempt in range(len(waits) + 1):
+            try:
+                return caller(model, prompt, schema, llm_cfg, usage)
+            except Exception as e:
+                msg = str(e)
+                temporary = any(c in msg for c in ("503", "UNAVAILABLE", "overloaded", "500", "INTERNAL"))
+                if not temporary or attempt == len(waits):
+                    raise
+                log(f"   … {model} 서버가 바빠요. {waits[attempt]}초 뒤 다시 시도 ({attempt + 1}/{len(waits)})")
+                time.sleep(waits[attempt])
+
     log(f"🤖 AI 통합 요약 중... (기사 {len(numbered)}건, 입력 약 {len(prompt):,}자)")
     for model in models:
         try:
-            data = caller(model, prompt, schema, llm_cfg, usage)
+            data = call_with_retry(model)
             briefing = parse_result(data, sections, numbered)
             briefing.model = model
             usage.model = model
