@@ -7,374 +7,338 @@
    "name": "한국",
    "articles": [
     {
-     "title": "국가핵심기술 ‘배터리’ 심장, ‘제조업 킬러’ 랜섬웨어 공포에 멈췄다",
-     "snippet": "관련 보도: 전 세계 생산라인까지 ‘셧다운’, LG엔솔에 무슨 일이? (네이버페이 머니스토리) / [사설] LG엔솔 ‘글로벌 셧다운’…K제조업 보안 총력전 나서야 (서울경제) / LG CNS, VDI 환경 해킹 정황... 어떤 업무에 VDI 썼는지 관건 (보안뉴스) / 초유의 공장중단 사태…‘클라우드PC’ 서버가 통로? (KBS 뉴스)",
+     "title": "앞으로 10년, 서울과 수도권 철도 지도 어떻게 바뀔까?",
+     "snippet": "관련 보도: GTX만 3개 노선 들어선다고?…한꺼번에 호재 몰린 '이 동네' (한국경제) / 남양주 왕숙 1ㆍ2지구, 국가 철도망계획 호재 기대감 (대한경제) / 전북 ‘철도 소외 지역’서 사통팔달 ‘철도 르네상스 시대’로 (동아일보) / 금천구, GTX-D 국가철도계획 반영에 \"광역교통 개선 기대\" (연합뉴스)",
      "tag": "",
-     "published": "2026-12-07T13:38:00+00:00",
+     "published": "2026-12-08T07:14:39+00:00",
      "sources": [
       {
-       "name": "한겨레",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qNDFPNm0tUXFrWDlnTzNQNzJzZ1VxOVNJYXZoSU5BNWtSTkVvclA2eVhIQ3MwdVJCeERqSHJocHJiSE9wRnlDelZpb2pFcE9fUTlpa1hxSkE4aWN3MjV3cGJXbE01VGNES1E?oc=5"
+       "name": "서울특별시",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBINU5CbkZ4WnBjSEJWTWhkTFlmSjZUX0x2Y0FNdDdiMS1DSElBS2lEQWJfN1UwcWhjbHlzM2g4N1dvMkZHd19sVUxmMVo1eGk5eGxvNVhLQnc?oc=5"
       },
       {
-       "name": "네이버페이 머니스토리",
-       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53SmdXUVN0SHRNYUF6WDV5dThZWXVaa0ZjV0xQQ3VVMGZ6dVhBY0hpUTdCSjE5b2tVQVViWFR6RE1ETFJnbFYxdFY1RURWM2FhVkdHQmh2UEU?oc=5"
+       "name": "한국경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnY3cyeWx2Q2h5dkJnWUlBaGktSnZkWGQ4YTdaX05DOEhmSmZBZWc1ZE5XdUlQbGsyY0QwVUZ0U0JOS2dpQlFSOGFOR3BRM0dfVjJPemQxeThuUQ?oc=5"
       },
       {
-       "name": "서울경제",
-       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5MGJVdldmZTF2NWxUZ1ZEWXFhRW45cjVZaGdmeHM1Y0w5MGgwNl85N2VCV3lrWEladThUTlZsZ1Q1NDNqa0FtM1hnUWlERk3SAVNBVV95cUxNVm1JMmp6WFU4S0xBRlNGenJnNVVuMGd2S1ZvWk53QkRFWTJPR3NzSThJYVN6VFkzdWFHRVdRNEZiUzliS3NaMkNEdXI2TFVHdEZRdw?oc=5"
-      },
-      {
-       "name": "보안뉴스",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BVEJKSVdJdnBwak9RSDVPRU5DcERXSDdLWkdIWDlXV3B6NVp1a00zeV9oZHN4VnN3XzkwV3ZYalBFblVQaTFJVmhzbG84UnNGam5OYml5UGdHTGF3R21iNERnYV94eHpENGlB?oc=5"
-      },
-      {
-       "name": "KBS 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ua1NSajVrVmdOeE50a2tQQVY4TWc1U0toNlk5d3RPVVZGcXI5bi1PR0RPekM1XzJwWGNzbzc2eDMxcTMzNkIwOFMtaXIwdG05V2VYSFdnYk1qeTJBNkpNU3h5eENoUQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "서울중앙지법 단독·부장판사도 ‘조희대 탄핵 반대’…일선 법원 확산",
-     "snippet": "관련 보도: [단독] ‘조희대 탄핵 반대 결의’에 쓴소리 낸 현직 부장판사 “‘법관동일체’처럼 움직이는 건 정치적 중립의무 위반” (경향신문) / 여 “대법원장 탄핵안 9일 본회의 보고”…야, 반대 공조 본격화 (KBS 뉴스) / ‘판사 389명’ 속한 국내 최대 법원도 \"부당한 탄핵 반대\" (JTBC) / 다섯 번째 탄핵 반대 결의에도 민주당은 속도전…강행 땐 집단행동 가능성 (주간조선)",
-     "tag": "",
-     "published": "2026-12-07T11:54:00+00:00",
-     "sources": [
-      {
-       "name": "한겨레",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYNHZWSHBtN1M4Rm82MWgyWU5jTEpoSmFqUU9acnROdUtBZXROaV9zSGRNaXBnZjhERmFuTEtqWkMyRDlvN1JnYkRVc3I2X2Y2N1h2VlpQenAtOElaOXFSUWVzME4tdG9WQmRXSmpnYVlSdw?oc=5"
-      },
-      {
-       "name": "경향신문",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mV2kwQ2o1bnMwcjM5RnE3UWZmbFMxTDVOdG1FU1g5V0NZNnZXNWVkbnFjYmhSTEpIZWdWQmI5OFBkLV9FRmVjdURDeUZ0WllFVnBNZEZ0TmJuZ9IBX0FVX3lxTE1jajk4d01WYVRmc19FeUxFUjNhU3pKRTBHNDVOMVF3Z1BjLWFyU29hSlFjN2w2STA0MHY4Vl9BYklQaWloSTFBekF4MlF3QzBNbDUySGFSd1BGRDBIY1cw?oc=5"
-      },
-      {
-       "name": "KBS 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQM05tUGpTY0pabV9CX0tFUWlXTURrLTcySW5SdkV1QV8wdzE2RlYwNGF0Vm1zSlJWejVJdVhPR2pfN3B6eFlrdmZqOTJBaEIyOXNscFNqN2FZWTkzTHBDMFZNWXpENHNFb1hjX0dB?oc=5"
-      },
-      {
-       "name": "JTBC",
-       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52SDBZSGJNTWMtUzBUNXBjUVE1eXNCWXJFdkhpMVRUbzh6dDdoQ29WMHZJOVFodVdONV82bjR3RlVzZE1vZllDR2dPcnh4c1BlWGI5dg?oc=5"
-      },
-      {
-       "name": "주간조선",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aUjRaNEdiNzRXV3BoclJUT043a012eTF0VHdOa3hiNnFqQ3QwVGM1T25ZVEM0cGJnX2hFekdBYTc4SUJjR2hmXy0waGdXRjVOQTUyaVMtTjBZZUdSX0tFWC1NekhqQ0NZLV9F?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "따뜻한 겨울이 부른 4㎝ ‘골프공 우박’…축구장 8천개 면적 피해",
-     "snippet": "관련 보도: [사설] 우박 직격 농작물 신속한 피해 조사·복구를 (한라일보) / 제주 감귤밭에 쏟아진 주먹만한 우박...정부 긴급 점검 나서 (JTBC) / 잦은 비에 우박까지…농가는 ‘시름’ (KBS 뉴스) / 난데없는 우박에 쓰러지는 농심 (제민일보)",
-     "tag": "",
-     "published": "2026-12-07T10:39:00+00:00",
-     "sources": [
-      {
-       "name": "한겨레",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qYW1NM1FDQzh6ZFNjcXIzYmQ5RWxhRF9GUnlLaElMUWZIWk1DQ1l0TjBNaFl1Q0QwT1E2LXFkM3IyTTZaQWQwdXJrYzZ2NEpXY0hxSkFNSXBsVVdtSlRn?oc=5"
-      },
-      {
-       "name": "한라일보",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12SE9vNER1MEt6UExZa2RHR29LLU9SRnZoQVRTRGdpUmtYRmMyX2Y5Yk9DeTA4dG9Gc1Bpc3M1MHdIWDczRE83dTdvRTJ1bWplSkF0NURnNlg5Tk1VUHlHcXJVTmNVaDh5cGc?oc=5"
-      },
-      {
-       "name": "JTBC",
-       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XVE1HSk5NR0Y5T08zRlVQdDQ5WnpsY2czZFhMell4R1NKaktablNydGFpTlFhUTRxSE9jT3ZjNkJVT3N0X1F2MVplTXF5M0QwVEdCZw?oc=5"
-      },
-      {
-       "name": "KBS 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Z2R0N2YwT2VnYWVVQlFDdFBqS1hfVnNXaU8ydDdfNjB6bVA4cXN0RW9NUW5CZXhIdVNVUlhPMGNwSDJ5T19Wbm96VWFyb3RwNmdoVThibS1wUHM?oc=5"
-      },
-      {
-       "name": "제민일보",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UTVQ3am8wajgwZ2xRSUFzZDFTdzNuRjNNY0RjUkt6akdxd2NtVUJSQVM1VXFDN2dPQVJTenlQZ1JTc0QyRm9YNE9KaVdBTEEwbzQzY1gwTGJ5MjFzLVZ3WWJnTV9ORzg?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "이 대통령 \"바가지 씌우다 망해\"‥광장시장 상인 \"굉장히 송구\"",
-     "snippet": "관련 보도: 관광객 2,000만 시대를 넘어, 전국이 함께 성장하는 관광대국으로 (대한민국 청와대) / ‘5대 골든루트’ 지역관광권 조성…‘바가지 요금’ 삼진 아웃 (KBS 뉴스) / 광장시장 빈대떡 상인 “대표 시장 먹칠 송구”…이 대통령 “막는 것도 행정 책임” (한겨레) / 李 “그분 아직도 있어요?” 고개숙인 광장시장 상인에 한 말 (중앙일보)",
-     "tag": "",
-     "published": "2026-12-07T10:05:42+00:00",
-     "sources": [
-      {
-       "name": "MBC 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kZkVqMzBHbkNtVWxhM0ZvNXE0LURXcWIxUllHRnpMdXp0eXN1WGh2TU0xTmlrdnVhV0hPZm1RWlE0R0I1Qloxc1dIRUxoRU5tb2Z0ZUY5SUNDSzk5MXFaY1M1UDZQRDlEbGV0UG1VZHdfblNLOFg0RNIBeEFVX3lxTE5PdzlDUWlWWVBPNk56Ti14cG9DU3FIMDJSekM2VGF4Rkk5bS1ENmg2RWJEU3p0aEdsNUlTTkpmYmNMLU15RU1XNTV2Y2ZTLXozUTItTXlGOUFGNV95eVNKTGVWVEt1eUFqOVNYSEJZM1dPY0NsX2xvdw?oc=5"
-      },
-      {
-       "name": "대한민국 청와대",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0OVY0Tk5xTlZLaEhUNWxyYm9CbWdLNnBnS19FZDdtV09Fb1Bkellqa3JmcklualY0R0FzMlA2b2dwV0V6cjRuWVV5akZjRmR1TDBicEpEQy00Yi1PRkE?oc=5"
-      },
-      {
-       "name": "KBS 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2N2VTU3duWmxHR0NtaERDU3JKeXI5M09GUTluT20teV9ZTGtUSFJ0Zmc4djlVSHA1R29NcldFODg5cDhLVDVqcFQwWjhlc29BaE0xVFA3VFdRNWJsWXNwS3Fvd19MQQ?oc=5"
-      },
-      {
-       "name": "한겨레",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1INWFsV0YzQ3VoaUFQbW1lT19WVWVuMG9JRzRTUGFmYVcxVTJFeENrQ3I5ZHVKLTBwZVhqbGZMNENpMnZJWTVQN2thZC1lMDdEU3FkMG1lN0xjdUcxRjdrdnRsWl83Z2NjYkFRaUQwOGpXZVFr?oc=5"
-      },
-      {
-       "name": "중앙일보",
-       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jVHdSYVBUekFJSVhObzlua1NUdEV2bWRPanNqQnIyMTdkSmJQMTN6aVFfcGxrc1V3bW05UjR6dzl2d2FiREJHZjhsd1Jva0VnYXJYZU53?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "이기인 \"제 단식 동력 삼아달라\"‥장동혁 \"함께 싸울 방법 고민\"",
-     "snippet": "관련 보도: 단식 8일째 이기인, 아무도 안 온 민주당 겨냥 “냉혈한 같다” (동아일보) / 생각에 잠긴 장동혁 국민의힘 대표 (뉴시스) / 장동혁, 개혁신당 단식장 방문…‘조희대 탄핵’ 야권 공조 주목 (주간경향) / [오마이포토] '단식 8일차' 이기인 농성장 찾은 장동혁 (OhmyNews)",
-     "tag": "",
-     "published": "2026-12-07T09:19:44+00:00",
-     "sources": [
-      {
-       "name": "MBC 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sclBWV191WDVRQmtkV0QwUndOSHpvQkdYZ1pJSVJodUFfRVVRRU9jdllkXzhEdGVEdC1QY2xrWHlOS1FEdGZmbjlCM21YeHFDYmN4WXkwd3JsSkc2dU9TV1dxU2V1aGVOandpSjB4blNXRXJZLWNjetIBeEFVX3lxTE5FbmpySVFZM2VlM05DN1hkRGVCTTZxMW0zS3FmNm9ZZzdBT1puYXZfYUJINW03RzVPdl9GblhuYk5DbU9BalZ2SE5tSkRVV29jMWhxdUJmQ3FTSzE2SktETkVIQ2tVYjRtVHR3YnVCUXpTa1RjRlR1NA?oc=5"
+       "name": "대한경제",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzX2E4MVdfT1FYMm1WZkRqbmhSaFhGc0MzbUN6LUhiSVdyS2JleTM4XzczUExGa1BFTmxPZjhDWTBZRTluTGUtVU5OaXU5MWlHWV9xaXlTYUVsaXNHN2ZGSGRwOEFicHowdTk4dmNHd3NseUtH?oc=5"
       },
       {
        "name": "동아일보",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfcnl1QjhDZDhPN2NYRlFNYkxBdFIxTV9hMFVTazNWWG5CamlpZm1WMWFmdXh3elJWWFR2WFlhWmxJb0xDTzU0UTg5cDBZTVhaM2V5ZlpMbjk1VU5ya3MzSFE3bk4xNS1CTUFaNzBLUkxWcUZ0QUxB0gFmQVVfeXFMUDVucmc5QkNLTDRfSVRIRDhmQ1BpYlAyZW5VMnNhdmdEb21mc2hLTzVPWFByN2VlNERQQWFUR21zbXhhcGdZWmdpZzlxZXBPendld1FFd3pBRHF1aVNlU0lGQ1BHUDhn?oc=5"
-      },
-      {
-       "name": "뉴시스",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lT3pwQ1hOZFRHOE5waFpLQy1JdXdnOVJjeExJVmkzcm00dDBHZTRUUFh4OHFsSkxaMjgwaWdIZmZuc184NnIxTkJHR1BIakVPaG54VDcwR1pWNzRPbzJlY1g4MXJaUQ?oc=5"
-      },
-      {
-       "name": "주간경향",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11SnhmOEJ6UWhWekkyLUZGSTFzQ2lOZlFxU3VGRjZiV1NrM3gxYUo5amFQUGx1NGtONmpPcEdmSXB1S3haYngxUV9MSDRhRDVPaVoyRGl6MUZ2aGNlSHc?oc=5"
-      },
-      {
-       "name": "OhmyNews",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcEtVaGE0YjF0cHhMVTI0eDNSV09YVDNQUW12ZHZrU1V5cDZ1NWdvYXhBWVRPUTZsWlFtYkkwYmtKTktFdmNTM0F1NHFhVlU0TmVQaVo0R2RUaWMwcTA4d1YzdldGRlItOG5Ga3ZrMExYVV8yaGI4cFlZaUtUNWUxd1B3Q1NpeTFtNXotdmpn0gF0QVVfeXFMTW1oOVdQUTQ4ME15c3BqT0t3aldodTNvQUpoQWxqWTFIbmtzSU85VXNXX2w2SWxNNUlVZkFUajctUjY0TzFMMU95YWFrMjBBUkhaaE9jUldUN1hrYWpwWkQzTWFlZlloNllSZjJlNWZNQUh2aTM?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "한준호, 8년 전 “조종훈련생 합격했다” 이듬해엔 “떨어져”…‘1차 필기시험 합격’ 해명",
-     "snippet": "관련 보도: [단독] ‘연세대 서울캠 수학과’…한준호, 경선 때도 ‘틀린 학력’ 기재 (JTBC) / 한준호의 모독[횡설수설/우경임] (동아일보) / [단독] ‘파일럿’ 논란 한준호 “오케스트라에도 있었다” (에너지경제신문) / 한준호 조종사 합격, 수학경시대회 입상 논란···MBC 기자 “왜 이렇게 양념을 쳤냐” (주간경향)",
-     "tag": "",
-     "published": "2026-12-07T02:39:00+00:00",
-     "sources": [
-      {
-       "name": "경향신문",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lbEN0VzdZM21FcWx2MHZhY0hsSnJob09VWHJGN3FoSzVUWTFxeVdYTVBXaFg2MXc4b1NNa3Rmd0EzQXphUjA5Sjl0dFhGNXNoS1VyNHlLby01QdIBX0FVX3lxTFA2aEFKY2NtaUtHaVlCNjVuR3FBTHpjLXpuTXRMTG5RNENqdlBBQ21WZHAwMjFUN290Zk9sV3ZEUTJrcEQ5cUtVWUhHenkwYkZ1Y3JBZlk3TVhSUXpQUXAw?oc=5"
-      },
-      {
-       "name": "JTBC",
-       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91c21nUHd4bHFNVTYyY09tdDc1ZHh3YnBjRm42LXg3eG9yU3lWLUtuekFtX01lRUszcmJzQ0UweDFJa1JDMV9HZDJRM2JuSzYzQTBEag?oc=5"
-      },
-      {
-       "name": "동아일보",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUkQtZEVRTGsyWFNUYjQ0bnV4VHdjc3hnV1E1Y3FMTnQ4YlEzNzM1S2ZvaEFOdjdidC01bzczZkFBWF9TRzdfcU9JLWwyNDMzSXM3UGpNVHFnWUdBWk9BV2dvSm11ZGFIMDVPdUwyM2M0WU16YnfSAWZBVV95cUxPWlZFMHRBdEkwY2JZOXczNkxJQXlVXzRHZm11RFFmRGJWdC05TjU0b3A2cWpIbERIZjZJNTJsQi0tbmJqeGxldk5JVk1GRlAwN3RrckRSZFpBVGFGYl9JWlhmMXRCMVE?oc=5"
-      },
-      {
-       "name": "에너지경제신문",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vZDVRQkd1aGZQWmljMzAySmxhc0t6eGszcFppNlAtdlhFb1h6OV9Ob3hod1JuWFcxbmZ3T0J1M3NvQlJRb0NWRVYwSXBqXzNFMm4wWWRaMWNHTFk?oc=5"
-      },
-      {
-       "name": "주간경향",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EVVFsLXpYdXBxSWZqUnk5TmdqOHJndWlXNnZpcXVGQ0tDdWd4VEZrYmxRWUxteVlncktnNEw1QUxlY0gzX3NCNUxDNFJFTENyZ2E2UEs5YWlpczJSZkE?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "한미, 2028년 말까지 전작권 전환 완료…'병렬형' 지휘체계 사실상 합의",
-     "snippet": "관련 보도: 그때는 찬성, 지금은 반대?…전작권 ‘리스크’ 떠오른 역대 주한미군사령관 발언 살펴보니 [외교안보 프리즘] (경향신문) / 전작권 전환 새 쟁점 ‘지휘구조’…한미 물밑 논의 (KBS 뉴스) / [오마이포토] 한반도 평화 위한 전작권 환수 240시간 집중행동 (OhmyNews) / 빗속 도심 집회 이어져… 종로 전작권 환수·광화문 국민대회 (Chosunbiz)",
-     "tag": "",
-     "published": "2026-12-07T00:04:00+00:00",
-     "sources": [
-      {
-       "name": "뉴스핌",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaV1dMQjF5Z3RleXIwLU1qek1oREJvZGY4VjVRVUc0d1F4WEc2ZFcta2tjZlNac2djQS0wZ0hkUVJoSzhMbTNsbmFrQUxhUkEzekIzQUZoVGZ5bVAx?oc=5"
-      },
-      {
-       "name": "경향신문",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OM1NCZHlSYWxXOG9HU0xoSC1VRlpuVF9TRG5xN21uV0FzcWZvY01oRHBncnFJQWNZbVA0Wi1zb3BfcUJuOVJlZDV1eEdFQ0FmcUg5VEE1aTFtd9IBX0FVX3lxTE9tTUhWTXJLZVZacllWZ3Fyc2xtTkk4RFJPWEE3akFGaHVsaERrTmdOWXltaVFwYllqZWE2WkZzbTZHRHZKVUlIQ2tTb1o1SEptRnZmM20tQTZ0ZEhLeFdz?oc=5"
-      },
-      {
-       "name": "KBS 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zNzRlemMxekd2REs3Q00zMkg0Rmhvb3pIdzdEWWEtQUY0T2pDaEVfRURValo3MS1oaFBKY1l3V3dmMGpkQmVlQWdickpDTkJHU1ZRWWhPZ21pLVJYRjdOUUhLcG5CUQ?oc=5"
-      },
-      {
-       "name": "OhmyNews",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1BMaVU0TDJGTFI2NThwLXZiRUcwbzVma2k0R2VOZUtScjg4RldCV1J3SjdhSlFaVURZSnVtME0xMjRCQ3BuRjJ2aWt3aGlGN2VSc2d2dEtNM0p6S0l0ZFI0S2pTLW9NS1JGcUZhNmVUX2JlZmN2VnFlZHU3dDljN1lLZ1NjQWJYZ3FmWFZ30gF0QVVfeXFMUF8waVdsNU1xNVF5MEJ3eEVoU2pNUnNwLVhuWUNHSnYxXzRBdmhsdzNidlU4NW5XZ1NNRC1vQ0RpTFhCNUtjQnpCUzA0ZkwtU3RhdUNWWHdHanNIQjViNFBKMzNtM2pOb1NHRGpTRHlNb09VS2o?oc=5"
-      },
-      {
-       "name": "Chosunbiz",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTC1WaGhLNFhUb3VBOF81UUFudjVMYUR5YnA0aFlrX2ZqUGtEREZmZnlCYWR2cGVteXNvWkt2RlJKSXRORVdONTdxbHo0bGE3UEhVU1lFUzdpcVlEeWxCaWdpM3BRNHJhQW9lN0tUREdTWVBWWks3bVZxYi1QVWk2QVRBeHVqYTAtLVHSAZ4BQVVfeXFMUEJFc2NsRUlQaC04eVJNVWVuRzVlcGplTmVhdUpXYlNCVTRrZVktelNIQ0ZLNHkwV1dHazBiY0JxSGYwc0RZNTZRTWdBelIyOXdvcmxuNWhDM2RLTDg1OG5JRDFoOGppeElDeUhFQzZ1MmJCVS15bDdtVWZrekVoOUphaVI4QkZyQk9rcDNMNUZ1VHA5WU1UVTNUTzNzTlE?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "사우디 수도 랜드마크 파이살리아 타워, 후티 드론에 타격",
-     "snippet": "관련 보도: [쇼츠] \"내일 타격한다\" 예고 후 '쾅'…사우디 랜드마크에 드론 공격 (연합뉴스) / 사우디 수도 랜드마크 파이살리아 타워, 후티 드론에 피격 (MBC 뉴스) / 후티, 사우디 수도 랜드마크 타워·홍해 발전소 공격 (KBS 뉴스) / 사우디 도심에 울린 사이렌...\"통제 불능 상황\" 경고한 이란 [자막뉴스] (YTN)",
-     "tag": "",
-     "published": "2026-12-06T21:12:44+00:00",
-     "sources": [
-      {
-       "name": "조선일보",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjZ6Ry1aVzFBMmkxMl9fWVg5YUJKWlkxTDF5UEg1cTd0cTh6cWZCMXFkdWN0dW40QmlDNk9mMTB6ZGd4UW51TmdqSG1rTmRKVjYyWWlFLVdaeUZhSC1tQlNvdDlicW5pd2hMTXMzYXEtbjRYN1J2bF9VVG9Sa01kM1FGV0NtSlAtc044SzU4dk83aHBXSVk4U3ZYcXhWUQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hY25BbmptQkw1T0tQYXRFdUhDNEZIQmltazB6czIxa04wTzhWMk5MQWZQaTFONlBSUkRaTjctS3lGLXZfUVJWbFRjSWxpNEVGdDlCeHRHRWtqWENKQTBUZTd3QWhMdl9jdnJwX1dxbTdMSTZUVVHSAWZBVV95cUxOMVFKRngwbHRNaXQ4aFh2RE1mS1dnYldOa1pFZ1d1Z0xnMVRtRTFBRVMxR1EyNDYyS19FNEV1eXBHYk1SV1hkSUxJR3pwejNkZGZpc2RtNlRFanN2YkFMbjhmZ2hjd1E?oc=5"
       },
       {
        "name": "연합뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04Mjc0aHRMRVhQc1h6cEtyaDVtLVVRWFJLOHp1aTNjeDdtN1V1MEJzcmxyMG9uTGNsbnktekpERWVxcHJJeXh3Smlhbkx6Y3RMSkZwdmxmOEx2UzTSAWBBVV95cUxQaVNvLTVTY3VOSWh6dEljMEF4UDkyOXJzaGliWnNyVWQ2T0l5U2ZPaWpuV2ZaUkpIYmV6LTl6UDZLQUo1aUpPQlZDeDY3T1EyLUhHUGRrV05VV2xDUkhmVnI?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NQkJNd3ZmdzRCU3pXb2FtVnJTUnRaZHkxY1h1eUVsMVhyWEY5djJTWXNJWlIya3BJWjFZZHdhOXoxNGFMNzdHRjFfNURqNGVPdzZoLUxtelhfRmfSAWBBVV95cUxNYUpaUFM3anF1dnMyU0x5OGtJMmM0UGlneGQ3NUVpMWlyRnh2anJZSE56aFdUYmlSQmFlamVJbHl6LVpSWjU5RGtkY2w0aXR6dGJpejcxUU1Ha2d6OEtNNVM?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "아버지·아들 나란히 징역 7년…320쪽 판결문에 담긴 반얀트리 참사의 전말",
+     "snippet": "관련 보도: 6명 숨진 부산 리조트 화재 시공사 대표에 징역 7년 (연합뉴스) / “보고서로 책임 끝 NO” 소방감리에 3000만 원 주고 ‘위험한 준공’…반얀트리 6명 참사, 삼정 父子 각각 징역 7년 (문화일보) / ‘6명 사망 부산 리조트 공사장 화재’ 시공사 경영진에 징역 7년 선고 (동아일보) / 부산 기장 반얀트리 공사장 화재 1심 징역 7년 선",
+     "tag": "",
+     "published": "2026-12-08T07:12:00+00:00",
+     "sources": [
+      {
+       "name": "KBS 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uUzhzLUFhTmxWbzZuX3paYWttdGJJWGxVcTNrcTkxNkdvT2NVVHVGREJsNDRMMVhHX0prYXNpSy1HWl9fWkZaTmg4NmlxR3VHbnlVNm80YTZqSlk?oc=5"
       },
       {
-       "name": "MBC 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UM0FXWExhNlk5Vno4OEZfUGpybXNOSk5lTWkyOFM5UGQ1OHU0MTliRUVVVVhhY1BNSnh0YTlvX1ZOZklkUktvWG5JOUIzbUNGVlNKWDYxTzZvcWx1ejQ1dHVUdm02djhhR181Z3M1dmg3V3BD0gF0QVVfeXFMT1lqWGpYV0ktcHFrTjVrb2NLLS1SUDhHcWhBUUl6RUpFZHJBN0pBZjdjYlJMeE1zbVd1OC1zdm1qV2xoT0Ytc0NGa3JTalNsTzBPOUdrNDl5ZkhJZURrN3JDUlUwWmloVDJNQ25ST2UwdEVBSms?oc=5"
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tSko5dHJzZk1rcE5tUUlERmhtZHllaDlBV2hhNkVyRUFMX1RfajVyV2QyVWhtWGxEcDY5dWtjMXQ5U1hfaTRhWXhYdXh4clQwekxCS2ZGNnFtZEHSAWBBVV95cUxOcmc5R2Fmc0F2cjRVYm5TY3BmaDEyS3pXcG8xWHRzZ1lQVEI3Mmh3OTBRSEJqaW50U1pITGlUaEw3WG9Ca2JpbnlYYk1QcWRXak1BTFRIWlp0cHNMSjRBd2g?oc=5"
+      },
+      {
+       "name": "문화일보",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vbHdhckJBLVR4WVYzaW9CQmg5T193cm4wYTdzTnk4YnY4a09qLVpJZ0tGY0w2R1EtY2hJeVd3Y1lsMUhWOFNmU2lvZzd1dXU4?oc=5"
+      },
+      {
+       "name": "동아일보",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6dXZ6VVQtcWQtTTUwWU93U1Y0MVRzSmhyQ0FPOUlZeDA4bXdmR0NISjY1N1lGTXZ3UGdVb2JuZ2VvV0hHbDJhcW1NOEhwcG1ESDZXbGJ5WGpsXzVGQUYtU29ERkFiaUd4Y05sWmhVaERkSkstVWfSAWZBVV95cUxNclVBMGF1ZURCY2F6ZkFQX0NxNXRESklVWUJ6VzI4Y054OTdwVm1GbC1WM1dsUkw1c281ejNnb1ZSVzh5M3JJRmxQNVYzOHJDdlViUGRqRy1jWFgyQTBxNk5ySU1PSlE?oc=5"
+      },
+      {
+       "name": "경향신문",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96WXZrS3dpUzRWOVdOTmpONUt2UURYdUJtUENqN0E3YVZRelpRZks0LVljRGJsVG9ISGYzNkZfYUhrQzIwN21wUjlkR0pxNTRMN1hTMlhXWGx1QQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "촉법소년 연령 13세로 낮춘다…법무부, 형법·소년법 개정 추진",
+     "snippet": "관련 보도: 촉법소년 기준 연령 13세로…이 대통령 “일단 시행해보자” (KBS 뉴스) / 촉법소년 13살로 ‘한 살’ 낮춘다…모든 범죄 적용 (한겨레) / 청소년정책연대 \"촉법소년 연령 하향 방침 철회해야\" (연합뉴스) / 촉법소년 연령 만 13세로 낮추기로...\"국민 불안감 고려\" (YTN)",
+     "tag": "",
+     "published": "2026-12-08T07:01:00+00:00",
+     "sources": [
+      {
+       "name": "경향신문",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SVd4VzB0TkJOQXA3OFAyX3QxOGtsUVR2Y0RaY2xNdUVDYmRVRmQtcEw0bjl2NEJDVi02TzdxQVRQZFhFYXNPOEQ2TFpwSHc0MFI0YU55U3lhdw?oc=5"
       },
       {
        "name": "KBS 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Zd0NVNFdaRExTWGQtZHZMdmlMX0xKWTBSeGtHcnVqWncyVnVyS0NIOFZFcU9aTXl6QmRHQlRhVVJvYXk0dXM0MG56SGswN1RadjlfZ3hGS3VfQlRvUy1OclhhT3JiaEVtaFB5THdR?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWb0tGbkhZN0draklyUGtxY0N6NlVUNjY4RjVacm1iTjdUZG5JVEZVWUZRRDFqelZnSlo0V0RWVnVhT2JiY29LcVhRSVhOUVVyY3VyMDJhSVNKbFE?oc=5"
+      },
+      {
+       "name": "한겨레",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wZTRoc2o1NV9Jb2tMd1FPdDhhODhTaTlPM2w0VHFTLXVpOWRUNHVGNFdCTzlweXNYN1kwbkVsMk1ncU1DM2s2YnpncWtaS01UVl9DTzZGYmhHbWNrUDh1Q1lDdVN4RFdfZS1n?oc=5"
+      },
+      {
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pZTZhX3p3WlR4ZGNid3JpSERndHh3RzdtS1NZRlh6NVAwcGxTa3Vnc0kwQkx0NG1mcWJFM0ZUY1hnWjZ0ZDVsRzlpYlhxbE11aURSRDJmYkVaekHSAWBBVV95cUxOaEtKamdBOTVHY1V1OC1oMllwWG1STGQyU1RlUHlQSlhFX29zY3QzZTdnWDltejhxemRBN0x0TVhXX2lLa29aS1lkY0R6QmFubnFjZHdHUEd1UmRPNHp6LVc?oc=5"
       },
       {
        "name": "YTN",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VYUJ1cnpVZ2J6MjJLb0NXVzBwX182ODdhRGNSVjJDdkgzek8yZTFZaGpLVm5qZVdfZktjNW1kZzV1QVJYSmlyS0VocW5zRWk4VzhlUGdZQjVJYklRZXc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92NzVyYzFyV2cweTBKSGZuS2NEYzdKcDRxRnpsOTBOWWx1WkpnOHZJTXUzLUhUelpObnJIVk5FQnlmWnZDcE0tMjg0RHFDYXpfckhPS2dnQm1YbmlXeEE?oc=5"
       }
      ]
     },
     {
-     "title": "美중부사령부 \"오만만서 '이란 봉쇄 위반' 유조선 1척 무력화\"",
-     "snippet": "관련 보도: 미군 중부사령부 “오만만서 ‘이란 봉쇄 위반’ 유조선 1척 무력화” (KBS 뉴스) / F-16 추락한 호르무즈 해협선 미·이란 '조용한 전투' (MBC 뉴스) / 미, 이란 봉쇄 뚫으려던 유조선 또 타격 (OhmyNews) / 美중부사령부 \"이란 해상봉쇄 돌파 시도 유조선 또 무력화\" (뉴시스)",
+     "title": "[속보] 민주, 9일 조희대 탄핵안 발의한다…처리 방식도 최종결정",
+     "snippet": "관련 보도: 민주, '조희대 탄핵안' 공개‥\"계엄 당시 사법권 수호 안 해\" (MBC 뉴스) / 대구지법 부장판사들 \"정치적 이유로 탄핵제도 남용 반대\" (뉴시스) / 대법원장 탄핵 정국에 현직 부장판사 \"유신 독재의 명분도 개혁\" (JTBC) / 與, \"국민이 듣고 판단해 달라\"며 탄핵안 의총 생중계했지만, 일부 내용만 공개 (조선일보)",
      "tag": "",
-     "published": "2026-12-06T20:32:30+00:00",
+     "published": "2026-12-08T06:41:00+00:00",
      "sources": [
       {
-       "name": "연합뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DMXE5VThCc19UTmEtbDE5ZmpWOGF6NER0b0o3U1hNNGM3amdaYlViU1lhMlhmcHc4UTJ3QXdNdDFrSEUwc1VuOWlkYlRxOGpZZVFLbmVMXzVNTEXSAWBBVV95cUxOQV9LRkNCaXJuT2xqM2prYThLaGVyVGk5cThCdDlhVUZDVTdzeExNQzhFdFJneS11MWRuOFZsZE9wbEs3RjloOEx3ZDZ3RzRfLU95b3NhMXNjdzdNVVltOGc?oc=5"
-      },
-      {
-       "name": "KBS 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtLUJ3S2oxTTJnUDQxcEJKWDU1WkMwcGJ4TUhvX0J1RWpkeVdEMVVkLS05b3Z5UkVCNnhYb1lXUVhic1ZtejVuV2M3QWpwckVaLVAySTN4TVo0QnM?oc=5"
+       "name": "한겨레",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91VE1yV0RjTDRYRFpoOTRDYVU2UjVMYWhHVmVERl9XQjFwNXRHVEd3RHIzbkJuRlY4UVBWdDdJemdDdWNFblFGWVg5b09qN1hKZGJFUXJHd0VrbldjTE1CSWt3b0tJdzRVVVFNbUFfSF90a0Zh?oc=5"
       },
       {
        "name": "MBC 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LUEp0eUlqSks3RHBETE5YOHZsTmhUcXlFQWlBZEJGMDZtMmpxR0g3WWx3ZzFKTkZSRWtXakNWRThla2Z1T016bHo5d0U4aVF0TmJSc2Z5NFlKdGNsOXJ1Ny1RSm9lVlRIb3dVVXcxZVJDZmFm0gF0QVVfeXFMUGZ1dERkN2RZS3Y1cXctSGJmVFpLN1dvMUpIaVhmZjBqVGZXUlFGVGw0NlRWbS1oU3FPcF84VmtZc0toem1RY2ZsWHhma19EMW9FSFFsOUVZU0F1Y1FKWnhSbU83MUk5MmtJY0wtS2xSMW1iR2Y?oc=5"
-      },
-      {
-       "name": "OhmyNews",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBR0xydjRTc2JTS2FBRmtuUEhiajZxR0RjLU5Lck5iQXUxMVlhMkM0NGdDaXpRSXk5X204Y0x5T1BsSkVjTkpjaDFpYTFVVXQ2NXZIUTlJWEZiRUFiZXpnUk9QZXAxanNLRjVvcUVFQmtsY3JrSTdZ0gF0QVVfeXFMTl8ya1ZTaXgyTzBlTkhYWUUtM0RpM3VlbEhtS0RyWnBKOTNMTV9iN0NQSzR3dE9DWlhCcDBmZXRYc0UtcjZyUExDTHFBWTdGc1FZMThoWk1WWEk1ZWZXbHlDaG9SRUoxd2NBVjZGUzJGV0toNHg?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5RTlEVVJDajhJQmN0dE9xaURuN0xrUTNvb3pHWHF3Sk42bnVTSlBZX0t3Tm5ITWo0VXNRT211ay0zbFNZY25hZzZZQTZnQ0VBVHh6UmIwV21meklocnJ0SGRhSml3NXEwNHg1bEtZNl9jT2lvbXlmZ9IBeEFVX3lxTE84b3R5cF9YaXlIRmNvQzZBQU0wWDd3NWFkY3ZQTjlKTXF5Q25CdkthWGF5dXpNSHJydmpIQWQwS3N3RktsbFlJbG92TzJRdktJb29WdW5HWkFDM01lc1JkOVRpcDZEZ2lORmpJZ3BIUlo2aTRJdWdqVA?oc=5"
       },
       {
        "name": "뉴시스",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJRkhrYTNTRE42b0xZRWg1MVlvRUdWRm1YRzlzRzVfVjRidkMtVkRhWVcwR0E4MnYtaWFmYmt5eVI3Q3pob3FGUWVVQzRsczROaHhGQTk0XzlELTR0VDR2Q2o3YXDSAXhBVV95cUxOT1V6N185Q1FlWE9RWElZTkFlMmJrR3hoaG95akZwM20ycjV1Q1l6STR1aTBXUkxKaFRjaVRrNWpkbng0ZVFjZ1FoTnlpVXZodnlZMW5LUXBYWURPUW5YN1M3aFd5YXhFbEJDLXFzTWtIcEJOckM5OTc?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "한 총리 \"영덕 회동저수지 하류 주민 신속 대피\" 긴급지시",
-     "snippet": "관련 보도: 영덕 저수지 제방 유실 위험…주민 100여명 긴급대피 (JTBC) / 윤호중 행안장관, 영덕 저수지 범람 우려에 긴급 조치 지시 (연합뉴스) / “이게 무슨일이야” 한겨울 쏟아진 폭우 저수지 시설물 붕괴…포항·영덕 주민 대피 (경기일보)",
-     "tag": "",
-     "published": "2026-12-07T14:28:48+00:00",
-     "sources": [
-      {
-       "name": "MBC 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GQ0p3Y05JRng1YTBZWXE3X2hGZ3ZYQjZqenNZNjNndVhsb3ZuQW9tR1ctR3YwVGRfOWpjR1EwUGk5RUZwNF94Sjk3Nnh5dlh5a1JuOHU2dzByV0tIc1B5dDlXOWR5dTZESy1yZkFraU1NcTllbUFUWtIBeEFVX3lxTE9Fa0VzaEhKUFNXOUhrckJFTGVsZklyZk1RQm9ES3N3dlZZdjFiRExySTFsN2lycXRmNlJ3bjNKVHdKQ01TaVdyTmktXzQtWnh0c3prU0t6ZUVwaHRCZ3RUMVNuSjBtYzdQdmt5UF9SWVdDbnA0LWQxRw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxak1MaklxWGpjWk9UQWVrZndFUHpPSkNSSXJSOEt6QTY2VDJudTdvc2U1dWotSnQxdGRhb1lsTVk2TDVNYllpZ2I0ZkRnNEU0a2hFRW9ET2pBYkZjTWMzUXRJZnLSAXhBVV95cUxOYkM2ZUR5LThoZG9BTV9wZkl1eGRLUWF6Y1FqdVkzNjhfWFFKQzVIN1FoV01SWFBuWDBqdE41QktpNFo2c1JIb3hzZXhpUVhhTkdQRFM5eEJZa1ROSTFXUG01RnVZbC1sdDI3WklXclREZkdHN3pJZFc?oc=5"
       },
       {
        "name": "JTBC",
-       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Hb25JUHpvR2o3cWc1eHIxTXllTTRsdURkU2RJQzUyZkNjMW4zUHBFbjVhaXZnbjlpcEkxWTVodm1Gb3dVVE9nUFZpMmROazdxdDZ0UQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yTkg5ejYxZmhUbWcyVGx0N0dIekpYX2xNVllMMTg2aUlpdmxQN1U2YXZwQlZvMXdlZ1M2SkFjWlBNU2llaE90OXBLejNOYXc4VXNTbA?oc=5"
+      },
+      {
+       "name": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZEpMd2tyZlZpZENTWjBzVFBOLUhrUk5PZjRJWTBJVUNoRnZ3d0gzWEc1YmxkaWZrejBRclhCQktzT1licDNKQ2U2M1UxbWxrSkJxbmxpWUh0U1Q4WmFCN2R5eW5sOEZ0NHZGbTdOVF9PRTNObjZQNXRkV2tUME9VbmZySHlZWmJkcDRiWE40MDU?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "뉴욕 지하철서 10대 폭행으로 사망한 중국계 이민자와 관련해 알려진 사실은?",
+     "snippet": "관련 보도: 中요리사 살해했는데 18개월형? 미국판 ‘촉법소년’ 논란 (조선일보) / 트럼프, '中남성 폭행살해' 흑인에 \"그는 동물\" 맹비난 (연합뉴스) / 뉴욕 지하철서 중국계 이민자 사망 이르게 한 10대 살인 혐의 적용 (경향신문) / \"아시아인의 생명도 소중해\" (뉴시스)",
+     "tag": "",
+     "published": "2026-12-08T06:33:27+00:00",
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03NnNpRU13SDQtcDI3NUxmYjBrRUV6QTVjajBzNkRvNDQwcWhEMmo5WGhxYTU0SkN5bm5sVWJGYm93ci1kWUVRRnZ0RVMyTWZnWjZidWI4cDlGVXZ4N2fSAWNBVV95cUxPTW5Gdjd5cVQ0QjJIbDNtSlBxQjJwMy1MZ29GOFEyMXVjcHRzY2hXZENVX3FNWTc3allSdFdNVEowLWpoVjdaWGYwV1ZUZmZQb0dIOWJtajEyQXE4Y1psS3pZRzA?oc=5"
+      },
+      {
+       "name": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbHU2VXhQS3NuclZ0NlhIckZXMVhQdV90dDFTbXJyemhrSWF1TlNhUTFmeGVrMU0zNHI3Z2dtMnVyaVhYbEUzMHBaLTVEaUwtaVp2cVU4bUtLVVIyb1cxa0NnT1A2ODJBaDRCTEdONVpKa0dFNEJadWVTa2JabEtTbklPSUdhakxNaGhIRFR5dDFXdlQ1ZDlYWEVOSDk1dw?oc=5"
       },
       {
        "name": "연합뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zMlNESlV5UUdIMkdsSlVWeXQzRkRCUDRHMml0SWJ4ZUcwb2h1OThxSnFQMEJOV1ktSktCTXk2QmhETlVhOFlNV3BlNURBN21XUjN6YkNnaERsTVnSAWBBVV95cUxNbXYwUjU2ay00T0lfVXNqTnVYRmlWZmdGQkhxUHZLMkUyZGkwODZPOUFLTFMzMVE3WXp4NnE5amZlZFJHXzNTbVFXWm1XLUpoOHh0YjlXZGIxUjBjUXlpdWU?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmSVQtaXVLZDJOM1k2Tm5YOFExS2F2WnIwb3Y3bnFERjlfa196bWlGVHJYTXZoSjJRN1gzakhvVDNoNVI1QjFnRjVDN2NRWDJSYjNQMDVlN3RaWFnSAWBBVV95cUxOLXFVYURwY2ZybE5TTlZyeHQtWG5mQTlETWFGMGoxV1g3NzB3OTVaX0lYblBiaFJ1RndCTUcyMkJsREFxWmJsSVVtX0tqdzFHOF9fRi1NSm5iSUpha3RTb1A?oc=5"
       },
       {
-       "name": "경기일보",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6UldsTEVzNnI5VW9FOGMwWS00MnlPcVl0XzRKRDVKRW5kWDNlakVQZlVTNWsyZ09LUUhGS2xBU1FCclhsc3lrYVc5Szh1b1d2YkRicTJlVGNzY3c?oc=5"
+       "name": "경향신문",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZWlfbW95emdXbFhvMzRMNmo0TjdRUEZ5dTViNG80VFBSdzBBM2V6dUlLYnFRdHNETzY5eVZDOElzSjQ4OFBNTVlBZ2VKZ1VuVTA3Z0NaUHFDdw?oc=5"
+      },
+      {
+       "name": "뉴시스",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95ckdyTl9HSGd6b1FZNGtscTNWRExzTTJEOVBtdEk3eE9fVUJ6WHNVU1puNFVwTmkxb3p6VWoyeHVSX1hvYmNCLUNMME1zamNVUkFYTi1kWXZRTFZ6U1lyUmhGb2l4dw?oc=5"
       }
      ]
     },
     {
-     "title": "‘흉기 사건’ 중학교 다시 등교…교육청·경찰 ‘학생 안정’ 도와",
-     "snippet": "관련 보도: 모든 학교에 전문경비인력 배치…방문예약 없으면 출입 금지 (대한민국 정책브리핑) / 택배기사 위장해 흉기 난동…잇단 강력범죄, “처벌 강화해야” (KBS 뉴스) / 위치 추적·관계 강요도 '스토킹 행위'로‥법사위 소위 통과 (MBC 뉴스)",
+     "title": "제주도 일가족 사망 울컥한 李대통령...\"빚 문제 대응조직 구성\"",
+     "snippet": "관련 보도: “빚 때문에 괴로워했다고”…李, 제주 일가족 사망에 울컥 (동아일보) / 결석 후 연락 끊긴 9세 초등생…아파트서 부모와 숨진 채 발견 (머니투데이) / 李대통령 \"감당 못 할 빚은 파산 정리\"…전국 금융복지 조직 검토 지시 (연합인포맥스) / ‘빚 때문?’ 제주 일가족 3명 사망…이 대통령, 채무 지원 검토 당부 (제주의소리)",
      "tag": "",
-     "published": "2026-12-07T11:39:00+00:00",
+     "published": "2026-12-08T06:02:37+00:00",
      "sources": [
       {
-       "name": "경향신문",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FLTZzbEdTeWNjN08zRXlzVzZQQUxYb2RiR1E5T29aNk8wYVloODlhTWx0c3VoR01WaGlfVm9NU1E0UG1la0RZcmhXZzFzZ2h5TlZfN3EtNFVlQdIBX0FVX3lxTE5DajFmV3VQdjRYMkR5YUF6eGpBV3BWcTRHVGVXSXZrcFljLVFrUWtIV29qNkEyVHZqVGNCSENXOWRLRXl0SjFnbE4xcmllZFhjNmtmZ04yNlg3RllRckln?oc=5"
-      },
-      {
-       "name": "대한민국 정책브리핑",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZ2xfbUV6Wl93aXpqMk5LX203aHVrcnFYTG54UjFMN194Z2pNLW1wU1k2anM5cFdyYVZYYzhvMnBJQ3JnZmZYNUJFbmdXN0tfRzVGTmF4c2lwMTFKZVpjWjBPVEFwU211eFZTZg?oc=5"
-      },
-      {
-       "name": "KBS 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GMkJ4UmlQT0xMNTdTQ01LMnpTaVU5VElCaHVHbkpwQnljM0s0MG1mNy1fU1JENUFZclUzRWMwb3lXSUVESGhXR2tLMTMyY21pOEhFb2tzT19hd3FkcGFKdnBySHl3QQ?oc=5"
-      },
-      {
-       "name": "MBC 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CSV9XYXZWTVVzdWh5al84Slp4MjR1aFlvdnRBTURyVzZCbVlacWx0b2hYb1hiOFJfYy1vWVItaGtlOWtXN1JhbDlXXzg3S0hRSHM5QkhtZmIzUE90ZXFpdldwY2c1LWRvLV9LTWxtWnpxYmhVYjR5ZtIBeEFVX3lxTE1JN01JRC02S0h6V0J5TzFQVmt4QXpBWS1KM3VYS1czVGdVZUY5UWg2cVFzMC1vaEc3b2paZE12U2JINXlOLWZVMzJLbS1hN1lPdHlIOTZyN0c4WEYzQWV1WV9nNWxkWjZlLUJqR2VYQVFpME9HbkZCbA?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "내일까지 동해안 최대 100mm…모레 강원산지 폭설",
-     "snippet": "관련 보도: 여름 장마전선이 왜 지금…‘이런 거구나’ 슈퍼 엘니뇨 실감 (JTBC) / ‘대설’인데 눈은 안 오고 곳곳 빗줄기···남부는 돌풍·번개 (경향신문) / 대구 69년 만에 12월 일강수량 최고치 경신…난데없는 겨울철 물폭탄에 도로 침수·빗길 사고 잇따라 (영남일보)",
-     "tag": "",
-     "published": "2026-12-07T08:06:00+00:00",
-     "sources": [
-      {
-       "name": "KBS 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BbmlsNDJ4dWZFU29mOHRKaS0tbXFKZ1ZYbkNQaEVJRGtDdlFSR3E5VzhjQ015QXVIZVAwMk53eGxrNnNwTHJlT2RWNTJtem5PNXBQTEs3T2ZCWGs?oc=5"
-      },
-      {
-       "name": "JTBC",
-       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzdXI0a1RwZXF6eXMtN1hVRWFFWEZFUXRVN2JlYVFPbHU3bmEwMlJxMDhvYTVscjItX2hzdHNIbklBMHY5OGZSV240Z1VjNkMtRjZCSw?oc=5"
-      },
-      {
-       "name": "경향신문",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sc0pRbTRqek94U2JPd2p4NDFwT192eXpfRXVyRm1Xd21QcHVLZG5uOUFqbS1oX0dNV01vSVF5R09fMUlrSnAxVDNiejN0OWpQcThjR0hmR3dNUdIBX0FVX3lxTE1WYzFONnhteGVWNkxhN1pNWUZaQmtEQXJ0dENudUtJdldtb25iSTEzb0hwLWhOMnNtTkVZWXltYV9wQ0xFX01UdE01OWxWc2tNVVVjTjB4ZU1QMGNyaDdv?oc=5"
-      },
-      {
-       "name": "영남일보",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MbkZBUlZVWHdVcTRsVFBqdjFFd29KUHFHM05FaHVGOGlXaXVFZmg5cnVUNWJ4MGRIT3FoT1NTS0d6WXpFSXZyMGZZNjFhd0haU2p6XzJzYzhzd3J2ZUJRQ1pmVGIxdGtINFBj?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "시진핑 1기 ‘여우사냥’ 지휘···멍칭펑 전 공안부 차관 퇴직 6년 만에 기율 위반 조사",
-     "snippet": "관련 보도: '천지닝 낙마' 中상하이 당서기에 장궈칭…부총리직 겸임(종합) (연합뉴스) / 시진핑의 토사구팽?…‘여우사냥’ 공신 멍칭펑 숙청 수순 (동아일보) / 중국 '차기 최고지도부 후보' 천지닝 낙마…상하이 당서기에 장궈칭 (SBS 뉴스)",
-     "tag": "",
-     "published": "2026-12-07T00:50:00+00:00",
-     "sources": [
-      {
-       "name": "경향신문",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5acDFxNzB3Ti04aUV2UmlaOWE5TnJYaXJNYlJ4Y0NoNWlhcGk5UUdmRTEybl95N29fcmthcl9iXzg5UmxYSGtucEh3bzYxUkRMUURlaVdMN2lEUdIBX0FVX3lxTE15TTBZRF93R2lOOXhsX3ZkNm5tSGpsQjRKTnRrbWR2eEF5VTRzYXI5NjZoMWpqbTJuNDIxUU0zWDlENi13NzdJa2ZIdV9RX0lETTNxRmpNY2FsYTRKOThz?oc=5"
-      },
-      {
-       "name": "연합뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LckFES05jUkwzal9pc1lqV1M4cVVWZU1KNGJuSjhRMXhkbncwZkMtV0dZcjlnc2ZrY3pvWkk1dkJ4cHhtVlhobERXVTJqRjRMeC1CWjV0Q2lROGPSAWBBVV95cUxQS0NQMmc2Q0NFcFM5cG81QnZjVkRFT1JrS2FhVVN4dy1QOG1ZclByaDdpZnFsZFNQZFZaYndyWUlXaTdDd1hHenhzY3pLNmVIUjAwUHJ5ck5UMi14NVRoS1Y?oc=5"
+       "name": "헤드라인제주",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yNzk3bmRRdGNpWGtPc1Q4TDNkcGZCTXNtUnQ1N3ZaazREdDFETGhvZ05jdHd6ekRBYmRfcG8xRmllaVl3QXlwQVJWdWptbzlBeWV6a3JmMndvTHNDeGlia1BROXR5bDBiNWIyVEVOMnVZZGs?oc=5"
       },
       {
        "name": "동아일보",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SX3l2NzdyZFgwc2JPWU5UbGI4NDZUNW1BSHFUWnM5V3BubmptWC1tVWhGZEYxcXZhUWlZM3ViN2dXQUFDVkxidGQxVERqUllscE4zeWV3YUQzdjNTLWlKdDBjcjJzNFNsR0M3eE5qOVpMUknSAWZBVV95cUxPTFlBN3VuV2RUT2tBV1NNa2JaMXdPdDF0WWV3d0JaRGdMVFB3QV9kckNxUlRnVXpjVGZiUWR5ZXJubDYyajZEdE1TVjFTRDlMZS1sX0VERjF6OEF1NnBPMXlOaWItcEE?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyU1BYWHFURXhraGlLWWxKRlczdC1KSFFkSl84NHluYnlYOFBvMnYzeFFEWG9TbVRWcVItaFBsMHlxbGdaX1liMjJSeUNPU1FoVkZsWUtmNG5IMV92SUlqMnV1QV9mZzFsOUlnTUZQR0U5dkF4ei1V0gFmQVVfeXFMT25zdUFtR2R0SXIyeWxNaVRhdEtyQWptLWJudm1GdHRDbURKcDdBOHJuc0xqRjFLRTNKMVFhTFNiaVc4WmtpdGhyYWFjTmRKNThiSEQzNHNjNnhzbk00QWxRZzNETThn?oc=5"
       },
       {
-       "name": "SBS 뉴스",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqWm1vLTE2UVBNdDh2SXF0WHRvbHFOTGZqQUkweVVzTVlRaWtUSjVvVkdUcmVpWjBoeVp5MVdPbzFIQXhlQV9pcjBHNVhLNW9xZUNrWTVlY2lhb29ERmllM1ZyRTI4TExKU1E?oc=5"
+       "name": "머니투데이",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3Q0E5OW1HR08xb1E2Y0RJN1ZITjF2ODAzTUx2RVc5SHlZMmNQUDJEQXJFOTdRQ0tfOFMtMkFQYWpLc1VvYjFSQTRVQ0s2cTJrbWtBNTU1VnhpUFhFOFBKaEpuQjlHR1lUZkFr0gFwQVVfeXFMUFpqbUdhNHJTQkQ5a1U3TGlLdTM5a2VSczlOekhSc0plS2NSWHp5UGV1NFhuQUlWVE45QTV6WmhUT0N2eDNxczlieXNRTUFraDV2NWFJcHViTWRGclFfam90dHFqRkFfUW9NMmd3MDBFWg?oc=5"
+      },
+      {
+       "name": "연합인포맥스",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rX1ZjUHZqZHRuNDRDSW0ydTNucURBRVpoYWJfWTJHRlhramZIUDZiRkJERDY3ZmFjc1J2VGxPaWExaWpQTEF4bEVOVVV2bzRXRVczajIyanNSdHgwZ2VNdzNoRDRBVWE4bmpyemJQYmw?oc=5"
+      },
+      {
+       "name": "제주의소리",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wOHozcFV3YVNpQkk4dm03aGlQeEFhM1UtV2dsdkhCY3UySFdMSGdzM3VwT2h6NzZLTi0ycjVrNTl2ekxIMG9QaXRYMUo2UmxaMGdwVWZqb2M1eXRJdjhWWnEtNzJQdU5vWnFR?oc=5"
       }
      ]
     },
     {
-     "title": "테슬라·스페이스X 합병무산…4천조대 '머스크 제국' 제동(종합)",
-     "snippet": "(뉴욕·서울=연합뉴스) 임수정 특파원 곽민서 기자 = 일론 머스크가 이끄는 전기차 업체 테슬라와 항공우주 기업 스페이스X 간의 초대형 인수·합병...",
+     "title": "NHN페이코 해킹, 개인정보 570만건 유출…계좌·주민번호 등 포함",
+     "snippet": "관련 보도: NHN페이코서 고객 570만 명 정보 유출‥\"생년월일, 암호화된 계좌번호 등 포함\" (MBC 뉴스) / 페이코 해킹에 AI 도구 '아르텍스' 사용 정황…IP서 관측 (연합뉴스) / NHN페이코도 해킹으로 개인정보 유출…개인·가맹점 606만명 피해 (뉴시스) / NHN클라우드 해킹 피해…외부인 무단 접속·악성코드 설치 확인 (KBS 뉴스)",
      "tag": "",
-     "published": "2026-12-07T15:23:38+00:00",
+     "published": "2026-12-08T05:05:00+00:00",
      "sources": [
       {
+       "name": "연합뉴스TV",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sN3NmUzhLVXZ3Z0NwdjBnWmFta1Y0QXdtVTZLcVVqN1o1QUVianZwOU1ldVJ3Tlc4UkI0TTlkRDNXS01HeEZvSnFXOEVmaGJOekZveXdSZFcxalN3b190cWhEQ1VtX3M?oc=5"
+      },
+      {
+       "name": "MBC 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yb1AxTWF5clNOZ1NONTJFSG5pVFZUVW9KMUpMUGZ6bGRGZFN6Nk1GMF9ZTTJ2dEU3ZTFvZXMzUG4ydEU2VGF5RlUyN2xFSVhQeE5fVFdoOWhOSUxtSHJxWjZ1NEwzTEpTNHRNSVBseERzelcy0gF0QVVfeXFMTkdVRlBkY2pNNVhCMlFvczh0ck5ZVFJUQm9Cd2JoZXpMZnhkMllPZTZVVFk4ZGhLSWtfYURTT3RyQmFZUENDdFFIa1BXOTA2MVFJQks4ZkVsMXRIOXRmZmNNNVJmRXlIV250VERfaEpudThfSHg?oc=5"
+      },
+      {
        "name": "연합뉴스",
-       "url": "https://www.yna.co.kr/view/AKR20261207163851009"
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMd19GbG9CdTFRVzRrWG9kcUNjTllSWlRWb04zbDFIcHBPOTVsa1J5WnhrRmtNTVBhV0NYeHhnR2JZaGEtVmRSYlBCZTFBeTh1T0VRMFU1QmtYcWfSAWBBVV95cUxQa0xyVHlLeUJaZDNwRnloeXpZUEZJS3lzQmp6cnlfVHZrYjdDa0NlMEVPeHJ3ek9sQVEtbnJ5bWNkTDFMdjR1RFcyWndQcTlfOEpFU3Z2V0xXYjFCZDl2OEw?oc=5"
+      },
+      {
+       "name": "뉴시스",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yMllHUlh6aHB3M2JVRkFibFdablVOWEc2bXloVk0xeUZoek5zZkVkR3llaWZhTjRjUGJOUHdiTG1ndXVtUndRSWR1N3pCWnpoLUQ5dTctb2pBQzJwSldOMXVreVDSAXhBVV95cUxOa2V6aDNoMFpYSlB1NGFwUm83QUhZUzRTUkR3aDUydlFnUnQyN2c2dGl4MjZ6aExYQlgwNU55Z0pxeHViQ1pMX0Z6SFBsYzhSclFTczE4X2dWVkxzazNfSmk3QzZiQU1LMThXUWNMa2pYRDQwNWxhbks?oc=5"
+      },
+      {
+       "name": "KBS 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wdnhsdHNvWE5aZlVzY1BXVDMtNDl5M3NHQ1ZSUmt0ZDNHOHlOa1JERjliRFJwd0l4a0RTeGFERHR2RThqdnNNb0RNdGNIV05NcG5GcEVndHVoU01WbW9zN1ZuOGZVUWotcXJ3?oc=5"
       }
      ]
     },
     {
-     "title": "네덜란드 통상장관, ASML 옥죄는 매치법 막으려 미국행",
-     "snippet": "(브뤼셀=연합뉴스) 현윤경 특파원 = 네덜란드 통상장관이 자국 중추 기업인 반도체 장비 업체 ASML의 중국 판매를 제한하는 미국의 '매치법'(...",
+     "title": "조종사 없이 정찰·타격…中 해군 무인헬기, 주하이 에어쇼 첫선",
+     "snippet": "관련 보도: 터미네이터·스타워즈 현실판...'주하이 에어쇼' 개막 (YTN 사이언스) / 中, 스텔스 무인기 GJ-12 두 가지 형상 나란히 공개 (연합뉴스TV) / [영상] SF 속 전투기가 현실로?…中 에어쇼서 실물 크기 모형 공개 (연합뉴스) / 中항공기 제조사, 에어쇼 첫날 여객기 250대 수주 (뉴시스)",
      "tag": "",
-     "published": "2026-12-07T15:23:24+00:00",
+     "published": "2026-12-08T04:41:53+00:00",
      "sources": [
       {
+       "name": "뉴스1",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QcVk4QXMwNnBpbzNoLTRhU0VvM2NKMG5vU3pOZWlvckZkRFJaQ081THBWczJOOVVUdnB5VXJ5Y3lOdzQ1eUVIQjg2RG5YVDBzZlRRODVkV2hOX1VwNEE?oc=5"
+      },
+      {
+       "name": "YTN 사이언스",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONUU4MmFMNElJMHNLSWx4eWVodEoyOElHMkd6XzVMSnREZ0FZQXFsZUFvYTh6WTJ5YlJhMGtsNUk5aENDaGNjcVIyUWVRVnFCS2hkMHdsVmh3alNMS2hKOXJfWldDVDliZ2kzWHVoZ0VERnY2ZE1RalM4UFJPenlYUHhKVXk?oc=5"
+      },
+      {
+       "name": "연합뉴스TV",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xUXhaVFN0X2tJWnBLZW5NRWtxQ1ExQWVaZ2tHYjdmU3VkeVFxazBoeXZfeGJ4QTI3S0NwRmw1WFdOWFRkZXpzSk51MmpfN3Rydi0zRGdDRkI4RFREYnJmRGtyNllFTmc?oc=5"
+      },
+      {
        "name": "연합뉴스",
-       "url": "https://www.yna.co.kr/view/AKR20261208000700098"
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IZ3F4Nk5KQnpxZThwRVcyLXIxaHpWZWtRX3ZJZ1RlbUJWUjdEbzRZcUFYbzhCTjVlX3UxanIxZUJ0WE56SUQxTkQ1blFJVnczOVFIQ1dpU1Bqd03SAWBBVV95cUxPV3N3OVU1WjJmLS1zOGw5emlscm1JaHJlRkpXRFZ6TndvXzZhakZkWFI3T2FMMDRRbTJreVh2bmpPRWtPNUY4cE5feUdqUzkxcVpGRUNleG5xWXk5X0tGazU?oc=5"
+      },
+      {
+       "name": "뉴시스",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14RVV4blhMVHFJeUVPb2I2dFlFRnRxUFhHeFY2SzJ2UVFxamF3MDUyYU9LdkltN1YyajZseVhrTmwyTF9fQllRWWNRWDhCaTA3QWtuV1RrbncxbEwwSlRtY1B5dWfSAXhBVV95cUxPTVNEclozTFpYWlBEcXVzbmJHR3U2cTB6eThRNUswa2lmZDlPekVVQnlqTGNsSy1xRWtMUm1xSDBDUGVPNUlubjNnWnZhb0FuR1NURWhuLUpHazBDcEZORVBJbjJzRnEwSnMza0swamlYUGlsWHB5SXY?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "한준호 '거짓말 논란' 일파만파...\"의원직도 사퇴해야\"",
+     "snippet": "관련 보도: ‘거짓말쟁이 장관?’… 점입가경 한준호 허위발언에 野 “엽기적 행각” (문화일보) / 한준호 ‘연세대 서울’ 표기도 고발...‘학력 누락’은 반부패국 배당 (JTBC) / [단독] '원광보건대 학력 누락' 한준호 고발사건 서울중수청 반부패국 배당 (MBC 뉴스) / 김현정 “한준호, 장관으로서 결격 사유까지는 아니야” [김은지의 뉴스IN] (시",
+     "tag": "",
+     "published": "2026-12-08T02:41:00+00:00",
+     "sources": [
+      {
+       "name": "YTN",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xY3BnZmpfcWlmNERTUlY3OVpPV25mcGZnc1hLWkV0VFBjM0pVczhvc0VkeFJ1QW5YcExpMEI3cUJMU2ZMUmxPWkljRFhaeW1BT1NaaHdHOXptMmN6WFE?oc=5"
+      },
+      {
+       "name": "문화일보",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9scGtQYi1nb25rRGktMko0WVI4OFJyaHZaaENLOWIzU0N4MEl1NVZHZGhHZ1VlaVM1Sk1mRWROdXVvLU9oSU9QMHZwTUdMRnZo?oc=5"
+      },
+      {
+       "name": "JTBC",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zNGZXY19FM01zdFB0TEtFUkVOU2JhbFA4aGFSWjRiZGpuVXdjSkRRN3NENGpwRG1jMFZidHlhaDVNXzR3MS1DdHBCTG9GOW9laU1ERw?oc=5"
+      },
+      {
+       "name": "MBC 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43NDZ6OGlYRFYtdVBRZ2U2bW10eHRnTVdYVEVEekVEeVAwbUFXVlloTkNLZlM2cS0tWHJCRHRKZTIzbEdOcktEYmowWV80MUQtM0VhT0xQeXNiakJwNDFVT0ZmbHhLRGlNLXVOOTVrMkFPQXdnS2130gF3QVVfeXFMTXdpOVNJWTdOZUt3aW9sS2phdXZaRmNPSzlSaV96RWU0dndNbmxXb25wRlhRcWFOSUd3ckFOTFYxZUVwNlQtbXdnRTlYcGRvVlFSX1hjNEVlR0RaOGNOOHMtNE54bjJHS1U4VXVfSUttVXpveUMzSTg?oc=5"
+      },
+      {
+       "name": "시사IN",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kY0tTU0F2V3dTcXlTY0pCNnNyRHljVlFTaE1YdHZ4dk1UOFpiQkxTdkFyTlpDcTE5UmpDRGZCaWItSlQzT3FjcXJDLU50M1Q4MEZvZHo3NjYyYVBmWXg4c0UtTDNVY1ZhLWc?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "“부산사람다운 화끈함”··· 전재수 부산시장, 일본 차량 구조한 버스노조 지부장들에 감사",
+     "snippet": "관련 보도: “한국인은 못 참지~” 패딩 10인방, 폭설에 빠진 외국인 차 에워싸더니 [영상] (한겨레) / 日서 외국인 도운 부산 아재들, 버스노조 지부장들이었다 (국제신문) / `와따 멋집니데이`… 전재수 시장이 공개수배했던 `부산 사나이들` 찾았다 (부산일보) / “차가 빠졌대, 들자”…부산 아저씨들 정체 밝혀졌다 [잇슈 키워드] (KBS 뉴스)",
+     "tag": "",
+     "published": "2026-12-08T02:15:00+00:00",
+     "sources": [
+      {
+       "name": "경향신문",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtblFkQXlQU3hfSGpJSVF2aFgzTlROcUVXNHpNTHF4eDRsVVpra0t5cVhiWkN6T2lsNFZ6V0FYWHY0LTBaLURYbThHUFZkT1hhZnAzSG53X3Badw?oc=5"
+      },
+      {
+       "name": "한겨레",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TZ0tpYWhhbE5PTFZLSXpKd3lrZ3RJbHJQWWdDa0YyMzFQRGZ5RlZyRDNna3gtalROY2F3bGluWDAxRkluMVBmZ1ZZWWIwYjFjcldRNFE1WHhlanBFVlEwbFJPSlotWXVyRDh4R2ZUa3JvQQ?oc=5"
+      },
+      {
+       "name": "국제신문",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGQwWDZqV1dPQlR4SHktWTAzQVVNTjAydkxnaUVhdkZhb19BdVZGV3hoNzZFbzJ6OFlnc25MQTdHRnZ5MFF5eVhVMmo3OFJzM3FocjZVUzdnc2VxaWhwTzBtSGk2WkxZX3c0UUlZUHY4X1gwYW1jdUJqVS1QT0dCcDJYT21HbXNBWlZEaHFR?oc=5"
+      },
+      {
+       "name": "부산일보",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ec3Boc05FaVFHQzNiaENxaUdKZUczZ3RheWFMVTVKVkpQRHVHOUx3a19qNzhrcnViT2ttYmVRMURFRDhrdkpNSjRlLWtRSXBfdlZUTjY5OGdyRTBnNWtOam9PTFpscnBPMkF3N3JHdzMwVkw0?oc=5"
+      },
+      {
+       "name": "KBS 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZcmFrejRmUmNNbWpCU3k1akRDWjNzRV9LYzk1MUJKUU8zdWhuNkU1VVdfWTF0M0loSFNuUGJvUV9aeG5GOERxaGtSdlVNc0s3Wm9FVWN3OXBuLWU5TmRqQkZscXBRdw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "박지원 “정청래, 김민석을 브리지 삼아 이 대통령 공격”",
+     "snippet": "관련 보도: 정청래, 김민석과 비공식 사진에 \"하도 찍자고 해서 찍었더니…유출 유감\" (연합뉴스TV) / [뉴스분석] 김민석·정청래 '심야 중재' 나선 李대통령…갈등 해결 계기 될까 (뉴스핌) / [단독] 정청래 “내가 진짜 친명… 반명 구분 말 안돼”… 李 주재 만찬서 억울함 토로 (세계일보) / 박지원 \"정청래, 김민석 브릿지(지렛대)로 대통령에 도전\"",
+     "tag": "",
+     "published": "2026-12-08T01:57:00+00:00",
+     "sources": [
+      {
+       "name": "한겨레",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzSTFCZFlDUm1UVkFzX0wxOERtS29JelFkYTJsbjZCWTNaUm1KNGc4TnRNQW4tblZucmhfWlZnNzNaZmlJZVkyZDg3QnpueEctV2ZaSWVRTm5oX2haMUxBelBUUjRMb2pVMHJIUmN1UkJ4TWxW?oc=5"
+      },
+      {
+       "name": "연합뉴스TV",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSOFRTT25zemZYRnBrZUNvTFpTcTNNM2xuaTJMT0E0OWVXQ25JcTJmY0pYTjN4ZXhmVHBPcnk4a25LajNVTmhIVEd3VFdzajZUdDhDRVFHWWxJZjViZDRWLWJxQ1hNNW8?oc=5"
+      },
+      {
+       "name": "뉴스핌",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JTGlEX2ZFZXdHT2hZQkZ6eUVGcjZMS182NE5uaDM4YnFTSDB1ekVSakVqVmxSdDBaWEUxUzU0SVZFZjFUeWpTSGtkRk9PYVRISE8xUDMyUFRCNWFE?oc=5"
+      },
+      {
+       "name": "세계일보",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02empBUnJSZjVkcE9NalNsYU9Yel9zTkJTRVVxM0FiNk9aeEdkaHNSb21MdWIxLTA4WUhkb09xaGRSc1VSNm1jZllSdnlreDJIY1psLUVCdVHSAVRBVV95cUxQZ2syX19oTkhTY3pKUmJpbVFGNTAwMmlwQXhPYWxSeEhEMkg0U0hkYldlR2xNc0xwYXIydGN2elNORnZSbG10eDViRUpuS19mRmVwZ2E?oc=5"
+      },
+      {
+       "name": "조선일보",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2tTYWVnc2VYbmJzY201c2kybHpKenhNNS12QVM0dWR4Q251Q2dWeU1Rdy1MYmlRSTdKR05qTGFFckF0Zm41bHZfTXJYZWFCMnlPMWtKZGEydU9YNnVaNTFHZE0wWXJuYzRtZDRieDhQVHJTeklvY3JPX3NfM0NHb1lzVkc3QQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "겨울비가 폭설로…강원산지 30㎝ 이상 눈 펑펑 [내일 날씨]",
+     "snippet": "관련 보도: ‘강원 산지 대설특보’…모레까지 최대 30cm 많은 눈 (KBS 뉴스) / 고성 향로봉 벌써 15cm 눈...밤사이 눈구름 강해진다 (YTN) / [오늘 날씨] \"우산 챙기세요\"…전국 곳곳 비, 낮 최고 17도 (머니투데이) / 강원 인제산지·고성산지에 대설주의보 (연합뉴스)",
+     "tag": "",
+     "published": "2026-12-08T00:41:12+00:00",
+     "sources": [
+      {
+       "name": "한국경제",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45cjVpbHctQnZIV1kxeUU3alk2ZzRXR3RMUjJTUzFYQWQ1RG9sanV6NHFXYXlHRlhnNVJwc1VNeUpFRVFfSlZzdzJsWjc3WThUM3I2Q1hiVjA0UQ?oc=5"
+      },
+      {
+       "name": "KBS 뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKUE5UYy1WbnpmQ0Q1d0czcUNrd2lWVnNLa1M1VDJCeVgyOW5Hd28wY2ExenB2aG5FSGtHeFpUenZtMTVvQmdNZWs3OTdIMFZfcUdKbV95Q05CVkE?oc=5"
+      },
+      {
+       "name": "YTN",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03cUc2eTYycEl6LVIwUUFXU1ZwdFJTckJ3TURDUldHSWF6dGxIbFJSOUFFcDFXREtUVkpmQXFTTGliZVRyZmk1UloyZDg4Qmk0YlJ5cFA4alhiUllGTEE?oc=5"
+      },
+      {
+       "name": "머니투데이",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3cENxZmpGcjd1MVlQZ3pFU0lORnIyTFlkcUd4WEtIZnVuc3lralNRTl9sdTRvU0JWeWFlSU1QQ1FWNlBvVXFHb0xmenh3cmhpRml6TGw4VHNCMnNoVUx4MkNZUkZUekhDSEJF0gFwQVVfeXFMTWNzZ196bTI1cEdkb2tOSGI2LVpsMEowT1FkOXktTWNreno0Z3RLbkZQbFBUQmM2RUxHenVmWGtyZFZSZS13LXRydmQ1YXIwUGoyM25zYlg4VTVpeExSc0V6Vlp3V2dBWVZ4SE51eTg1YQ?oc=5"
+      },
+      {
+       "name": "연합뉴스",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00WnB3ZS1UZVJPSjI1QWFoT01pZHlDTjNNVHBqcEw1SUVFUnhQekZXUGVLQ25WRkk3aVZ5X0lPanNZTTRDZHBqeG1DUElLTkpwNnF3ZXpVQzliYk3SAWBBVV95cUxNUEJKVjhyUXR5b2xBSGhuVzc2VGkxdmpsUk52dFJObUJuMFRlYkFjNXNqQ0lKNnNDYWMyR0RMR1hoUkRtY1VIazNHZm9SQXB6ZFJuUUFoM1JGVUFmV2lYdEc?oc=5"
       }
      ]
     }
@@ -385,430 +349,338 @@
    "name": "미국",
    "articles": [
     {
-     "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
-     "snippet": "관련 보도: Tesla and SpaceX call off talks for history’s biggest corporate merger | CNN Business (CNN) / Elon Musk Loses Nearly $20 Billion As Tesla-SpaceX Merger Talks Crumble (Forbes) / SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth (Ars Technica) / SpaceX, Tesla end merger…",
+     "title": "Israel's Eisenkot seeks to expand support after announcing new government",
+     "snippet": "관련 보도: Who is Gadi Eisenkot? (KCRA) / A New Israeli Government? (The New York Times) / Israeli Opposition Leader Gambles on a High-Stakes Vote to Oust Netanyahu (WSJ) / The Eisenkot Doctrine (Foreign ",
      "tag": "",
-     "published": "2026-12-07T15:16:42+00:00",
+     "published": "2026-12-08T05:48:38+00:00",
      "sources": [
       {
-       "name": "NBC News",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5"
+       "name": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkk3c3YxR2tDb3pfcmc1T214MjRETzVXa3pSbVZnckRuSVBpM3FmLUdVYmdlUDJxT0RUYWNqejQxampORU1hRE5DTVQ2dnBzT1R2RTJUdFRQcTFOUGNpSmxVNGFmdExEcU83aEU5ZDVPeUhRUUlXbTd5cXFCb2R2Uy1YZmFmbk1TQXQ3UnBtZHBlZElRRkxkN05McjJNUmhzWmxRWV9XdUVLTWVJZTlmUUEwREZpWU9QXzZ1OUJkTmo?oc=5"
       },
       {
-       "name": "CNN",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGTmRfY1pLR3J0d2l4QWo0eHRtVjBlN1ZZblVlMkl0SmZ4NGk0OWlfcEtXYjk0ZWR1cTAyZTBZU0ZBb0g3bHFqMHRMQjZCYVhKOV8xemxCekt1eHR6aUkxRFlxb3k0OHo3TFdCM1A2bUk?oc=5"
-      },
-      {
-       "name": "Forbes",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSkcxaEFiOFBHQ281UnU3MkxTZnAyU2RxRkt1aHJfQjJwNEFCYzRDV2tJcTk1WS1RLTBEUnB5OFZ0QTBLMjlyZGFNN0xnNlkzQmRLOTVDUk9PS3lkOGk3ZVB4V1Y1TElTT0M3MmFNeEpvLXNfNFNLcS1mUlozZnk4QU5vMjdmVmttUXJCa2l3Y09DTkNJV1FEaVRCc29qeGx1RWc1Z043d19RXzhwOEYzQkVFdGZlaUhhUGZGeHlZdF8?oc=5"
-      },
-      {
-       "name": "Ars Technica",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlpETnhQWnU2bzQ5THVDcFYxdGVGMTMxcWFONnJvb3dvZWszSm5KOTJKMV9RLURHSW95YWdNYy1RaUhSY3p3OEhQaURfdkt1d3VWWnlFMFpIWFVuNk5fUTM0Tmx1d1N3eUlMc0M3dkZ3Uk0xR0RIWC1xd0lxYnVTYm9HXzJOUnVZSjBlSGFNdGMyR3otNlI5Uk9fSlpNc1RVM1ZhYWxFQzg1MkNL?oc=5"
-      },
-      {
-       "name": "ABC News - Breaking News, Latest News and Videos",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOTF4VVJfU0pEcFNjVkdsdTlqWkxrZUVYaEFJSS1IRmRuR2Q2enUzZXBQTGtPVHZCZkdraWZuMFZQSGtGcFh1RWdWbHgxWFhHX2FPcG5zaHJSdS1BLWQ0cE95czBpOHYtN2cyT3hOaVVCTmwwYTNXb2JOWGlocVo4SUpYNDdtOUczdXBWLTV4c2c1ZXVyRG1CdVVn0gGfAUFVX3lxTE5rajIyMmlXY01oWlBXVkt3OVdhVXpxR05WdWcwRUxjb1BZcXZNdFcyQVpKMm5saVBldUVUbzJsR0N3NVVGM2FSOFh0RHNnbDJTX0E3MkJiZ3NjOWo5QkJ1NTd1SjVtTFZjMmVzNUQyTnB5NUliQXRFSl8zNVVKSWxHdTFqczN4VWZ1RkVva3htV2pmbWl0ZnBXR3lvdnNWaw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year",
-     "snippet": "관련 보도: Weddings at Stonehenge to be permitted for the first time ever in 2027 (CBS News) / A monumental day: couples to get the chance to marry at Stonehenge (The Guardian) / Stonehenge to Allow Couples to Marry at Iconic Landmark for First Time in 5,000 Years (People.com) / After 5,000 years,…",
-     "tag": "",
-     "published": "2026-12-07T14:40:06+00:00",
-     "sources": [
-      {
-       "name": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGlrTU0yWlUtVXZONG1WSTNTWmRaOHpvRDRWV1RRUy1CRnJxWU5HNHllRTRtYjgtRnhkb09LVnZpQ0ZlcTRFM2ZNMFFFa1ZGOWFVcmFHUHhleS1jMFgxa2ZVdTZQOTBMVG1HZXA1bkFoeU5mc3BmNXY4Wm51SEo3cg?oc=5"
-      },
-      {
-       "name": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDZ1VXRCRzBPZXJMX3BiOHl2b1pqTVBfb21nbFZFRG5jUGQ2TFVTR3VCb0I0dTBVV2p2YXdwa3RYUDRxT1d2bDdpYWpSdUZ4dUduekFfRml5NHZyUzFFU09ucnphRTNTa0Q3UEZCTEtWUDNPZ3FNR3V2UkppVVl6eGxUaEE?oc=5"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEdWX25nSmZLWTlrSnBQM3FHVlFnYjNjU2t0TkFZTkEtdVFPa1A0d0FqRXp5MHRGLTRlQXZPeGs2QU4tcDZoWkFaZmpjblRWbkhzZXhTTkV2cTJwQklSNHE0cW43S2pLakMyYzJRaGtTb0xYWks2TERuZWxPVXNIZzBfdTB1RHBITTN0aVdTNllsUmxJUkpuaTBETm5TSmc?oc=5"
-      },
-      {
-       "name": "People.com",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTEZIWW9wYkRmR3d3UlhVRWtKNl91M1M2VTQyOFF3c19YWWZCZVQ1eEdQbXV5WDBBdlFnTTNaaFAzV2t6djVGOTFxSE4tZDVRSkRDV3BzMG9zU0ZKQkd3US0zUW51RzllSjR2NmxvaWE1OWF2TlVFdDBlR3R6NkV4cFAyQ1ZjVmQwT3FnVHd4SW1QRGhaOENSeWRxNm1UUjVIYkY1am5lUlA?oc=5"
-      },
-      {
-       "name": "The Times",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNay1WcFJHR0d3MFIzY0ZvMFJFSWI5SFVUQzR2a1ZhNVFKczhWTGV3WS1NQ0kwajVxX00yU1dMSjFDQUtEOVdaOTJ2WVk4cGdnWnV0cUJNSnRmZ3QzWW51dEhQNzhaTDVGa2ZONHFnd2hpUFAtZ2lVMXRMeVQ3QnA1Nm83UTk?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes south",
-     "snippet": "관련 보도: Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency (CNN) / Walmart: One Siloam Springs location closed due to tornado damage, the other hosting community relief effort (5newsonline.com) / Arkansas EF3 tornado damages more than 200 buildings,…",
-     "tag": "",
-     "published": "2026-12-07T14:35:28+00:00",
-     "sources": [
-      {
-       "name": "NBC News",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM3Y4UkZVVDdOSV9SVWFwaUEzbFgtOTE4Mm9ES3ZQS0k0cUIzaXRUUHBRbWNqcjEtSjJuOW9ldS1Jb1czRGZCcDR6ZUdmQUdTNjYzY0tJNk5heXdscFlxRU81N2ZzZnhZTk1OUC04dHY5ZWJqRlpLV09xSkFKX0tvbEx3alJnZ3c3WlQ1TkFzNFRSVjZiY1pBOU9XcHcyeEdoU25CNHFSRGRqVEd4Wl9sQzNsTTd1LTNCQXkzbWxXdw?oc=5"
-      },
-      {
-       "name": "CNN",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZQ1BMR29tbjRRVEdtcGNjRFFCSlBBVjlyWEV6c1JXMFFlWjZWWEJrNzFiM2Q4TWp5anFkZmR3SWZOTjk0ek5OeUhTRHc3RWNCZ1BmajZ4S0ViQS1iSVYySlUzaEx6MkxzamF4WW02VVZpN0Ixcm5v?oc=5"
-      },
-      {
-       "name": "5newsonline.com",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQmptUm1KODlsck4wRnFCWlluTzBxMzNrcHlFX04tM2RNR1lYemtzOHFGWnd0WU9fN2tNRjFFa0lBLU5ISWJwak1pTnQybFpiWmJCRmRfYTFpYm9XZ0lYLUFOSEtDUE5McFFzWFByZmRTS1Y5NkVMMXNXQTdTb25TR2JldDVBYm9IVVVVaWoxVVdNNnVtb09kNEJoV3pMLXdzNnFuNXB4WEhzNjZySEducXBlZUlnOXpRS3A4amZsRjlkdmxnZ1hGaDZ1djJJSGVINGh6WGM2TkNNMEZOZVpUWWFIZWQ1ZG5Vc0E?oc=5"
-      },
-      {
-       "name": "AccuWeather",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd25uZ3B0eTJPME9manZIOHdYMGV5cjhBdTJlel96Q2xMYVdRTV9VaklnajR4U0lIYkp1SXNOOHo5WVdtd1c2WVo0dC1BREhvcG9XQnN5aXBXaFV0X3hVcTg3TjlLMXhObDZ6OE1zN2pkWnhXUnpya0VDVHZrMjlyOGpDZl9zUnZTQkRDcHlkZVpEci1mSVNxWUpSVlE0Z2FfRDF4MWM3X2pRV0ctcnZMUjFtUDcxVmtUTWl5R3NR?oc=5"
-      },
-      {
-       "name": "The Weather Channel",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDBWZENKWVNBWkZXenlsbUZ1UldlZEFKcS1CSHVqUVZweEVvZlUwdkt5a1ZNcl9UMmc4WFhQLTE1cjBLV1pGdzdxS0xaS0RfZEVZd1E3bmJCUjhMZzhPZ2stOW13VVYxRTZkX2RKZ2p6dko2SU1DRkdQM3dkMF9Ielk5RGxTZ25Hb3VEZA?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "One of last surviving second world war Navajo code talkers dies aged (about) 101",
-     "snippet": "관련 보도: Thomas H. Begay, Who Used Navajo to Help Win World War II, Dies at 101 (The New York Times) / Thomas Begay: One of last WW2 Navajo Code Talkers dies (BBC) / Thomas Begay, one of the last Navajo Code Talkers from WWII, dies at 101 (Stars and Stripes) / Navajo Nation Mourns Passing of Thomas…",
-     "tag": "",
-     "published": "2026-12-07T14:15:00+00:00",
-     "sources": [
-      {
-       "name": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGRFTmFSaFd1bXg0Q3BFUUJQZDd3MlBIbGlEZmFTV2FOMGcxMDNaSndMdU92WVA4RThSTW8xbXpuczZBd3UzSE4xQkNsQXp2RUdXNHh6Unh2dnRnMmhkNGJGV3lnOFdjeDF4djh3MmdydDNPZjFJYWtTUVZ1SHhOR1gyYTRaS2pKdThSdy00MUtNci1WTGd0NUJ5TzdLbUpMdkE?oc=5"
+       "name": "KCRA",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fSWVleDhlcmtqTTlRVGhzQkV6QkpXS0gya2gtbWxvS3FiRjhPUWVKZ3E1WVpQdzJ2bFQ2OWtSLU5TQWRPcmVJMGpiNVR5S1VqMEJ1dldMbHdMZlZ3V1FOTlh1NUlrcGhVenc?oc=5"
       },
       {
        "name": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXZGlVYmtYa25vTmE4QnVTcG5Ca0F4aTh3YkV3Y2ROQjFma0tzeFN0cHY1WW9WOHBjSWUwNlVPOGpqOXF0RXMzWWZCdHZjbms4bE9Va1NGeW82VTNFbzJQVzBYeGxIMDhxMUx0VlJ3NVdSVG0tODNN?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55T2JuZ1hzNjRwaVhDWUpaNzZxUVhnY2FLLWtTTDB0c1FCbFBwZFM4dDVxQ29nbFJjbDlJaDdsOTUyZkRmWTBXZlB5ZWpmRzJtdGtkRFhPd1pOTzhCMFdEZjRTOUowenVwdWoxREZSSVRpQVlYNjN2aDVB?oc=5"
       },
       {
-       "name": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iaDNpSlpDMHg5cmg1RTdzMlBYN3VxQVoyUVBjd29WZ21LMm1IcXVadVBNZnR6TWVENHlqSWJuS2R0YVFaR1VPNlpoU21pQWpjU2lNeDlqMGp4MHc?oc=5"
+       "name": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM0taMGx2dTNZREVncVQyRXZQX2VCZlVlUHR1WWZzVGFEMXhoanp3eER5M0puUm1pLWRWZjRtc1dQVlVYMWtnVWhEVTVCMlAzU0lCZ2JHME5vVWMwWnVQWVBrRVRlSXF4YUJHbzRxeW5iVkViWmUxblJzNHdIdk1qRlhLWFN3VUI5Xzg0N1V2clkxd2hLNHQ0OGo5YllTMDRGWW9WQm1tc3lGX0YwM0szSXJ6b2k2OW56bDNFUw?oc=5"
       },
       {
-       "name": "Stars and Stripes",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0JmNkRReFY5X01FVDl6azYxbVdtQ0xSR2owLWxuMERPV25iWGV5RnlqaFdnOHRtSlRxblBWVnU1djVnbEdtWkVzM0FLeUJBc0pfTEJyWFpZZkFsSHFfWURka1BFTGRRWUxVc1hFV2MxQlJOUEJLNU9PREdfQWNqQ3BYVXM3ZFlvSzRNOEhSbnNHTDZnRzBDNmNHRDdiQkMyNUM1c0xyMmw3ekY5SGc?oc=5"
-      },
-      {
-       "name": "Yahoo",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMm1BR0l4eEJsX1kwUVduR0E2X25CRzQ2Z0U4cEllNy1ncVR1VkpHQTFNTUxPQm9yWTBvT1JiVTJFSFJMQnNWVzNzQ3dET1pRb3ZGT1o5Z0VRMXVjZE9Vb2Z4WjdnblBLcXBXOUREX3lvclNjZno2TmxSUHJRZTlINV9zRGE1U1pZeUM1MTVhS1lPVmM?oc=5"
+       "name": "Foreign Affairs",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12NXNGcW9fZ1BFcVZnanhrOTBNSVk5RWtyTEZvTDVzdXQ1aFprWkZQOFozUE9QYXNKbl9KLWViLUpobGlwbVlES1Rjc2xLRnpQbEZUbmR1eXJhUzk3eVdBMUN6VjlsUQ?oc=5"
       }
      ]
     },
     {
-     "title": "Who is Israel’s Gadi Eisenkot, and who might be in his government?",
-     "snippet": "관련 보도: 5 Things to Know About Gadi Eisenkot, Israel’s Likely Next Leader (The New York Times) / Netanyahu on course to be ousted as Gadi Eisenkot announces new government, but challenges remain (CNN) / Israel’s Eisenkot says he has formed a new government for parliament approval (AP News) / Gadi…",
+     "title": "Congress is running out of time for a deal to avoid a government shutdown",
+     "snippet": "관련 보도: How a government shutdown could affect holiday travel (Yahoo) / House GOP leaders prepare to advance bare-bones funding bill (Politico) / House, Senate GOP clash over rival bids to prevent shut",
      "tag": "",
-     "published": "2026-12-07T13:40:51+00:00",
+     "published": "2026-12-08T04:40:43+00:00",
      "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWlZRUpCZVNqaDNpVVRMbmljc2c3NnJtQ1JZUFllTGIwZXRXU3JpaTVTc2hHNkhQWUpFXzlSWU50TnJ1d3AtQlllSm5HS0I2UFlzYjNOcUJfcU1oWFcybVNwbUtBMmk2cmpIM1lnOTQ1SUw5cDdTbGdTYVBvTjZ0YndxMjBDUnNjUjhlbmRkUmhzamdkZ2hRRjRuYTZfM202dHk2bE9QU1hBWUxrZmJHQXMtYnDSAboBQVVfeXFMT3FMemEzai01RFFhQ0Y5WE5MU1EyaHhobHREZFRWNV93QU1MV1pkeDdWZ0JwczNseVptY3BkNEZ4S0lTTHdQb2pJWFg4N2xfTTRKWW5ESXhOaG1OV052M1ZINFpfZ3lzNVFOU2them9JTllXNk5UZVF2bHVueHNieEhWVTR0TjY1SGx0bWJBUXZDbzNpNWNJRnJfZi04YWZEczE1RXBLbUgyWWpEMXhPUW0zQ2cxTk1XQ01R?oc=5"
-      },
-      {
-       "name": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX3V6TmMydHJIQUpQNjhNOE8tX0JjOEVEeV9GZUpWWkVQYXpDN2hTVENhY2h3MUJMTjk0eUZwcXBsWTFteV80QURIM0E3aklSVl9lRTNscWhpbFo0M0NVZm5rTkhZSGxOYmdQbnpMSGNhUnhrUjduekFpcjI0TTJ0SENMVWVHMnEx?oc=5"
-      },
-      {
-       "name": "CNN",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVlLdmwwTFdYbEhwRHhqUDBsRXcxYl9fXzZVMFRWS3dBS0Z0aHBBd1JtZGZPR2tPWFBERldYTEg1dEFHV0dyZ1lNem51azU1Xy0tS2dXbzNwMmhIbmxsS20xc0tBRHFTWFlycjQ5Yl92OEp4bkQzTy1vUDRZQWlVUXU1b0dFZHJJU29hWmtMMkFwbEFRc2FncXdVcXdHdw?oc=5"
-      },
-      {
-       "name": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5"
-      },
-      {
-       "name": "NPR",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaEN3bzFlUWRXTVlDeXNTblV3TnJXcFBzNjdUeFdaaHNGTUtnWnRueHUzc1ZFazMtU3FrTWNrcnZleE50anowTU9SR3JmYzdfdFV4S3BjUWdVVE5zV0lzQVE1UFBZeVZsTnFPTHJPZU15bXhBNlk1WUpoOG1zX0k3NjZWVlFIdw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
-     "snippet": "관련 보도: Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit (ABC News - Breaking News, Latest News and Videos) / Russia wants to ‘destroy’ Britain’s financial markets, Zelenskyy warns ahead of meeting with Burnham – UK politics live (The Guardian) / Zelensky interview:…",
-     "tag": "",
-     "published": "2026-12-07T13:30:00+00:00",
-     "sources": [
-      {
-       "name": "AP News",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5"
-      },
-      {
-       "name": "ABC News - Breaking News, Latest News and Videos",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc0tzX3Z2LVdiR3R5TzZJdEstV1BpRjA3SFcxZEtMNUVEb29na1gyLUU5RlQxeFdkYlNNNVhfREVJT2dvRnp3LTk1VC1hRnE1eGtWSm5FS0RNNy1nczRjYmtCX05kRzJTQjI4aVcySDllZTJwOTdCeUxlLUhhTUNScDBTWS1EYjAzaGdRR0NfWlFMNmxQcmZsRlkwS3F4TGxpRUd0U055TWo0TlROWVI00gG0AUFVX3lxTE9ySXZ2YjBtRzF6ZHJiMWVHdHE4WW1KbzFiLUViVGRaNHR4aHdsSE83bThEVHV1c1N6X2FfN2Z5QW03cmNyR3dwbU1ITDd6d01fRlUxZFh6TXFGUm1ncEk1WEk4Y1V4VzEwYWR5Nkc5TmNzMjc5VERMTWJDZjFTQVBsUHNHaHU3dU1uN012RFdjVG80aUJtLUNmclNRUkhaMTlwaWtMREVGbXNNeXhxUFFibnY4NQ?oc=5"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSVFpNy1yRXNnQ0x6Z19lbVBPUHJUUTNjN0prZmNBMlEtRkkzUXB0dmJXYy1GSFcwQmVua2NzQmRwOVpQQlJiMk1WUFJwVWEtV2ZsZ1VJRE5IRGVJQURXQ0lNclU2dnRBQUJMNzNJQVlCUFkxSU5YMHNqd0tDUlotaW5Wclh1ZHV3R1JDTWJGS2ZlQ1NtTlItZnZhX3NLWmdKdW5qSGE4UHN5VE5fdmJrdkZRdDRGbmFFS3BWcWplMUhfaERqOFBTaVVwYi0wZ2lqdGRMcThfdW5LZXNxN3NnQjlB?oc=5"
-      },
-      {
-       "name": "The Telegraph",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUmd4Qk4wT3BjVU1IeTBlZmZUUE9WWTRqcndHeTVVci1NNnBIWlVwbVdMaXBITEtLR3FSbXR3cjloUEc2UWtkRk9QTzg5QmxwblpkNEo3eWE5Tm1DNTRNWHk0RXpNY3N4QmdKU2tiWmNyQmxwNzkzc3UwQjlHMFdYNTdJTzN2NEdqVmpxU09NUTJNNmhN?oc=5"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2VUNG5ZVDhNRGtLS2h0Wm9mV0RCaGVpWXhpdzVXWUJKV0NubHJLb3h1b2l0OVU4aEt5MjZEZ0lnT1ZxMFVWYjRZdnFfVlNrSHF6NWZzVk1BVWRadEtxYkZfQ2pCNTNGOTFrN1FmOTFpR1RBZ1gtLUtxc2RDNXpCZGZpenJpWHdvc3lvR3J1eWYzQlphSHZkbEZnc3M4em1uaU9hREJ0QTBycTlTbGNBbUJvcVDSAboBQVVfeXFMT3NxNDJkYkxBcDl0X2I1cWVoSDNQX2JmY1luOWxwNWVjd05QT3pOQkhILXVOWXBaOXg5Qm9NTHB5QW1NeHk2cjlPUzBJb0FBRXI5NUJjdGV4Mi1vU2J2Rm9KaktWMjZ3TGt1YW1YbkszZnRYdVAtMkpPX2VuMVgtQWp2amN0c1BtNmJGN1c0TDcwLUpSMkJ6c0hRVzFjRTBBVlJTSXBSRjBGV2JlcEtwWUptMVZBcm5CRUxR?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Search for Malaysia Airlines flight MH370 resumes more than 12 years after plane disappears",
-     "snippet": "관련 보도: Flight MH370 vanished 12 years ago. The search has just resumed (CNN) / MH370: Search for missing Malaysia Airlines jet resumes as families cling to hope for answers (BBC) / A deep-sea vessel is searching for the missing MH370 plane again (The Washington Post) / Aviation Analyst explains…",
-     "tag": "",
-     "published": "2026-12-07T12:08:00+00:00",
-     "sources": [
-      {
-       "name": "CBS News",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtTVFYcGlFUC1XWExOT084MTBONkVPWk1MRXh6LWQ4RmQ2VUk3ZWpXenlhd0tCbEUxZXpEc2YtVzBJay1XSGg0MmZnNGVITk00a1BWaVBKaFFrLUgzUEItRXI2blVETDZTUl9CRFhVMTR0TjVKRTFwckRB?oc=5"
-      },
-      {
-       "name": "CNN",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZXYtRU53OF9PVTZNeTg2akNDTzRQMVRJYVpiMV9TTkNuSkZJTFdjNktwLUJ3aC1QZlYtakVQY1A5ZjFnX3pnWkxIeEtKZEhwUDZjbk1PeVZwVkthZTJJTENHbl96ZHFDUnZhSzBPaVJXdkVtY0ROWXBVN19pU3V2OGtfanU1ZnlVTUNoU1gwZWZtRG45RDFodngwOHB4aHM?oc=5"
-      },
-      {
-       "name": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3N2lGU2xfUEZkRDl1dW02c2JGN1Q0dTcxYms1UHU3RG9LMFJTemZyYmNVOHJRN0xlUVFneGFxN1V4blZiOHhZcVE0LWJXZkNVRHl3TUFEYTAwSmM?oc=5"
-      },
       {
        "name": "The Washington Post",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFh4THlRNWtUeFN1UXh6M1NscmhRUVVvRTQwN3FIYzFNb2V6RHlDUTVaM3ZOcWh2RzNZLWotTXZrR2hlamNwOGxZYzVQQUN2c2dJNXlJSVVFQ00zZzF1ejlTWEF0R3FoOHdnSUlzTEM3cTU4Sy1oMTZaaXJxX2Y2Q0ZlV1BEcWpqWmZoM2ZQeGRfNHFyc3JMNnFVQkk3OWJ0blpKdm5KR21yMjgz?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakd5NnhNaDZSczJoc1V0ekNVZU5FMEJVX0hTTllFQ1lXamNqY3VhejhpaHVtS2tYdmJrZ2JNeW1VSkhXTG1jOWp0bFQ1ZEx3NEp1UWZKVmlpRzFRUXdtcXJ2cHZVZWRTLTFBbGl3M3RMSjZPMWVwR3BsTy1ESExCT0xEOTVSSld2MkZfbkREV1M5Z0FLN3BIaFJKVzRGazJic0Z4Ti1acFVoRHAyWkNjSUg3aDNnQUxLLTlZ?oc=5"
       },
       {
        "name": "Yahoo",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd2cxclV2MGMyQlhJRm9qZXNFa0ZhMEpzR3Y0VHdwUmxSYWVZdXZiQkRSMTFLcG1IQlJBNjFRYjk2RklfMi1OUWdZdDZQZnREUnRpNVFBNVBHbGViTXVORXhLQ19DY2dGNkpsd2RkM1JGeld1bTROdlRvMURoQkZiMFM5ejZYblktYjZWZ0FSb2E1TVBSRUM3QmpZbGs5dw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOay02SGVZOEtWdW53WTd6aWxraTU1NFk1anJ3SEM3SGk4SHRSaUQ1NW9iaW5XUGJWRGNZLWR1ZkdaZWFKNkFWNExoWjJJUFhTbkJDdXVTSkgwZl9PWnM2ZlRDU0xhVV9nNjhWMG1xaWdFWFdSaEVpUzVsR3ltNXlaRy1GdkU4Vk9oM1hQajBEUTNYOFVaMEZwbGx1TkRWajQyckc0VkdLR0ctYWhP?oc=5"
+      },
+      {
+       "name": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaURZZ0xIc3ZNQnpYbkM0VlFlSEJYNVRWcUdSUDlZYzNHV2FrTHpDVjNsTXNXeUdRQWRmVm1FS2FzR0N0WTVLRjAyNDdlX3BEVWxWZnR4SjhYVDhkZFhON3pobEZPQjJ4bDRRU2N2N2lZMnhWYjQ5ZW10NFhYM2JJMnZPTGppV2VvZnhwZA?oc=5"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbFhVZDYyM0xpd1pkY19MRnM4dXg5eFo2MnpUcGdkU0JVVEFvQU9IT3VFZ2NqenNJTlNNUVdUdFl2dFpvZ2FOUkFsa0R1SFZCUGl6Zl9CUXVZMlFlNUlpVERENkpxREFZWHRzZzJhazdRem9GbVUxNXVJSDFaN0tvYjJBWnBxQdIBiwFBVV95cUxPdTl0eExOdmNBODkwU0pJamxNS2xXZXR6cEpuZGxSSnN1VVJTeFYzejZKT2g2X0dhU2V3ZkJIYkU1ay1FZWdfRWNUbWJuWlJkREE3ZGZ4enRTYU9TeEFQTmIyTWdrU2szVFhZbXViVFpleldpbVFQOEFmVlNTLS1YdmJEdlV0U2ctMzdF?oc=5"
+      },
+      {
+       "name": "Federal News Network",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYjJCaGlBb0ViQjJFSFpkekUzRGxCR3NnOW9SdFEwOWl3YzFTYlNKZmNyU0h1UFVGakRLd0gyV25DTDdQMTlqeG5OdHVwSVo5bzlSNGJTcGVwUmpyOHp1VThzMzIzN3NlNF9Sa3ZNNVhLU0FFQ2FldVo2ZFlkZ1l4U0FSYl8tUXR4aUVlMFQ2czNhN25qeTIwMk9kRVFyMVVRNGdldjZsTm91a09xR2Nqb1RYbF96RngzUkxydFFIOHJCeGkzS25ZR0F6a1BqNUlnbEJWamkzTEo3X0VqOTdIYjBhVQ?oc=5"
       }
      ]
     },
     {
-     "title": "North Carolina HOA jacks up fees to $2,500 a month as fed up homeowners fear losing their houses",
-     "snippet": "관련 보도: $2,500 monthly HOA fee has North Carolina homeowners fearing foreclosure (WJLA) / Magnolia Cove Fees Intensify North Carolina Housing Dispute (Demokratis.co.id) / North Carolina residents say $2,500 HOA fee hike risks foreclosure (Yahoo) / North Carolina Faces HOA Crisis as UNC and Democrats…",
+     "title": "Schumer sets Democratic agenda: ‘Economic populism with a middle-American flavor’",
+     "snippet": "관련 보도: Schumer tells AP Democratic majority will start with bills on stock trading, healthcare and tariffs (AP News) / Schumer's Project 2029 (Axios) / From healthcare to AI: Schumer outlines Democrat",
      "tag": "",
-     "published": "2026-12-07T11:00:39+00:00",
+     "published": "2026-12-08T04:23:31+00:00",
      "sources": [
       {
-       "name": "Fox News",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeDFEb2ZXRC0wNzJzam9xY1RqYjI4d2ltcVc1RWFNOEFsNFVqU2gzUEoyMDA5eVJ3aGYzUVhLb1JfYWIwWUdzVUVjZ21JdmhHQ0d3UGJEZ0V3bm1hbDF2T2ppTFpNanl1Y0ljcnAwb3pacHFjMUV0Qno3MDFXTmUzeXJmNEFiQXUtUHlzVVVUZ0JOUFFabjA4LTRlcXd0a3RadmhBa1R3b1BKYmfSAbABQVVfeXFMT2lMZnNpdWZRT2hrX0wwOGZZcGZLejVuSnQ5MU0tUHlTVmhhVUNTRXh2Z0R4NndXUTB3VWJyNjBMd2RLSy1ocHBaTUhjbms4ZHkyVWwxa0Z1YlJRcGFHN2RiWURGSUZDSEVPUVhNSndnOHBYZ2pCUnB5anNBS1JVaGpzUTc2Tjd2RDJrYktxN3pyNDJNUHZhWnNkNmZnd2x6YmJlZGQtc0ZLak5Mb3RONmM?oc=5"
+       "name": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkdONDR3bnJFaFY4SXp0ZUZpaFg3RVRIYVZwel8tZlo4MDNRZ2lXYllWNWtubTdkTGVETEx2eVFUMXgzWFNzMEN2VUhpaWg0M2ZCME5vNEx5eVhHTEVGMmlSckFEV1dlYS1jWDlrNGFRX1o4WmhibS1xV3Z3ZTNpYlFnZGVCTzVLcGFvZ3k2a0RMV2hGcDBpSklVb0VZMC1VdVR1dTl5SklYUFpmX0F4a0tQbTZENnJJV1g2WUR0MWR0UHg3cWRN?oc=5"
       },
       {
-       "name": "WJLA",
-       "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNcmN2OW1PTnRUbk1UR2Q5akJ5dTVJZkhtSWRjZjZRekhtQzRtcmh6MnBNdXN4OGJUZDhVbGE5QloySG1rc2hhRU9XN2ZkT0FoNEh6bnJaTld1Sks3ZkQwWDRtQndBWHg3T0d6WHE2Y25BX056OWJZZlNPQjF1TW55eXRaSFJkZDRxbFdDUGJ1ZGY0SDQ5VlFOQjhTRVhGQ2wzUEdwUXNfc0hMVzdvcE1mblAwWnlXNTV2bWpPbHNkQXM2ZElxc2xHUjN3c0FnTURQNU9sUk1NSnVua2gzdGRFV2ZBX3h6eUI3V21WVFJFQW0wR2R1QlFKQWp3NFYxNkJNbmhCT3lkb1pPcnRxdlZZRzM3R0ZHWlFiQ1lNbjlkR1FQVXlyTExpNzFQN3pOMVNEQzRvNTJMLWhqdkFnbW4wU05jZlJkOXlDTmtCQjVXTHU4QQ?oc=5"
+       "name": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaFdSSHZCTTNORXM3bXRobXlaSlJmTUNaNHFWblNVem9QazV2ZlUwWmdGOEJscFdwQlRtdGdEMVJJV0RwNjRPQ0RnLXRnQkRFYlpBQ0gtcV94VnMxVlZyNGZ2VWlZeTJRQnk4Q0hHbk1CSGZsdTBqaWtGVXMzdG1FazhoMmphNXdhWmFMR2UyaXZHM1VF?oc=5"
       },
-      {
-       "name": "Demokratis.co.id",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LOEdXMXNiQU9qYUJHSDdldjRRR2xmN1dYVnRKZEt3cmIxQTVhV042Y2Y5OU4xc3J0cjdsbnNVX1VxOEh6czRsbVo0TTNGQm05MW5JRnlzRkdIVy1hdm1RZWxZeG05TEZjZFE2OA?oc=5"
-      },
-      {
-       "name": "Yahoo",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZnpKa0xYcTBYdG5la1E3VUFxMVNUb0lFLTlSZWl4ZHhzVUpxbUFxUlFPMHp6V01GV0lmd1R5RnpIbW1WdXhKcDZZUnRFOURsbjExZjdnalNnRXFjZG00MENhajJkVU5CQUlNV2dSRlF1VlZBVlBVWTQ1Y1AtTldTa251VnAtUQ?oc=5"
-      },
-      {
-       "name": "cwibc.co.id",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ISEpUSWVQendQYkRzQ0FTSkowcTZadm81c0VxaXFwMFBTcGhXQXpmMHdaeGVmbU8yYnJHVWxLNktrTUNBalQ0MGFnMS1odmtLNU5Dci1CRG9BTGtieDc3TV9WblZSQQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Schumer's audacious last act",
-     "snippet": "관련 보도: Opinion | Chuck Schumer Knew How to Win — and When to Stop (The New York Times) / Five Democrats to Watch in the Race to Succeed Schumer as Leader (WSJ) / Capitol agenda: Inside Chuck Schumer’s long goodbye (Politico) / Chuck Schumer and the Twilight of the Boomers (The Bulwark)",
-     "tag": "",
-     "published": "2026-12-07T10:58:44+00:00",
-     "sources": [
       {
        "name": "Axios",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TSmhmTzNWNUVGaGY4TFExSnR1ZkNjZkFySnhkWUFWb25IcURld2I0TDRGcE5FMnAxa2tBdGVXbVZTbGVMSFZERmlPWmhaSHA4VERoS2w4bzBqZ2taM1lmVDhxeDlNZXJDRDFvbkxncFF5R1lsNGY2NDVn?oc=5"
-      },
-      {
-       "name": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVG5DYURfT0IwVHV0cnplS2s3VmQtTnI0bWVSMjFvNG5uRmVDRndfWDlWeWliZXFIazN6cW10VE1xLVRJdXMzdExDVFo0My01c0JuWE5Xbmx6Uk9PZWwyUjc4VWtaSlhwM1BvUHdOcDcwbWlWczdlcy05N08xVGR3OThORUg?oc=5"
-      },
-      {
-       "name": "WSJ",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPakw3UUE0VHdyeDY3bHVKUG1lVnJPNnhYU19EWS1OWlB5X3N0TExVY2l4OEk3R1laNjI0MDJtZWFzYmNCVWx1UVNWeXF4MnZhRklXQzR2MHVhNU5DczVBWlpTbmRvN0lZUzFKSk5xQVh4NXhYdTRSNjFsWHN6Y3FZY3ptZHRtQ3RxRXg2U1l0MDZUN2xpbGctZWJCaTF2OG45UVJnRjFodGptTmN6YWc?oc=5"
-      },
-      {
-       "name": "Politico",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVTNnTVh4Njk0aHdEajFGVklZT3ZHN0FzN1BMUWZTenMxYVVqOVpLOXhWZEpBamVLTnhTSV9WQllyVExWc19LZWI2d3c1VzlHSVFtd2k4eVpDVUtIWXF0VTJ1QW9ETlpfVHhCakdIRHhiZUNtcFZUNHFZNlZ4N25KSDRfMzc2VDl6R0lONjRTU2lSUTVhMGJ5a1dRSjVVeXFUQzN3?oc=5"
-      },
-      {
-       "name": "The Bulwark",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWktsTUFsS1A5VkxQVmtsVUFfNmt1UExqa2Nqd3pWSERfOExzMzJzWEtKLUhnMlctbmFTZl9zRERBVVJwQXp0V1hacHJTaDJhTi12TDNaa1JNOXlSVV9vT0dweXdiYXBrZmtGNTNZRFdZZVg4a0kwOUZFY3ZyNWVwMnRubGp0Ym5DZ0F2MWgyVmc3a1B3R2s2MzN5Qi1zTDU1UU1PR2xodnJ2dmlxcm9wSmVrYWtWQktURkk0?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Soldier made $400K betting on Maduro raid. His first-of-a-kind trial begins this week",
-     "snippet": "관련 보도: Soldier Accused of Lucrative Betting on Maduro’s Capture Goes on Trial (The New York Times) / US soldier faces trial on charges of gambling on Maduro ouster (Reuters) / Soldier accused of profiting from bet on Nicolás Maduro's removal goes on trial (NPR) / Soldier Faces Landmark…",
-     "tag": "",
-     "published": "2026-12-07T10:00:15+00:00",
-     "sources": [
-      {
-       "name": "CNN",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVkQ0WXZFblBhc0p1aF9mbHlNNWw1dzZVMXNqLUpISUJ4VmRld3RIOHRZQ1l2NmNEWWlmTXJZUXhEYmozc244S3BBenlLLWZtNzlQWTVEc204Ykx5MTkzVUdSNUZVTXB4akZTSWxHT2Q4T0dzWEwtSm1jV0tMTHIwbHNXRDN0ajYzd0EtTUhXNXUtbTRjd2NfVERyUVVuZw?oc=5"
-      },
-      {
-       "name": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSk83NVJPZHZfS0lLVy1pOXVLc0M0NDhiU0RwNmt5azlQODlxMzJYZmp0S2pjbWZxakZxeUN3c2p5YXV2bVAzeW1MMjJjUERQUWJRdWFuZGtHMTlJM0QyVHUtN2R3bWdrd1pRQWJLRUFLU0lGNkw1Zjl3cVp2OEo5aGVlQmUxUQ?oc=5"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0Fvb2JtalQwemN2ckdaR21NZF9sbFVnT2ppVkp1a0dvenRhanVRSHA5RkZoc2VMeG9Ec21sV2FNNGU1cV9zUjRMc2tFdHJYM2p6MU9HY19OVVRQVjF5Y3cycUtEUzhYZkRSU3RWaW5YNlhjdE1DaG05N205Y2x1RW5VUzYweEZmSEwyNEZqdmtkVG02eTE2RFkyMlpzSFAwWUV3RzRfV0NRQQ?oc=5"
-      },
-      {
-       "name": "NPR",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU0Z3NXZfQXBYbmh6Nml5NVhfODd2dXNycVNwanR1aEp5eFVkRmlYY2dvTzlXMi0zMWFxVU9kV3R5Q1hxWDBvSjVTeVVmMzM5RzMtU2dnYWZCRDRHTGgyTEdRa29OQzVvNGtLSldDelFWYnEwT1B1bFVfQXRGaDhvS2RVUU1oVy15WUh0R2tzWUk4aUFKdzFzb1NBQ2l1T0xYMk5GSXlpUUJrQ1RtNEtrUk9JLUN1MFFtRWNYRFRES1E?oc=5"
-      },
-      {
-       "name": "WSJ",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazRjTDUtVmdCVTltQmlEQnFVR001ZXpLRzFTUUQyTVIwdVdIVDJ4MkwyR0VCbGpqS1hINHRhV2hCNU1vM2VKZm9uZ0M4VzBvNnpjSzZ3bE11aVAxTy10cFJqZjliakZEQ2pkMzVzR0JWT1hfVWI5cHpoTU5ieXBtSlBnNmpMdU9ZekhZd0dielhwaE9aaW5veU12ZGlsWWVFSEZrUlF1RDI4VmZLRzBhNW55ZnE?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "The race to replace Chuck Schumer is underway",
-     "snippet": "관련 보도: What do you think of Democrats choosing Chuck Schumer as Senate majority leader? (The Guardian) / Trump Calls Schumer, Hinting at Possible Deals in New Congress (The New York Times) / Schumer put a clock on his leadership. Will that satisfy progressives? (USA Today) / Two More Years of…",
-     "tag": "",
-     "published": "2026-12-07T09:45:00+00:00",
-     "sources": [
-      {
-       "name": "Politico",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMXdjLWstMlhvZkVSWjZWdU1NLWx1dEUybGthY1Y0cV9pTTdjQlVXcExCUUJjNk93QWx6elIxSjlGUWhiWld6YndDUjZadTRoakdUcFhpWU41Y1BZTWoxTzFDdVUyMkVnODh2R2ExZGtYX3diUzJORFU3aEFSZmhBR1htbGkwUm9lczlyaGJPYzY?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81YW1rMjhlQ2VqNWNTWDhURGV1YVpCU2xkNnM3RVVVc0w2Tm9JbXBHeklqYWlLbVpIbl9iM0k0QW1SUzlmVXRGLUsweldJeDIyVWltenMxazRrMS1OaTRES29mVThkdGtQQjY2bkNIQzlkZEJt?oc=5"
       },
       {
        "name": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc2tfem16cGQ1X3JiSGZUNlA0aDM4YmJCSXNtdlVaVnJ5anFQU1R4LTNOTm53cWVYT1ZYQ3VFck9pMm9uVDhiM2RBZHlhT00ybmNfVnNEWDNjV3lCUHhQNmJPYkp5NHJReHZ3Y3llV0dpdmVLLXE0QjVZOU1LV01SRDlWSlNSRmMwZldzS1pNNV9CQmx6REVBUQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSW5XOHZ2M3htZk5WYWg1YU9qNWx2MXRaQ2J4aUQ0Nkc2TkxIRzNtOHp5dXE2ZVVjUE5OYnRBVENZTGRub3JHejlxY1ExZ1hpeWdVd3NFdGpMX2dJQnVSX2xXU1JOdXpnQ1FlMGdZQW5NeHB1VGlUb3ZaUlFmcHJZMHFXVm1DdEloRUpTMnlTcXQ1aFpjMFM3QmdTeGxLVFlqZWc?oc=5"
       },
       {
-       "name": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xUEpwOHhfVjAyNHhQeUJaNkxXUjZnODlERDV0N3hpUmt1aFkyVnRaTXhMWm9GV1RjSjVDcEFBOVVRVjJNQllBSnJFdzB3T2hBZnd4d3ZOa1hWaXZwMktfc2Zzd2xwc05NX01yV19yMndxNVlBUGVtTWtMNA?oc=5"
-      },
-      {
-       "name": "USA Today",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjk2LVJhYkpXMjNnMVNfbXFTcElNeWVYbEFwcEIyalFlYXpZQnc4aDJiX0VlUVpLZWUyVDhRck9xNG5tMUtCTmpiN0xCV29GT0kybE5ZcWQxakFMQmRYMTlvX2RkZnRDaTF2RWdCaFNHUjZMVl9YeWVKU0Ixdk91d3p5TGFlUGxuSEFrYTdkbTQ2eUd5VkMtZEhrVC1Ld1c3QWdxSkRzNFU3cEdNdk00bkNaRDhCZw?oc=5"
-      },
-      {
-       "name": "The New Yorker",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00aU8zbjRpZDVtZmJTb2hXNERpQTd2azBlSEh1aEo5aW1aNDBsYVRCbXdaZ0x3UzlWRkhLTmI4RjN3VnJ6UHVsSXpKWWVybWw4a1ZieDFGWlZlNHVqd2ZHRFEtRmJlMGI5Uk1Jenk5aHFYaGc?oc=5"
+       "name": "Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdVJ2TTh3NjAzckw2ejVLV2pnNmE2ZGVxb1psQzRWb3NzaUlvVTBWLWVLSTNzVHBTczlrZHpKVHhNZ0dHVGVvMXpkZU9xMU5Jei1vdV9ac0MxcGJhSFc2T0d5S2R6eDcxVWJEcEhUcGw2TGtsOVpiWnY5VE5HVDJWdTNXWVF2ejdxaW1EYW5oeGdwRXJza2VDUWE5Y011WFczYy1wcEt2bTEwR3FqRlBnOA?oc=5"
       }
      ]
     },
     {
-     "title": "Malaysia repatriates more Myanmar nationals as rights groups question process",
-     "snippet": "관련 보도: Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears (NPR) / Malaysia sends detainees back to Myanmar as rights group warn of dangers in the war-torn country (DW.com) / Malaysia starts second round of repatriations to Myanmar (CNA) / Malaysia sends nearly 1,500…",
+     "title": "A far-right party could govern a German state for the first time since the Nazi era",
+     "snippet": "관련 보도: Germany facing watershed as far-right AfD nears real power for first time (BBC) / German state set for vote that could install far-right government for first time since WWII (The Times of Israe",
      "tag": "",
-     "published": "2026-12-07T05:43:16+00:00",
+     "published": "2026-12-08T04:00:00+00:00",
      "sources": [
       {
-       "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVzdKU2R3d2FvYThNclMxZG9UejM4VXFzLUllS29zVEYybmhRcnpfdzVjVld6WVpHRUFNTkZ6aVZ4YV9PQXFad0hKX3loaWFWNTVBc3FBVmVsX3pWaWZCZEZTdWI5M3J3YmJzWXFqUXR3dzlBeEQ2TF9IZk9pd01EZ0QwVVVZT011dk9DQ2R5dVRTV3Z1b1p4NHhDRzJzNVpDNWRLNV9tTW9EdjVPS3UzRVpUa0FURWpQaUdFUGZ4TXFZY0t1emJYdmpLX2RHQQ?oc=5"
+       "name": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5"
       },
       {
-       "name": "NPR",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQTE2b0hESVZ2UC1PV2pKMGxWSnIzVmt2T3VMSkd2bjc4UjNIOG5sYUFuNF9xTnVvVENERGJKMXBSMWEwc0NkeTZpRFJVNmZoT3FJTFhfZUk4MzZOVXVzTk44cWRVZ0pTUXZveGhNOXhsdTRVZkx6Z096Y2ZQYmREaWxGYW9WVk9RWXpQcjdfQ1JubUdJRDd1SUhoYlVObnBteXp5ZllDNDdTTHM3VGRKV2VwbnNHdm5EdlZPZ1h1UFM?oc=5"
+       "name": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5"
+      },
+      {
+       "name": "The Times of Israel",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS0FFTmRLMFdSTWRhX0FBR2MyMHZjdnI0UW1UY0RfMG1LY2lSei10eVFHRmplV3U0eHU3RTNiZ0RJUUxYZ1QzYkpqS20xT3lpak8yQ2Yxa1I4VmlHdVE4Q0pqY3ZubHZzc0dHa1hOX1BOU3hySkNKa01relBLV1FwaHJQd3BqYWtWZkE4Y2VWcnVsbGpyajFUMVZIYUpVa3NUbVR0c29aM3dQcUNYUFpvY05rZU00MUxvNmV5UjVKMWdDSWRrREdOanF6b3JjY1dwaXUw?oc=5"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNXzFxS3d2Q3Rkb0JxN1VkSGJ5X0h2ZFNTNXhXZm5kMC1nTWxJeU54a1JtYlF2SUpHUkVybkN2S05xVG5oYU1zZ0E5Ym9EVVc4M01fOTNSeUwtQXlKWXFPMVFPd1lfTHBGekwwaTIyMDQyMXBwMjdrWmYxZlVkOFJkS2xCOVpsR1BtVlpuNENDU0hDQ3RoeHNYQjY0QTNwT3Rwd1FWZXgzNA?oc=5"
       },
       {
        "name": "DW.com",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWlVCaHFReUZTbk9XdlhrZUhqREVzWHI0LUw5QlBQUTY0NGZmXzRtMHZadEdsU3NFdTJmZjJNNEZtRFNmN3Z3dGlUSHpVX0QwMHNsaXJqeWxSS2ZqVWlWY0NFZVBjNlgzYUY4ckN0UVhYcGtDTjdGa3BpcjhONlJkV3VVUnZHYW1N0gGIAUFVX3lxTFBVS0gxX3JuRDJIM3NaZWFwNXoyNDZpNDI1TEFzV0ZNLVJBblFuUk5ULTVXaWxHZks3ZlRYTlpzV2F0RXc2dERyT2xjSkdjVnBWME13aUJqUzlXemNmUk16U3hEdl9tSlgyRHdtdUZidi1FcFFmcDZaUkZwVV8yWnQzMFNvcFN3M00?oc=5"
-      },
-      {
-       "name": "CNA",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTXF2dmxwZHlOdEJaSUZuQ2Y3QzBoQjNydDI4ZkpLbnJENXRsUmhad2RpTkZoYmlhWlNSWEpCdjNxT1lEOE80VWZ0UzQyWWd5eDdyeU9na1B3OC1wdUczaXJHZHZrcDBuRmw2VmVSYXRERnV0LWFBWU40QjEyQnRoTVRGV0ptR3FZc1B1OGMtYUdsQQ?oc=5"
-      },
-      {
-       "name": "WRAL",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ2ZETDRLRFFCLTNvQlJ1dXd5OXJQbjV0bUZRbzV3UVBYclZDYm16MXZwMnBmbHlYbi1YbGRuTkthS2ZULWdWc0lnMS0yUDNyeTRlWkJicDRIMTNySTdvOXhzODRYUWhybXFlQUNEaXEyR296c1M5VThYTGoybW9kdHRSLWtoOF9zWWdYY3phNVhpV1hTXzlRZDE5cnNmeUQtSDJ1VzVPSVRrMlM3?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNazY1MFh5NVpqOGFSQkN3VFljVk4yZUpHcVJObDNsemtET0xleUttSWp4eEtqZEZBcU9QY3g2ZmpLLXJ6VjJuTF9pa09Yek5pdklXTWpWb0VQSHVIT0hYSUlBZ05pY0VSb3JhM1hfZWZzLTlyVVdMd0dBYjlsRDFSaVJRUXFURFZySXVPVG1Bby1rUDVrY0FV?oc=5"
       }
      ]
     },
     {
-     "title": "Trump administration using $300M TikTok settlement to fund arch: Report",
-     "snippet": "관련 보도: Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover (The New York Times) / WATCH: GOP Congressman’s Smile Disappears Instantly as CNN’s Berman Grills Him on $300M TikTok Settlement Funding Trump’s Arch (Yahoo) / White House is using TikTok settlement money to pay…",
+     "title": "French billionaire Vincent Bollore slapped at opening of graft trial",
+     "snippet": "관련 보도: French billionaire Bollore slapped on entering court as corruption trial begins (Reuters) / French billionaire offered a handshake. Watch what happened next (USA Today) / Billionaire Bolloré Tr",
      "tag": "",
-     "published": "2026-12-07T03:03:00+00:00",
+     "published": "2026-12-08T02:47:48+00:00",
+     "sources": [
+      {
+       "name": "DW.com",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04WmZkN3NKeTBpQVZLTGNSN25Ba0plcndPMDF5bWdGQWJ2N2R4Qzk1bmswclU5dFRZdnRVNnZaLWZJNGdmNlQwdTdRWG1yMkQ1TWc3a2R3SmVOc0NYU2lXbFBvaU1pSHpKejdVMHA2dWh4MUHSAXNBVV95cUxQSHNRNnBQSHpvdkNJcnVKRU11bElDRGpvbXFxU3I1SHg2TkhXbTVFS2c3MjhGcTh1VGJ6X3pENmRkdnlMbV9fS21STm54RmxvLXpQMGVDVldxMl9zRXpCR3RzekZ2OXRUQ3owV3NOVDlhOWpn?oc=5"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEFXVV9VWllmYXZDT0t0ZTF1V3RiekxyTkVyNHRhdXg3VFdObGctZkduVTBURFRNQ2VWU3JIaHJVWm96R0JMVnF1V2kxTmgwTmNveEFQeEZwNDJDNGtvbHBGVlRha0tvVVBPRjhuS3V0WkgxaFYyNEEzc2R1SkNualZrelIzOUNxSTF2cG5SNWRqcDhaZUphUU9SLW5MM0xOQ1pNTUV2SW5iYU5tSnNONmZhVQ?oc=5"
+      },
+      {
+       "name": "USA Today",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1Z1al9DNnNKVnFGYllrSjl6WTB2SnBnZ2lqQy15Z0FEQ3BFNnM4aVZsZkpBck1MNGNNQ2pRVHd6dmVlcnpYcXpwTDRnUlVESlVEU1l3UWd1WHIyNC1URVdXbl8zeThEaXZNcXJzb2IzQXdsODNSUXhiZUQ3UnEwWm9Hb1FQUFFWSUhtWVd4b2M5c3NIdG4yUGctYw?oc=5"
+      },
+      {
+       "name": "Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmNIM3lqMDBQRHdDNlRTMGE2WmZ6NGdoRldPcU1SR2UyRnpZbVVzeDFQXzRQMmhLbW12M0p4d2FyTmNoNnhHRlZoSU1ZaDQzRlZCV25tcURmZnZyUXZJcU5aTHRxeVZmTXBnNnEydE53X3pLRVBycjBGNjctTmV6T1VGNWZsWFR5UFBuR1IyNnkxczFkajd0YXF2MzhoTEhyYnlIR3JjLXBoVFpYMlE?oc=5"
+      },
+      {
+       "name": "Business Insider Africa",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVHhsdE82dHlHYlkxc2pNRC14TDRvVE1DTkRNNnJnbnRoOTlMMWlRNjBOekF1eDhvVEZzNWFvTmNXd1dvWkRSQzFfbFZsQ0xReWRXYmdDMEMyRFNmOXhxMTRETV9ZTUpYTllrVzhvSFozSkpnTUN2amZwQVV4Q29Rcko1SXRWZGw2RGNDaTc0ZDF2dWNVdl83eUtGV2ZhaDlod1Byd05GOXByb3FfeFQ2dlN4WU1VSmxKN2Nac2ZnbDItamo1YTNTUy1jY2xGQ3JIT18tQUxn?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Republican senators turn their fury on Lutnick",
+     "snippet": "관련 보도: GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China (The New York Times) / US lawmakers question Lutnick's oversight amid Nvidia scandal (Yahoo) / Van Hollen ‘ab",
+     "tag": "",
+     "published": "2026-12-08T02:30:00+00:00",
+     "sources": [
+      {
+       "name": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUdjTEFHemoyMGZhTEhLNnRmTVpDc0Eyc0hXdlBoTmFyRlQ4LURmRXBacExxc0gxUUl6Z1E2SGZJZVpQWlRLZlk3anp2ZlYyZkFTWDY2NVFFWFdzVER3aXFkR25KTW1tVEhYTjdHRjlFYmZwLXAyc3VSUkFiRmNXTUU2Y2daSTg1V1pqQnJKR2Q4UFFrRmF2NkZ2V0hIZzNsY2xiSXNsMA?oc=5"
+      },
+      {
+       "name": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkxrbmg4RkdadTdCemxNeDFxeFdmMXE2S3JCLXBhX3llQVBUb1lwNVI1Q2Y4NGZJR01QelJjWC1fTGlzNGRFdTNwRmVwYTVmRkFSeVJ5N2l6QmdHNVUwNWZHMGhCRl9Ka3J1cU1TMThwX2w0UHNwRGRVY1FpMy1kTkVUQ0I?oc=5"
+      },
+      {
+       "name": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjU3ZHhaLXBEdm9fSmNVZmNtVkZjLVNyLXY2dHVpd0RrTUxkSnVlNFVXUUoyNnZEamNSazlJTW5jTGdscFcwbV9sWURiZFd0Y283Z1lVZUI1ZWVzR2NpME5ObG5kRkNKQTlwVXV2Vlg5OXE3NkxnUUdDOUNwemFTcmQzQWlnNnliWVlsdlFQQk5fVVB2Q0VMOTl3bnk?oc=5"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVkxhNFBoOXViTGN4YXNXeTZZXzhiZnFDYVF4S1VLTlhSQWdLVUpKMmYxVnNrTXFHMDRKYkF3VHY4VHNIVDZyQjZXc3RmMzRuQ0xOaXh5ZE02SktUV3NUSG9lWlBlZzV2Y2dXVG5aVy16SnVidG5ma1c3WDRzZFpnNEV0RmhvZ9IBiwFBVV95cUxOaGNlbjhLbGJkeTExZEhSbnhsMmhBazk4cVE1NTZaT3FkZG1hY2hvOVNMRXJ1ckZPZUtfTllNNS1SejNsVTV0c3kwUGlGdlFZamxocmZqNFNVZmxCVlhKMHVTSC1FeGZOOFJzTXZTOWlhdG1uTWMtVW5aT0M3VnJkWTF1UUlyTDBJYnA0?oc=5"
+      },
+      {
+       "name": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGw3c21ONVBNM2VGOVpQeGpjUDhlWDJ5UFc4VVFsa1hUazlkMlJ0YmJPQmhodV9sbWZna1F0OW5oNU9zU2lrNjZzbWZYb25pWmhmWWRncmRkYVdOcEM2Y2U5TXEzWWxCMUEzTzZlaVB6Rk12c1JFRVRsMHd5anRaS1ZORFpXUy1nLWRnblVwaDNSbWptZ3RqZ0pLYzFBNWhkT2c?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
+     "snippet": "관련 보도: Exclusive | Hegseth Drafts Order to Halt Ukraine Aid, Pull Troops From Europe in Event of Shutdown (WSJ) / Trump threatens troop and Ukraine cuts if US government shuts down (Yahoo) / Trump war",
+     "tag": "",
+     "published": "2026-12-08T02:03:44+00:00",
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5"
+      },
+      {
+       "name": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZjZLSlZlWElCSlZ5bFdyWVptR0ZoUk8zOV9KREFBNGlYQldhTlhJYWF5VWo1NEFOblNXeVR5TTVjRTNudzFvZnM3UVRBZzRiNEJBd2hIZERrdWtPaUdwVmNxX0tDQnpxRGVQZEtQVjRuMXVmUW5yNm9IMno3OFZ3NTBBUkV4WWNuNHlMbzRIejM0YVJHdmc?oc=5"
+      },
+      {
+       "name": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZjU0aXNFSE5RZ1dITEVHN3BJOW9Ba3V4U01EbUZqVnFKdEpaOHZ2T01kZk92X0tqN0FhY19FajhPNkE2eklseHQ3MHhJaDRhYWVybUtyT0ttYzVXbUpGY0hwMldYWEZrellCNzNqVFhwU3RqRlNEZi1aNklEN09VNDNZMDYxTU55N0hoT1I4VGljYlV0TzJSdG53?oc=5"
+      },
+      {
+       "name": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGdQSU5RSEM0SHV0WFpiQnZibzJLUUhIVU93SXV5d20xZkd4TU16ZEVGUlg4SzZJRzZ2VjIzTEdUbUk3RVNYbWdLTExPY0U4UmVnS3V2TnZ4WkNGWEd6SmsxNnd0Ym42RlVuQXZVdTFwMlE2V2tsZFR0ckdSdnZpSTFMTGc5SGZNS1NvdXhVTmZDNnY3eGk1a3JZY20?oc=5"
+      },
+      {
+       "name": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+     "snippet": "관련 보도: Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval (Forbes) / Nvidia's top lawyer contradicts Commerce Department, Huang on Megaspeed 'no-sell' list",
+     "tag": "",
+     "published": "2026-12-08T01:53:29+00:00",
+     "sources": [
+      {
+       "name": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0xYZ053S2NaWlJwcUJDS2pOaHh2bnlRSHZFZWt1TThOZXRIZDkzQVVTSHM0ME1nMGVRaFpZaFhUMlY0dElmOFJFT002dm1BbEZjdWprWjJscFplVnBaZnJZck9fWGZocXEtb3J2T0M0OTB3V1k3TGNteDFZdWxtRzRyM0pBNUVFZ2MxLQ?oc=5"
+      },
+      {
+       "name": "Forbes",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWU9TZ1pmUmtqSEh5bmtQQ2g0UE5rY293MW5VcFhKODhOQTVrSkFFNDZMWmJTcWxSZ0pudlRaQWVJSm9UbzJzOHotYlI4VFVNci1IckRnbXhVSm1maU9JUFZsakl1Qllja1YwWGU4cHBSemR4WGIzMmttbHphZzc0LXN0T2lXZjFXdGtLWVRoa3RzaFp1MFBHQ05xWG5wbjdKUjNremNZa2MtZXFuODRndV9XVm9JNVo5ZmVOLVlDUzI2Z192Y0d6d2k2Xy1GZC1TWlE4djlPSzhPbWZMZE5sU0RnVVVZWWJMb2xOUzdR?oc=5"
+      },
+      {
+       "name": "Politico",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmE0LUlUTTZHR0djYk8xY0hJdjNwcUdIaDRpT3NRSlgyY2ZTdDZaeUkzS0VyM1ZlSFp4SHpNVUVELTc2aV9sLUdWUVFxRXZxalk2NS1FbDZTenhaVkZZV3dvcGVKLUliQndyN2M0aGdxMkVlLVF6NlkwaGlOajQyZzF1d0QxUmZHb3hudDhBY0s0YXRuOGJyR1RnSDhWNmNjbHhRSjQxOWQ0WXFORy1aLXdibnBsSm9ZdzA0NV93OA?oc=5"
+      },
+      {
+       "name": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXVwV2tlOWpadEJGYXA4ZVotX0xGRW9qc3RyN2ZyMUFBRndRYl9kZjBfcnNJTmt0X1NvYnRwR3F0VW5tME1VMm1oMjRNbTZXZHNjWU0ydXF4WEdvQ1dadS1vWjFWcllMQWU1VThoRi1DZWNlR0JzRGRRMlpxT1BsbW0wUFNlQWx5Ymp6Ykx3dWhXR0RqdDNwa3FB?oc=5"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1BRYzJrMXM4UnN3emtZNmV0QWREZVAyOUtrclNZVXhrS0JVV1E0QkFWQnBBWVcwN3lhbGZuczdhdDk0bVhLclh0dHA2OThON3lRYlozYVNtZ2k2OEJiUWVnSVBLVk9yYXRnSDlMbW1jcHN1YlpTMVJPVTZYR2x1dtIBhgFBVV95cUxQckJ5ckhMTEdJZXZuUG9SSVl3bGIyN1hjUW1FbjM5RllxcTZ3VUhVNnhrWXNFUmxZTlpqcDd5YXlxUjN2NnBCdktJMnc5X0J5TW1hSDV3a2pTTk1pc0tHb2lNRlJRM3B2SV9DWUY4ZnVQNTV1RGFjV3VGTnhtbThvVXBQejlldw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Trump says he’s ‘entitled’ to use TikTok settlement money for triumphal arch",
+     "snippet": "관련 보도: White House uses $300m in settlement funds for Trump's DC projects (BBC) / Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money. (The New York Times) / Officials plan ",
+     "tag": "",
+     "published": "2026-12-08T01:38:00+00:00",
      "sources": [
       {
        "name": "The Hill",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkNhQWZBZE1OTm55eFdTVkxBRXZtUXV4eDBxdXJURlpjb2Z0LUpCd0lxSUZQLW5XeDlMYkVvVUFYXzNvT3drbDkwSlVla0RPVEpHMGpNY3A5M1UwelhGMW1zek16VmcxNHRjVVFyY2V0NTNqbUtmWnNTWW9Cd3otS2RFZEw3QTJkRnJaSEtUZGpYSzZYZUhnRVRnSWdCTWJi0gGmAUFVX3lxTFBTS0FKTWtIMkwxN1Z3NUhCOHFfMFFnMThDUHJZWlFybnhGOXlmSk9JWDJHT1ZjZVJQS2tmdE81Z2ZUSHFIajN2SUpEOTFzdklRY0xzalJyaGhOMHpkak5WMVR0QzNBbUt0c3V6cG9wQ1pVcDdTanlFSURxTkY3MWxlaXRheDVyV2dXUnU4R2o1STNsQkV2dDktaXB5MkptYzZaYnRjS3c?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVGEzaF95dlNmd2RVSUpLTW5RRmpIVlJOUUhRTDRFRUR5cnBsSHVjOTd0TXhaTXFVVVlpejlxTmZhNVAxS0otVVBfbmw5UmFXbDduNVBVLVZ0S2R0OUZ5SXJaaXhEaFY1ZHFCMkVxUEVOWWxPX0tIa3EtSFk4MG9FR05RTlVrSGJL0gGOAUFVX3lxTFBiVno3VWR3UnJ5ZURhYWdlMVJreGI4elptMEtWV2d4ejR1QjZyZHlDMDZuS19zbFhQTXNfUm80c3N1eUxnaWZDY1FXdjJPX3lwRWVSUHJFb2ZpaGdVd1AzYlYyUWtkeWpHLVRsMVE1YURpNHRuT3phai1uTlRSdGd4eW16YWQ2M2FhTDVrY3c?oc=5"
+      },
+      {
+       "name": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqUVZuMU9MeW5fY21Jdl96QUVZR1VuV0FsZWVoTjFTUzc3cnNiT01Dc2EzckctV1EwNmYwUGdTU3YzRkY1S1puT1dpOEdFQmlZRjdnVDRPMlhjLUE?oc=5"
       },
       {
        "name": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXBaX3ZzQmJWWmI2WGFELTB2T0FtcnprSkNZUVpSd0cydEg3NDZwREE0RGhPQ0dETk0zWUU0N05ucElXU0hJNno3Z3FqQ0ZScld0WWc2RDYzSDJRbmJQU2xkZ0hTMzBIX3VYSGhGTy14RWl4YUpwM2dyWnpXdWtFZ01pZ2taRnIzQU5mZkZVRkw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnVVQWhITHhfLVFzRG13V21VUjhVTmVORjBzVFIySnUyRUhkWE5QOUhxM0xSQXZVN1RYX2lXSmE0QVB3WXFBQXhCWC1seEdadEdGUW1uZnBhbmZqNHZZQnVQQzVsZHcwWEFlT3JMSjRRZ3psNjNlbmQ5S1lIajE1V29OQkdFa25TeXc?oc=5"
       },
       {
-       "name": "Yahoo",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkw5MlB2SG5jNTZaRnNNc19QNlYtcTZKTEZ2emtjQkdBYThtSWMtdmlMUVlBdDkyTjl6S2FXdTFpOHl6MFFxSko0TVhweTF3WnlPVzBDbXN3a2otU0E3WjdtaFd6NE1BNGZ2RDQtY25VMWhfQ2xzdmx2SWQzN0Y4ZHhRTU5JYjlvdHBvbFBTeUVUWmNDSE03M1ZsUVFCenc?oc=5"
+       "name": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQjdnSHY3Qjl2dC1MdEo1RUhjSjJDSzN1eEd1TkQ1NGZVUE5QcjBlN1VFV0tuNkYzdlg0Q2xtM1lkS3pSRmdKOFRFcjY4LURMd2dkZnlWX0M0RjlDVWNjNXJmd0pGLUt6NnMxeUE1QlNMYTBPdlZOeFlVUkpNRFRHdlUwTjRwV0Y1MWZtQUpzSGlmQjdXeDFDUmNxZFd2Y0hQZDRHMDNwcw?oc=5"
       },
       {
        "name": "CNN",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaVg5ZjMzeThENGNuYXlCdG9FNzFtRWp5amxvbXZ1WkdXUjJ6UmZpanhQc1BISVZkTFpNdjhFdWhNdnRYYTBiU3FtM3dmMDVZWC1HM3Jra2Y2SlVwalo3Y0pWN0psc2p4QWRPWDRHLUxCQ1gzc20xMGdPNjd1cU5qcjN1X29aSC1UZlVRbU1ZYk1ZRXlaSUNPSVpKbw?oc=5"
-      },
-      {
-       "name": "UrbanTurf",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxb1BXeXpfSkFMTW5nWWJZcERnR1ZfaHRDYmUzSEFNbEc4QzB5VF9OcTQzSThkNVRHV3otT2Zka05hQW5XUXRENFNaSTFkR2V6UG54d2JsVTFSb1JxcVk0RXlCa2hpYVFjajNlUlJxVjU?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUNaeWh4c21zc2hvdFpMTXdyODdPQmJQLXJtZkpVcDdQYnppQVNqcDl4MmlFOUZJbkdIcEhONjAtZGhnU0NFc0QyMVpPTENnM0t2bHQ4ZlYtamNjNlR5ZlE4VXlaNWwzcjVQQ3BORVZZQUc5SHdIS214REFZbFlQVHJ3RGh6WmZRVjdn?oc=5"
       }
      ]
     },
     {
-     "title": "Outrage grows over death of Brooklyn chef following subway attack",
-     "snippet": "관련 보도: Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know (CNN) / Fatal Beating of Chef on Subway Platform Rekindles Passengers’ Fears (The New York Times) / Mamdani says Trump agrees to give visas to family of chef who died after NYC…",
+     "title": "New Mexico lawmakers call for Senate hearings on claims DEA let millions of fentanyl pills \"walk\"",
+     "snippet": "관련 보도: Lawmakers request hearings about DEA’s handling of fentanyl in New Mexico (Yahoo) / New Mexico congressional delegation calls for US Senate hearings on federal fentanyl practices (Source New Me",
      "tag": "",
-     "published": "2026-12-07T12:05:00+00:00",
+     "published": "2026-12-08T01:31:00+00:00",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nR0dFeXp0N3pRZ2dlS2pnNnBUYWJEZUlLb0g1bEdJbDlDRWFsbC1EWmJzUEFCWEVPdENiR1pUNzFWeksxVFl5N3hPaFlSdkEyWmJFcldzVFVTWWFTT2VYejhhYU1Tdm5HWVdveUJPVzFmc3VsWVBtLTVn?oc=5"
+      },
+      {
+       "name": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkxLaHMxOVZzdVg4Rk5FdTdKVFVyekYtb2pkUXNCSkM4TGV6ZUpHb0cteXVpRlJSMVhlM1NCTDZZeTZ0Z29udEE0VTZiT0xpM2MwQlVXLVRuME5jOFVOOEY1MlJGRmYxcWk5aE5VQk9ZMXZ2amMzTmJIU3IwVmgtR3FYUXdJMkRLMHpRNFpRNlM1Q3pzZklodQ?oc=5"
+      },
+      {
+       "name": "Source New Mexico",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMFZadGNVZjZyY2EzeEt2UnZBTWJzdklab21HRkJ1TjZTUEltSWV1MzMyS183TWstU0RDWTlWeTZaQ1pXYWkzVm5wV2VrVHRuaTR4dzJVenlxeUpFdnJCOE1KdVFVY1ZDRTkwZzFKTTE5YUZLYjJKOEFWOW5MVVJUQmZmZmFwOVA1SEVnSHU4SDBJX3piT0Y2X0hFVVJfUlpLZmt2OTFtamtsZnBjZ08xRHF4TG5zZ1Exa21GQVNBRS1UZ2VQb1E?oc=5"
+      },
+      {
+       "name": "KOB 4",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTkFteGttZ1VCWnc2U0plRHJQeU9nS2Jzdnpici0wc1Nsa2ltS21LWktjZUE2TGNveE92YmpEMlVkZmIyTjlDSEZGV01rNktwckZ4ay1DSjROUVdEeERKQzZaUmV5QWNkY2plRDRhdjNzZm5WQm5DRk13U3BXZFF5SnRrZkJKcUwyc0lYRXUxQ2g0SXJkTFVweVRiWmVRYkNIbUJxeGNsWlk3V0haMFdVQ1pwek1xV2JhamlnYmhPYjk?oc=5"
+      },
+      {
+       "name": "www.ap.org",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPanh5M050Vzh5LWpybVlJUU0wM2FfVnp1bVhuR01VdXRIR2NGSEQ5b2JJRG1SUlJFblRJeUlJRTdsTm1BQ08taUV5RmNfY2hKNlh1NGd6ZmtNbXVqTjM1dm8wb0hya0JqVjRkNUJqbkhmaDVZdkJycVV5WXlXRDlaZjVJRzJpQXpjclR0dE92NEtSQ0V6d0IwZVFQQXRWX0YyUDNKczQ4VHNKYnlwY2tzZjI1M2czTl9jRWRnMGpCd053a1c4S1kybkdRVlpHa3JiUldfV2NoNWdURFBiNlFYX0NUZkE5WjVDRmUwR3EzQ0lYZWN5blVET2JHam0xMXF4ZEo5cVowSktmc0ExeklJME5uTS1XNDkt?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death",
+     "snippet": "관련 보도: Jacky Liang killing: 2 teens now face murder charges (ABC7 New York) / Thousands Demand Judge’s Removal in Wake of Fatal NYC Subway Beating of Chef Jie Cai Liang (Yahoo) / New York City teens c",
+     "tag": "",
+     "published": "2026-12-08T01:18:00+00:00",
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5"
+      },
+      {
+       "name": "ABC7 New York",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2NiSG93b3ZTTDhWYWJTT2hBeER1LWMwU1Rzc19hTnRNV19tNzNqcTJOTDFvTTZJTFdYN0pHT291M043SS1ZVFViX0s3VUwzZG1KSEl5ZXc5Qk1DOEY1WURDbWZYX1U4eGxqZXQ5R2dEdzRMUG02LVdiNWlsS0FKdVJRaXNvWXVRLWMydENZZGw0bi04b0kzeUM5SlN5NTF0bnc2VkFnb9IBrAFBVV95cUxOcFVGZThGVEdfell6N0NpOURNZlJ1RV9XWm9FUkZrcmdCd3pKa3REOUNWZEo1VzRUZTctYlExMnlzYXFSNW1weUFIVEpJc2x2NlZYQmw2TUF4MFZjZWJfbm5IWWtUX0hZWGFrckk2UWVRUlBwRWZGS3d5a3ByeV9FOTloVnAxUXNNaWxqZk9RWDZpMURDY1VJQ29xRXJ0eVFVZDl5aUVWQkNvckVV?oc=5"
+      },
+      {
+       "name": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMzB6MUt3QjNPT3FqZDZ2dWZlVmVqT2hTM24zaUJkRWJ6bC1qQzBDR3lObnVIS1NMT0luRDZMRDJrSG10TVRHUTY1YzFkaFZ4YkxQQ3dBcnhrTURUeVVJRGJrb0NqWTcwYlk5M1hlOUxrY2lrM1lfdE41RmF3QjVUeXQ2UWM4eUZvOWY1ZlNWY3NrSmc?oc=5"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWVIeGkwSmJPSHZ3U0pmbXZTcGRwdUNXYXVWTkdCNkxMRXhTZWdhNG50S3lBOVNDNzktVktQRWdYRmFVUkRDR0c1N2xEOFZvaDdzNXFGZVdFcFRRd1BXZzBwZVphUndJeDlhUGE0MHJTTGZWOUxpbjN0bU1lbmNWQTZwVU14VGZfQ05BM3ptUWgzUnRURHF1eFZiTFNmVUx6NC1tWWR1MHQtaFJlU21POUtpbHg?oc=5"
+      },
+      {
+       "name": "FOX 5 New York",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmx4SHJmaktDdTYzNjFIN3lENTA2RDBEc3ZqRzBpLWxsZGg1MS1CZTByUE9rVElxX0gyTHJJNWltMko5a0l4RjZMeUVpY1pDS1FObHlLbmc1Q2kzRTVFOGdEeWw4X090cmJmWGhXWVVxRDVBdUpwUHdadm5BOHFrY1lqSUs0YkFNTW8xR3dHc3h6cllyTnpQWU5qZ0huUGt4NVHSAacBQVVfeXFMUEhQNXdCN0FZaEJMbENqZHlRem12ajM0cWQxbFZtVENLZmIwT3R4aFFpV1Z6WXRuZnlHWV9KczRTY1Y1ZVBpZ0o5UWpOWDQ4anI4VEZvcGtZbVBkdjNGbFdnMkVMcWpxdnI2NEFSRHVldExubXNMODYtRlJoZkpSd2lDbDlyQlVRWUduV3Y2OVFYTnFwRWhlWW56eDIzeWZmaWdneXU3dTg?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "San Antonio man shot by ICE is intubated and sedated but expected to recover, his attorney says",
+     "snippet": "관련 보도: Texas district attorney to launch separate investigation into ICE agent’s shooting of man (The Guardian) / ICE Agent Shoots a Man in San Antonio, the Police Say (The New York Times) / Wife of m",
+     "tag": "",
+     "published": "2026-12-08T01:07:00+00:00",
      "sources": [
       {
        "name": "NBC News",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZndZOFVDR1NmOVM1WnBNemNLV1I1QndoNUoydVJMUlJNVV9naUR4bFZtemVNWVZUMDdtbDIzaHFRS1FVTzRNei0xaWk5eU93NGVpbWN6RTdKRVl3TXdqSHZsX3JaMFBlVGYyZ0JQTTkwdl9mN3JpanpfV29nbzZFZFV5UUxRbGZUZjByaTUtS18zVEk?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXpyS2l3TGt6OHFrbHF5M3ZkcDV0UmkyNl80RE1oN2hnMTlGdkdiZEtmREpDWTMtQm5JSmZBQUpHajlVSFlVU1dLc2FHdkZtbmlsUl9HZDF5UDM1dDZ2R2RHNXJwWFdkNHRpcGFFNHIySV9NbEFPZHJHWmhxYnFYZHVCdXV4MTdpZlNFelB4Vng5cTlhZ3A1NnJNY2E0Q0g5ZGdtR2dLVDRaM29LVGU4OW0xajVqQm5jNnc?oc=5"
       },
       {
-       "name": "CNN",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ObzVYWTlhcGZ2VVZKOTd0V1VadUdfZjEtVXUtTnM3TU53TF9QNXMtS3Q1Y1lJUDI0RXV0Y0dveEtvdmFGWkxIRW9KcERhb0FlVk52blVwdzl4ai1OYW91YW1nUFZYMHlZaDRaYzdySHl4eTgy?oc=5"
+       "name": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN21ibHhpekZwVkxONFEtcGpJaWdaSzhrTTRxWU9oNm5RTk1EUUpKb2QySDZzTmozeGRhOTRROUJGVDl2UFVnZWlJOWVtcHB4RkxBekJERmxEZGszaU5GTHhlblljUzZRdk04ajFkM01XckR1WnpuamZiZm80R1ViLTd1Q2VZMG1PZEZWNkpwcHZLNTA?oc=5"
       },
       {
        "name": "The New York Times",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnFPaXFsUzRMdkpXTVhRdjY5UW1BeDh4R1AtV1lvbTlwa2RjWFVfV3R1Wk9GRWNlRzNzX1dBWkhfeTBIbTVsdHdEUzNfQ1plTWppeURQcHFWUWxXV2EtLUN2YV9EVlZRTmo3VXVibVE0QS1WbU5sZm1fVGpfXzNwNW5pRmRlazlHazlGemV3N1hMMFk?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jOU1qdHhjVjQ5TzNCVGtvbHlUZEIxNTJzSGZ3QjBfTWpLQnQ1U2JqZ3hMRXBJeVBCSXJUNHo0bmo4MG5UQlhRV2dCNXM2Ym9OX2hfYnlUTC1LZHRrTzh5ZktHVTdtUnIxMGU3elJCQ3FrRE95VFE?oc=5"
       },
       {
-       "name": "Yahoo",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb3lLd1lONGltcmNnbGhxdkV1YnRUVFlYSVFpa2dPLXY1ZWZKVzFFdDNGR21wSHdCMl9LR2VYcmt6VW9IaDc0WWlNX2k4a3N6eE5sZE9KZlFHQVpSeDV4bzVkbF9WMzRzUmpDT0lFRlZrdGRrbEs0Mk9Eal9YYS1SREFoRms4Y2JnZExRN2FJM1ZRdUlGQjRDQW9ScjllX2wzcERPdkozM3pfLWxNaDZEd1JqN2UxeGlzWXhDME90aGtjM3c5VGRIQ2pzLVdZNmRETm02cDdhYVpRMDg?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-     "snippet": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
-     "tag": "",
-     "published": "2026-12-07T13:51:42+00:00",
-     "sources": [
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears"
-      }
-     ]
-    },
-    {
-     "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-     "snippet": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
-     "tag": "",
-     "published": "2026-12-07T12:09:08+00:00",
-     "sources": [
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
-      }
-     ]
-    },
-    {
-     "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
-     "snippet": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
-     "tag": "",
-     "published": "2026-12-07T10:01:00+00:00",
-     "sources": [
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm"
+       "name": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NWWcxRmRwLUt0Vjk2NzBrOVIyLXIwOHRJYUx3NEZZZUtxTVlBdmlQZ05qdFhsOS1TS3pSSkdhYlFWZF9fQlZEb19SandmLXZIck04SzJDZWFFRlRncThsWlY3SXJvNEh1TVQ5VXk2ck9YdF9GdXR6NW44ONIBgAFBVV95cUxPTmtrdEx5LVI5QkY1MTBqdlNzTDZmOFFHYmQ4dGlQRU5FOVF6TVc0N2NkOElFQ2Z6YW5Ud192cUxQcWVrcDE2aHRNLXZSZ0ZiVUNLZWstT2xOb1I5TmFXaHRhcW8xcnE3bjRpdlpoS05jeFd0eEl0b0xwU0FkNWFDVg?oc=5"
       },
       {
-       "name": "NPR",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmJkUE1BSl9qZF9KN0ttTkZIaXR2LWNUczl6QkZtQkc5dFUxVkdWMHdQajdUckcyclVWZldaWnUxOWE0SkFtV0o4cGxIakx3OHB1dlRFaVJTQ1dGVUZLUFhGbllFM3ZUMzZ6LVQ4clA4YV9xR3hhaHpPbG01ZnFWOHRScWpabDhxVWxkT2ptTWhIVFNxMGpB?oc=5"
+       "name": "The Texas Tribune",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3BTSk9QNjJ2NzROdHFZTGdJNmh3ZTl6VzRLQTRHN0x3YWx3MHlSeWljZnRQRHN6NkJGbll4WEcyNGRRWkVERE9NZzhreUJfZkRBZllWaU1OQVotb2YyaGRMUnVELVVTRDYwcktRcGNqLVIxOFV6MVNVcldvS1lBV0piS01FUnNFUHRtOHFB?oc=5"
       }
      ]
     }
@@ -819,378 +691,330 @@
    "name": "일본",
    "articles": [
     {
-     "title": "テスラとスペースＸ、合併協議打ち切り 企業価値評価で折り合わず",
-     "snippet": "관련 보도: テスラとSpaceX合併協議打ち切り (Yahoo!ニュース) / テスラとスペースXが統合協議打ち切り 交渉条件折り合わず (日本経済新聞) / テスラのロゴ（ロイター＝共同） - 統合協議打ち切り 米テスラとスペースX - 写真・画像(1/1) (西日本新聞me) / テスラとスペースＸ、経営統合協議を打ち切り テスラ株は時間外で８％安＝米国株個別 (株探)",
+     "title": "富山の交番襲撃事件、差し戻し審で元自衛官の男に死刑判決…警察官ら２人殺害",
+     "snippet": "관련 보도: 富山・奥田交番襲撃事件、差し戻し審で島津慧大被告に死刑判決 一審の無期懲役破棄を経て逆転、裁判員裁判で富山地裁初の死刑「生命軽視の姿勢 甚だしい」（チューリップテレビ） (Yahoo!ニュース) / 富山の交番襲撃、元自衛官に一転死刑判決 地裁差し戻し審 (毎日新聞) / 交番襲撃の元自衛官の差し戻しの裁判で主文後回し 富山地裁 (NHKニュース) / 島津被告への主文後回し、厳しい",
      "tag": "",
-     "published": "2026-12-07T14:32:40+00:00",
+     "published": "2026-12-08T06:10:00+00:00",
      "sources": [
       {
-       "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN0JTbUh6c09KX0FiX1RyWFJUbWltVXQxUHhwbHA3X3FINnQ2dlJsUEhsRElSd0Z3LWFWYVo5T0pJRE1hU1Etd0lvQTRzZDVxQVV2Y0F3akRmbmQ0NDZWYldnZVlPM28ya0x2WnVWekFsM3huemEtWW53UHpiQnBUUlJSS0lqQQ?oc=5"
+       "name": "読売新聞",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13YmVUZEdpbV8tSE5ZYzVzTklmSW9wM2JJZFdnRjNQRjV2bUluOUtQcmpoNzN2ZjFxcDBEdjI1cGU4RmpjOG9XbkRiWEFCY3YwQ2F1eVl5NXpkTm9jQTYydkpDRkl3Zko5ME1wRjVhM3R3Zw?oc=5"
       },
       {
        "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HS1djV3RobVNoSmdQbmlkMjJ3cURQc195TXl3ZGhmSzhmQmF0NHVndnVJSDRnMGpMUldla3RpaThnd1V3T1VWb0szeEJUMkNE?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44bzNtUUxYN2EwZnNCQnNpY0JTdTJrc1BQRGlEaFNyYWdlZTU2NVRrX3I2UFh6ekNfNXJxcE1IRHRzZm51QTRKeF9nQzQzQnU1cTRBUWpQeHI1NDNTazVRUDZaUmpITWhyUTFyNWstbHdyX3ZTNnFLcWxyN21UVkE?oc=5"
       },
       {
-       "name": "日本経済新聞",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lZ2JoZGIxd21sRW1DNUhnRWwzR3pqbEU2MGlfQzhSajRxd05PY0QyaXQ1Tjhhb0RXZDJWWFgyR0htYjZGMTBubURVY2paNzlZbkEwZGJFVXczY1BPdTRuV20yRlpnVFlLMHM4bA?oc=5"
+       "name": "毎日新聞",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEQTR4YlhWNk5fS3FUNFZHYjRHY2lfVGRfOWF4NWl1Z2pKVWo3MXFONHhGUzd3cTBhY1VQSXFuOWVWSTZlM1Z5UHlXdjRfZnBhcWxqZ2RLMlpZLXN2YzNRY0hja2xncWw3?oc=5"
       },
       {
-       "name": "西日本新聞me",
-       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00LWxQZGU3T3VPWDZjcEhBc2xDVjJEVHFjOW9rMklVaTE3QjczeXo2NExjNjFJYWN6NkZCY2JMMFNvUmxvOFp3dWFXZExtTVAxb25QMHlESQ?oc=5"
+       "name": "NHKニュース",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fZW5JbjE4X3pXb0NBSGVMYlU2SEhWTEd4b0xiWkhWaVdIWU54WENsMWZ4Ql9QZmNnTDFJUzFMSURrVG45NzA3a0w2d1p3ZXR3b2JQNlRGdXZFTEp3SEY0?oc=5"
       },
       {
-       "name": "株探",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ta2psT1VCczlENXBZTUpiRDBzM3hfRTBxT1YtTUVKZVJmZDVyVU9BS2tFRUFNYzJqajNrc0twV2tpT25jTDhncGRLQjdOTHo0S2c?oc=5"
+       "name": "北日本新聞webunプラス",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14TkV4bjZSa1NpUXM3Z3FrR3ZrWExoTF9ZOEFUOFhLYXZQUnFXRmM2SUg3MVpOa0dseVJJSFRiejNqNTM4d0ZjMFNzaw?oc=5"
       }
      ]
     },
     {
-     "title": "2027年度の防衛費 10兆円超で調整",
-     "snippet": "관련 보도: 米国防長官が日本に防衛費増額要求 自民政調会長「相当な規模にならざるを得ない」 (テレ朝NEWS) / ［深層ＮＥＷＳ］防衛予算の議論先行に疑問「本来は脅威に対する戦略・体制構築の説明が先」…山下裕貴氏 (読売新聞) / 米国防長官の“防衛費増額”要求に木原官房長官「金額ありきではなく大事なのは防衛力の中身」 主体的判断に基づく考え強調 (TBS NEWS DIG) / 高市首相、防衛費「詰めの作業加速」 参院特別委、必要な能力・事業を積み上げると強調 (産経ニュース)",
+     "title": "トランプ氏、駐留米軍を「撤退せざるを得なくなる」「日本などに影響」…民主党に予算協議に応じるよう警告",
+     "snippet": "관련 보도: 政府閉鎖なら日本に影響 トランプ氏（時事通信） (Yahoo!ニュース) / トランプ大統領 政府機関閉鎖なら日本も影響 民主党をけん制 (NHKニュース) / 政府閉鎖ならウクライナ支援打ち切り、トランプ氏が警告 世界各地の米軍撤収も (CNN.co.jp) / トランプ氏「政府閉鎖なら駐留米軍撤収」 ウクライナ支援停止も (毎日新聞)",
      "tag": "",
-     "published": "2026-12-07T14:05:33+00:00",
+     "published": "2026-12-08T04:50:06+00:00",
+     "sources": [
+      {
+       "name": "読売新聞",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OeU5rZlJCNG5mclJqR3FfX1JzRFZmTVh2eTBsOUFpVWJld2pnd1JpU2Fsa3BqX2h4N29GQldNNDdMWnhMNEVrbVNxX2YzMEVqR3diQmE4dVc1RHZGWGZ5SFp3?oc=5"
+      },
+      {
+       "name": "Yahoo!ニュース",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTXZUcFhkSEVKZC1HUmtqMHd4Nm0yWDNDdjF5Tjg4U3FXbmZzbXlKY2dHcnpaWVZfNDJ2U1R0S1ZnUHRPU3V2Zlp5T2pHOERCWDJkZ1N5VDBDRm5FTzZnd1p2Zkh0U1lGNnlYU0RySkl6QVdKWS1EeTR6NDE3NFU?oc=5"
+      },
+      {
+       "name": "NHKニュース",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53R0dhamdXWFc5Z2lyU2RBSXhIX1RHN2Q2SUEyXzQyN0tLVlNoNzlubG1JZVZteERpOEJ1bEtDOG55RTZpVndIVXowbS1Fd0Y1dGFlbXlYN1YzQjRxdEV3?oc=5"
+      },
+      {
+       "name": "CNN.co.jp",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IOVg5RDlJSkplSVdOUmFreXRxZFcxYjA2QTc4MUxzRldsVlVLZlZHYnd1c2w2YWNNUHppbkRPenlIQklrVGRQRmp2T21EVXF4?oc=5"
+      },
+      {
+       "name": "毎日新聞",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vWjhyYkU5S3ZueWg2eTUtMnZhNkpfZU1sMmFjd0pmN3lrTzFld0tqNloyMDVIbl9ZNkxOVHEyWEpjSUdSWXc0b3pxQlk4VExRcjdSVjRXSXBUejV2V2lpWXlocVJpdzA3?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "京都市バス二重価格へ 条例可決",
+     "snippet": "관련 보도: 京都市バス 公共交通全国初の「二重価格」に 京都市民は200円に引き下げ 市民以外は360円に (TBS NEWS DIG) / 京都市バスに観光客価格 市民の1.8倍 公共交通の観光公害対策で全国初、条例案可決 (産経ニュース) / 京都市バスに乗るため、長い列を作る利用客＝8日午前、JR京都駅前 - 京都市バスに「二重価格」導入へ 観光客ら360円、市民200円 - 写真・画像(",
+     "tag": "",
+     "published": "2026-12-08T04:20:41+00:00",
      "sources": [
       {
        "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaTkZmXzVTZlphU2h6V3pVa05aUGFmVXRCRjd5TnJ2YnJ5VUw3eHdOTGw1VU10ZVRfVHdLdWQzSk84VG42ZFo5bk90blJ2SVVW?oc=5"
-      },
-      {
-       "name": "テレ朝NEWS",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LMTl0NzFVUC1pcUtIbUNWRUpWTlFWNFZLRHBQZlJKR3NUMzhjTEhYUjg0WGt4MmhuYXFIc19PcmlyV2JnQlpObUJQMk12LWxqeC1LY005OVV2UzhaXzcwZVppNUF0WldmSzU1ZGpNYlRMRE0?oc=5"
-      },
-      {
-       "name": "読売新聞",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IUVJ6WnZVMjM5SDZNcVJWXzNPX2RLR0dpck9HbDFDdDNONDBtdWZ0c3dXTnlNOEtRcXY0a0NjNWQxQjRrLTN4U3lIcHdqQ2hic1lTdWI3bnN5c2N3X0xsYmxvVVVDdw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QYzRJOW43a19iY19HZGdFcXd3ekkxNnBsMVZIRS01R09fQUxFaWlla1JqY21pdTBaRGxUN0ZLX21oNFhKYmdIUHFkNmFZUlVs?oc=5"
       },
       {
        "name": "TBS NEWS DIG",
-       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xcE1jQVhlQlFBSUwtSVljbl95WTdxUG43Njh4X0NUejNYTlhId0x6enN3YXZqQXFhSUlkMXROMFozV3dBU0t3bWFVN0tNQmFWS1JZbERJYw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95bTNwT2Y5N3VkNDFzOHYzN29aYjJnT2M3Z1NuczM2SVhoZjc1bjV4UWhKOHVNZW8yVmxybDJkb1p2eU04UGV3eHRWYm16eTlINUNYU3FOcw?oc=5"
       },
       {
        "name": "産経ニュース",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlVJbXNuSHRCT3NSbEQtYjJhQ2h4SHN0Qm5NellDTzFaekxEVWF3ZW16MjFGNWVaUndJNEZmaDBqYkJjTmkzemNHUktWMXJwaUFzX0ZtYUVodTM3U2pUYmwxNE81dUc1X0VnOGQxTHJhb3BOUFNHTkJzbHVKbHY3U1MzSk0xOFRrSV84Sw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93UTdvaWhucGZGcUVKRVJOalhqUk5uMXJ5dnlhOEN5NHdvWUx0SlB2a1ltSlBjYnZhUVhMSFdSalJlbXd2YUlzbWJPQ1FzU3FMOVkwank5bGdsTGhHeDNJNHpNSHUwZW1CWFFyczVzVGo3RmZJV2c?oc=5"
+      },
+      {
+       "name": "西日本新聞me",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zbnU5bnZDM1ctSEs1M3F1VFR0bkN6UTZrbmVJMGJlaTBsTmtsdEZPNE9nLUMyaTlpTWpldE9GamZfR0daUG5kMlpNVzhrN3l5TVF5NzlUUQ?oc=5"
+      },
+      {
+       "name": "ABEMA",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMThhZThGNC1GQWVGc204MHRmcVhZM0hGSUpERlZvQlpoUnM1bklzN0xJNGlEWFFsUndLcVVQWXZYRlRTTXhtNkl6cnk0Qi1VUmxMTUwtRU93Sy1BZ3Q0RTJqcE5EZHNCdEJvTWhUNUg3ZGV2N09JRXh2c09WZDVHZjVFY0hWQ3l0bDgtWUhiNXlvcFZ6Z1dER0hJcFloZG9mRjMtRnJVTkxGeWVLLWNJREVrekI?oc=5"
       }
      ]
     },
     {
-     "title": "東京都・小池知事発言に日中友好協会が抗議声明 「差別的で言語道断」 中国人逮捕巡り",
-     "snippet": "관련 보도: 過去に両親に暴力も 容疑者、謝罪や反省の言葉なく 女性突き落とし事件1週間（時事通信） (Yahoo!ニュース) / 中国外務省、馬喰町駅突き落とし事件に「悲劇であり遺憾」…「中国人民は平和を尊ぶ」とも (読売新聞) / 小池都知事の「かの国」発言 日中友好協会が抗議「ヘイトを助長」 [東京都] (朝日新聞) / 小池都知事「かの国では朝から晩まで抗日映画」などの発言に中国が反論「反日教育はない」 (日テレNEWS NNN)",
+     "title": "外為12時 円相場、上昇 米株安でリスク回避 豪ドルが下落",
+     "snippet": "관련 보도: 〔東京外為〕ドル、160円台後半＝株切り返しで上昇（8日午後3時）(時事通信) (Yahoo!ファイナンス) / ドル円はドル高円安がやや優勢＝東京為替概況 (みんかぶ FX/為替) / 【為替】米ドル／円、日米協調為替介入後の高値更新で160円の大台がサポートに (マネクリ) / 東京円、１６０円台前半 (福井新聞社)",
      "tag": "",
-     "published": "2026-12-07T12:06:44+00:00",
+     "published": "2026-12-08T03:27:47+00:00",
      "sources": [
       {
-       "name": "産経ニュース",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PM0VoLUNxNTA3bThweTJDdVdCOEx4NlNfdXR4Q1hhcVR0X2pVcjJIOU55VVMtWXdDeU15NHFCbm4yektlLTgweFl2ZGlXQlVBUktiV19fc1JtSkp5ZmJkQmlLcFhzX0stNzAyR0V5a004a0V6Qmc?oc=5"
+       "name": "日本経済新聞",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KUEJKd2N5Z2Z2Q2NvOGZ3NzhjQ2NsZENpSTFJNU1mWWdNWjQwNUdycklIVkFOYlRNa0xkY2hJSGttcTNQTHhmUGlCQmI3bFktTXpNa3RNYTRBeU8yRXJIUExIT1dBckVxSWIzRQ?oc=5"
+      },
+      {
+       "name": "Yahoo!ファイナンス",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX3VMQjF6czA0b1AtbXAxT3FwVDZ0d1R2ZUFuVWJVcEdBRGxFRzVYSVlSSFFESm5BeGdXNDVHaWoyTWpwQTB4eEFTTXlUaGVFSWlHaGZ4S1dhQ0N3dmFDMlFMMTZCcU9qWU5wV2ZzYm5Mc1VsTG8zdG00MXN6WTVNa3NIZk5RODQ?oc=5"
+      },
+      {
+       "name": "みんかぶ FX/為替",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tTm90T3ZPN0lCUXA0aTNPRmRoQTQwbFJ3TUh1NHlYbXpnQXpOaFE4aU1BWEJULWIwTDNocFZiam0wbGl2dUdHaw?oc=5"
+      },
+      {
+       "name": "マネクリ",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sLTUydzV5NEtTTXJUQV9ZWEFDblF2ZTZmQy0tQWUwVXNjZEpoNmlBaDFhWER6UlQtRkJ1amRMcTE4UWstVEJVbXJPbWRHTDFac1B6QdIBV0FVX3lxTE9Na0xvcGJQRV9hV2ZxU01jYThLS21Qa1FRTXNtZXNxSjhaRi1ORHVValJZanFlRmpCYUxxUnlrZGtEN2xmckFsYXQ0UktaMVVzVV9NNmVadw?oc=5"
+      },
+      {
+       "name": "福井新聞社",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pa1B4eThPNkNWNzhVNllHTmRYZG9xVjR0SmRORXJab2dyck1LSm03UE1JWnhLTlZlSFU5UzRnenVGZTJ1a1U3QjgwV0g0NzBvOEM1Tk10WWtfNlhSeGc?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "「私的訓練」で陸上自衛隊員死亡、「指導役」がムチで集団暴行か",
+     "snippet": "관련 보도: 陸上自衛隊の私的「訓練」、「精神力を鍛えるための訓練だった」と死亡陸尉の「指導役」隊員ら供述 (読売新聞) / 荒井陸幕長「ご冥福お祈り申し上げる」 20代の自衛隊員が「私的な訓練」で死亡「捜査中かどうかも含め答え差し控えたい」 (Yahoo!ニュース) / 「私的訓練」後に陸上自衛隊員が死亡、むちや竹刀で集団暴行か 長野県警が捜査 (日本経済新聞) / 20代男性陸上自衛隊員が「私",
+     "tag": "",
+     "published": "2026-12-08T02:14:29+00:00",
+     "sources": [
+      {
+       "name": "毎日新聞",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjTTBGRWpvbUVEaGdqMWtJUks4YXNTY295ekhkNEV1M3hjZW9mb3NjaFo1aVpCWmhzNTZiQ3VkZm9ZdUp2M1JEMlhscEcweG9NVVQxT2VXWURyVXRmN2FvYTNuRnJ0QXNf?oc=5"
+      },
+      {
+       "name": "読売新聞",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iRnNzT1JTMjZfaEdDZEJKNVZoeXNhZGY1SlJZMlZteGVRdl9nSVlkZlZmRzdzR2RqaTR0MnVSMEJ3dXB5ZEJvOXRWNkJvbV9YVTRsY2p1V2Z3cDFGcFNZMy1KaTBjWkJ2X2pzUC1FMXVvQQ?oc=5"
       },
       {
        "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdUFnU1NjbGtsZUU5MEtWd1p5ZlhpZXRXMC1UWTNQLVJNYklQRjBNSm5XY0l0NGZNdFQ3SWllUjNDaEtSOVdEQUpDUy1ldU5hZXdLY3pVM2dYNDlleWVFWTNTLUFPZTdqb1FMWkhvOWFiZk5QYk40b0dQcXJhaDQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tb2xaM0x5UlBuN3VBaVNOZzV4aHdpMGlENXdwTjQzRHhVVG9iME40UEtaa1kyQkNpR1BhWXBiUFcxek9QaDBIUFZvNDNDTmZodkxKZnB5TThWRnZMdFVHOUJTREZOMEpjcGNlbmlJcVNZYkF5TTJDQnZQY0FFd2c?oc=5"
+      },
+      {
+       "name": "日本経済新聞",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSVlRMUmpCX3JWMW9jYmxCMjNhSmpDQ0pDTlpSYk9ldFlwTzF4aTJzYnA1U1V3dXlLYXl4LXpva3oteWVZUTZ5ZVNrYU4zSGZfVzRyWncwZzNreGVzNVdLOHFkZmtBclJxUS1ndw?oc=5"
+      },
+      {
+       "name": "テレ朝NEWS",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SS2VCMkRHMEd4U0VaMXM1cGpVZkJFM1p1N3c0ajJ5OF9OcHJISGdYdFh6ZHVCVGs0dUl6dFNWUkxZWjNZa1EzS0xpRXJDNmQ1ZUROcUN6Ymh1WTRvVUNpRUtuOHFHNXlpUGlBMEZMRENNdw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "東京都心の降水量が１８７６年以降で最多、８８年ぶり記録更新…相次ぐ台風や前線の停滞が影響",
+     "snippet": "관련 보도: 雨が続く関東 都心の年間降水量は記録更新 関東は昼間20℃超の暖かさ (ウェザーニュース) / 東京、千葉はもっとも雨が降った年に 東京では88年ぶりの記録更新（朝日新聞） (Yahoo!ニュース) / 東京都心の今年の降水量 観測史上最多88年ぶりに記録更新 今年3週間あまり残し平年の1.4倍近くに 気象庁 (TBS NEWS DIG) / 【速報】東京は約150年で最も雨の多い年",
+     "tag": "",
+     "published": "2026-12-08T01:58:00+00:00",
+     "sources": [
+      {
+       "name": "読売新聞",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGcHF5Y1cwLWFzM3BEeWczSWJtR1BVTU9hdDgzNFRVQndldHRTYzEzOWpYY2NzV3FLOG9pNHZUT2NEZlNkNDBCMkFoWWtGZ2tCZ0tJZUh1TVlDT1Z5TVkzU2NnUVBBdw?oc=5"
+      },
+      {
+       "name": "ウェザーニュース",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmMjQ2UlZGVTNMRlhBOTBuX2R2YjBGR1V5RHhLZHN1eFd1VHo0NkQ3QjdEdDZHUUh1OHh1N3ktYm5kSGs0dGxSU3doUk9tOUJuN0x0Vg?oc=5"
+      },
+      {
+       "name": "Yahoo!ニュース",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLQXUyQUVlQnpEZ2FqclRGX2J2OTFPTW9STzduSUM3ZHNpeXR0SmtGUF85Uk5LWnJudS0yUkdQdXN2cmh4cDZJOVpDQVNiR2dxSHVLT1d4c3YxeVBiY0FRSjd1dVY4R1VSN3R5YkdoUWJnc1FuTDZUeEF2OTNDZFk?oc=5"
+      },
+      {
+       "name": "TBS NEWS DIG",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBONHJNeVVyaDBITkVEYkx0WTNUV01Xb28xMVhoUnk3UVNIY09PbWd6VGpMSkRmU2tLLWlKM1F0X1NUaGQzWlNpbGkxTkdEbmZMdElJWi1jbw?oc=5"
+      },
+      {
+       "name": "tenki.jp",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmR1RycjBNNTFfVmE0czdvWUFfWU44V054ck1GdFBycE0zUkRwX05sUHdEWUxWM2NYbVZwbDVna1UxeVJBWk1GNWF3d3A2Ulc2cEp5WnVBXzR1U0s4b0YzMkQ0MmhDMzdLSnc?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "反ネタニヤフ結集へ信任投票で「賭け」…アイゼンコット氏、多数派に至らず（読売新聞オンライン）",
+     "snippet": "관련 보도: イスラエル アイゼンコット氏率いる新政権の信任投票は10日にも実施か 連立交渉続く (TBS NEWS DIG) / WSJ日本版：イスラエル野党指導者、ネタニヤフ首相退陣へ賭け (毎日新聞) / 前途多難な少数連立 ネタニヤフ氏、今後も抵抗か―イスラエル (時事ドットコム) / アイゼンコット氏、政権樹立に成功と発表 ネタニヤフ氏の退陣に近づくも残る課題 (CNN.co.jp)",
+     "tag": "",
+     "published": "2026-12-07T22:40:54+00:00",
+     "sources": [
+      {
+       "name": "Yahoo!ニュース",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VMGk0aGVUQi1hRGFZRWxuZm5vQWFmbGhVeFI0ZnVoY1lqQ2JzVURiV0h4SHpoU3F5SzZ6cGY0bVREank0MVlxOUktUVJlX1FBNkRkNGctaGtPbklmZzY5elp0NVFvVV9SQ250MFpyNmdHa2tHSmk2cS1wRktIYVU?oc=5"
+      },
+      {
+       "name": "TBS NEWS DIG",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZMUpDT3YwUlY1YTBGYV9nZ3BMb3R1RFkyR1VaTGlWY0RmZUlKX21zQ1R2Q0Z1MHpIV1lOQTV2RTNtNktERXVLRTVvZlFCQWFLM25rLTk1cw?oc=5"
+      },
+      {
+       "name": "毎日新聞",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KM3BuSWdJdXA0Y1NfTnlWX3d4b2twTTBqYTZ0emtkQ1EyMlJlVS1hd19JcXp5d0VrY1BUS2w3VnhHU04ydnkyS2h2amdFb0NaQzFENVVVOEJNWkN0aG9uQkVkUFg4Ql9j?oc=5"
+      },
+      {
+       "name": "時事ドットコム",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oWXFTOHBXQ2lZSnppZ0ZsU2F2dGR2TFFNc3J1UTMtWEVOb3p0V3VWSE9YSERVamdlMVdCQmlHZk0wSlhwV3UzOXktck9FQUpHU2NVdk0waFRxMGg4VE1NUnJ4TQ?oc=5"
+      },
+      {
+       "name": "CNN.co.jp",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PWWRyTWE3SnhWMXhZQXFYZjRLRDYwQ000cEdSQUpsT3R0cnBXYW44VnVVOHg4QWUzd3hIUUJKaUdaeEJLMEp5Z3pab0NDOXNsTC1z?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "中国がロボット兵士を初披露、ほふく前進実演 爆発物処理など想定",
+     "snippet": "관련 보도: 中国軍、「世界一流」へ先端技術アピール…航空ショーにステルス無人機やＡＩ支援システム (読売新聞) / 中国が新型の艦載対潜ヘリ公開、空母艦隊の防御能力を強化へ（ロイター） (Yahoo!ニュース) / 画像・写真：空を切り裂く：時事ドットコム (時事ドットコム) / 中国軍が新型ステルス戦闘機「殲35A」を初地上展示…人型ロボットが人間兵士さながらのほふく前進も 国内最大規模の航空",
+     "tag": "",
+     "published": "2026-12-07T22:38:01+00:00",
+     "sources": [
+      {
+       "name": "日本経済新聞",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VZng5My1LQVNPWTVsM2Q0MzVqRmxJTEpzalhzSVVvanFtZDdEMW5LSkw0WkJ6ZGVDbkJMSDItX1lXMGtxYUdMM05DR1JkV0hfcEtyTDh1RTUxd1VmNDBDbWNNMGtBN2V6Q3RwLQ?oc=5"
+      },
+      {
+       "name": "読売新聞",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tTjRMd1doWExvVUdnSnBtOFZIV1JtRWhXekRfYVd3ZllFbEVNZDRZRkdBc096Zlc5MFQ1TjJORmk0YnlVQXZTRm5pdmFLeXJVT0FrYjFsWkN0cVFXRk0xQ0pB?oc=5"
+      },
+      {
+       "name": "Yahoo!ニュース",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iYnZZbUZUNVhmU1k1cG5aSHROZ0N2SDZ3OFFBUTJlM3IycE5KXzBOZlJUWlZpY3VJR0liOXNLWVR2ZE9KSlJEeTVtLUd0a3IwZjJ1WERIT05QVkM1bzJsOHcyQ2pmUDNIb1k0eUg4WVJLTWhYZVFQOEVyLWNKZ28?oc=5"
+      },
+      {
+       "name": "時事ドットコム",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11QWdEcG5PNG5aNWd0NnFJdTI0Unl2ZWgzdDJaTTl4QWVVQ3duR18xTTJWaDY0SF9kZHUzcHZLNzNKNmNJekozaUFTOVRhaXhPaDdTcVBnQ1Y0ZG4yZU1YajBUdUk?oc=5"
+      },
+      {
+       "name": "TBS NEWS DIG",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kNDBNQ2dsdkhLa3FtWjRrSlBXMXUxLTFkT1NhU2dxcXdfcFB6dE9uNEd1aGZSbjl0X2x3d0FLVlJJenVDakhrZ1BVSVE0a2ZXS2xvZktQOA?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "ロ軍「最も弱体化」 英首相、皇太子と会談―ウクライナ大統領",
+     "snippet": "관련 보도: バーナム氏、ウクライナへのミサイル追加供与を発表 ゼレンスキー氏は訪英し皇太子とも面会 (BBC) / 「核の傘」拡大、英に期待 ゼレンスキー氏、侵攻抑止 (沖縄タイムス社) / 巡航ミサイル「ストームシャドー」＝英ファンボロー（ゲッティ＝共同） (産経ニュース) / ゼレンスキー氏「米はウクライナ支援で決断を」、対ロ圧力強化呼びかけ（ロイター） (Yahoo!ニュース)",
+     "tag": "",
+     "published": "2026-12-07T21:31:00+00:00",
+     "sources": [
+      {
+       "name": "時事ドットコム",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10WXlPaVdocVk3eGg3UU9TZkRULVdSVlJyNnZxTzQyWUhXSFZ0ZWNxenRjSjNILWtHS0xkUjYxS3Q5RmpqU3hBVVNTWmZrY25KN2F6WERZamV3Qmg5c3hPaW95cw?oc=5"
+      },
+      {
+       "name": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdnVWemNpSUFzeTVndHJBX3NZSzJJLV9qelloZHRzaGdtU1l2eEVTY2RqZ1owR21Sbk9tR3FHLU5NdDVfRS14UTZ5X1JPUDU3eGdDcjlMSUsxb2hlbTAxcQ?oc=5"
+      },
+      {
+       "name": "沖縄タイムス社",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5raVZRZnY5OGdEWHBqb1ZNY01sdURseFBvTURYZDZ1c0pPSjZSQkJNVEsydEJEZk84ZDNXRGptVjF4dGRoNGJvV3l1R3hPTnR5NU9WczcyRDNNSXNBcEE?oc=5"
+      },
+      {
+       "name": "産経ニュース",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSDAtSENNcm55a05vd3FoeHNCcHl2dzZFNnV1Tk9EcGlCX0pGXzUxQzV6bURtZmE0TWVWUzkzNFF6REQzVXFaeUVEVjZSY0FOd1BBMVBUakJEUmpaTXZDSm12OUlSakJKcVdpNjFoakN3cVRLM015Z2NtclJnRVR1MDJid1ZkRWdSR1lJODRXcjRaaG1wb2hNUmNWSTFzQl9WMnc?oc=5"
+      },
+      {
+       "name": "Yahoo!ニュース",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sRzY5R1pYbE1mcXVrbUpqZFZMR2tGMXNDbXo1UkdwX2lGQl8wTmpRb3RkVHhEaWFKcUZpa0ExVjdkRnMtM29OOWFOUW9pVDZBUWVzc3d0UjZTZGdpOE4zYXdlenpJaXRJVUI0T0V1dlhlX05LSGkzdy1sdklwUU0?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "中国、馬喰町駅ホーム突き落としに遺憾表明 「反日教育」論に反論",
+     "snippet": "관련 보도: 中国外務省、馬喰町駅突き落とし事件に「悲劇であり遺憾」…「中国人民は平和を尊ぶ」とも (読売新聞) / JR馬喰町駅の突き落とし事件「朝から晩まで抗日映画」小池都知事が中国について発言しました (やさしい朝日新聞) / 馬喰町駅事件 男に反省の言葉なく (Yahoo!ニュース) / 小池百合子知事「朝から晩まで抗日映画」「かつて子どもがあやめられ…」突き落とし事件に中国を結びつけ言及",
+     "tag": "",
+     "published": "2026-12-07T09:36:08+00:00",
+     "sources": [
+      {
+       "name": "日本経済新聞",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12MDN5cmZnTzJ1SlFwWjUyMGRwbGRIQWtOQlBQcW0wYzhJd0h5R29yRldVNXNhX24zMjJTOHhONDRyaUdfdnE2MnhPN3d5c1p3dG1ycFNZbnBpX2JtY29hZnh6SmR1XzNUVkljUQ?oc=5"
       },
       {
        "name": "読売新聞",
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43anpVXzVqdk5ieF8tZXl2YnlBTHZiUGZMazVVT0N5VHd0N0cxUVpEam5MR0RSYWo0MHAzT1lWWmh6XzlKRlQ2aWpMcnN1bERnWmM5NVl2Nm5pSmo2c3FGSlpB?oc=5"
       },
       {
-       "name": "朝日新聞",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJUm5EdUY1U1hBeW5CSTBzckptTENiaWFCTUc3T05GX2RneUhhNGUwOVh5SlVpMTFSTWo4NEMtVUgzOUZjMWlEN1I0ZWI2N1lXa21IRnpNdndYYV9DRlpQYXdPTjJrVkU?oc=5"
-      },
-      {
-       "name": "日テレNEWS NNN",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTlROMHNaT3pFd0RRcmtib05TQ2N3TnAzcWFhQXFYVHotQXVpTENMeE9wVjdlVkdVUzRkY01wMzF1UFU5b1BLWWxtRTJRazNoUVhfczBOdGR0OWxSa0pybXpqTkFoeWkwVDFxMlNTNVZWNHkyRFdLbElXRlpfMjNJa19ldWc?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "ヘリ救助5分1万1800円で調整、近年相次ぐ富士山閉山期の遭難対策、静岡県",
-     "snippet": "관련 보도: 閉山期の富士山で中国人男性遭難か 親族が救助懸賞金との情報も 自治体、無謀登山警戒（産経新聞） (Yahoo!ニュース) / 登山者に備えを呼びかける日本山岳ガイド協会理事長 武川俊二さん 無理のない富士登山を【とうきょうウオッチ 静岡へ発進＆発信】 (静岡新聞DIGITAL) / ヘリ救助５分１万円で調整、静岡 富士山閉山期の遭難 | 全国のニュース (福井新聞社) / 富士山＝11月 - ヘリ救助5分1万円で調整、静岡 富士山閉山期の遭難 - 写真・画像(1/1) (西日本新聞me)",
-     "tag": "",
-     "published": "2026-12-07T09:58:59+00:00",
-     "sources": [
-      {
-       "name": "産経ニュース",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TYkp4alVMTU1HVlI0S0MwYnJ2MEp0WHVDT2FZMTNqZjd6UHFqalRtdWFFWkZOSHktVVB2RTI2Vkd0X05lLW5MVVhDV203cXpNbzFpRzhxdUh5TjdFT2tBTjdrNTNSM19jdVp4NnVpMGpQemdjUUE?oc=5"
+       "name": "やさしい朝日新聞",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80RllIZmNZWkl5MlIyN25CbG9INE9wcU55Qk1SWEJDVlpsLVlNb0d3NHlLZG5PMnRTVkhaNmxOWVlQUEZHQ2RzaXEyQk93eXhrSDdvZDd1a1FsZk1IZi01MlQzTUZMbjg?oc=5"
       },
       {
        "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IbWlURm5tdUVHSnRSek94VU5GTmRxSTZGQWlIVmd0ZjdjMWJ3RGM0a3FjMmJ0SDc4NFM4dUlmTG00bkxhUmVXTndOOFFnYkdMNzM1MERqOHhEMXlrSjY2Z1JXZGpFWW9fUWpzTjBGSF9fZXF1UlRnRXVLck5Mb28?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYQWJ6MGRFWjBmUEFHOUktUWppbUEtX3JycXpfUlJlQnhYMl80a1h3T0ZaRTlYeVhnRDNDQ0t3NlNFNWxRdHJyNzVfSzhVbEFD?oc=5"
       },
       {
-       "name": "静岡新聞DIGITAL",
-       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FSUtXRHd6LWxGWkhNeE16VEo4bzZrcHpDbFlWT0NiNEVKWmJkaXhEaVVMY1RUb3c3aWlubkp1b0dhVDRwZm9pWjB0dGZ1QQ?oc=5"
-      },
-      {
-       "name": "福井新聞社",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tY1gxVXlzMHRVLUpiZTRGb2phbllMWGszWUVIdENyWkVTQ0RodXJOUlJfV0NoSDVxUmNjSHItZEhqZFlfTlBFYkhFZjN5cGoxUlBhRW11LXhCTmJVdlE?oc=5"
-      },
-      {
-       "name": "西日本新聞me",
-       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tb2xZcWRSam1vVUtVSFJxQk4xMXJXTUxrN2dMYVpsM0Y2VEVQT1lQbUR0Yk9NWV9VVXVPbTVHSmF6bThhdF9XeVZHbElyNmRVMVExZjdXbw?oc=5"
+       "name": "東京新聞",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCbmRwN2FKamRUZzVhdlNXWDhRdURGY2lBaW5PdjZmcFRTekVTS3FiR3VlT0ZBVEo3SW9QMmRtNGdMOEFmemx3c0NWSmVnV3BDb21F?oc=5"
       }
      ]
     },
     {
-     "title": "「もはや拷問」 神戸6歳児虐待死、主犯の叔父に懲役30年求刑",
-     "snippet": "관련 보도: 6歳男児死亡事件 叔父に懲役30年を求刑 神戸地裁 (NHKニュース) / 検察側「もはや拷問であり極めて悪質」懲役30年求刑 6歳おいへの傷害致死罪など問われた男の裁判員裁判 おいの母親は法廷で「息子が死んだのは私のせいですが『弟さえいなければ』という気持ちある」（関西テレビ） (Yahoo!ニュース) / ６歳暴行死、叔父に懲役３０年求刑 検察「もはや拷問」、弁護側否定―神戸地裁 (時事ドットコム) / 弁護側改めて「傷害致死罪は無罪」主張 6歳おいに暴行加え死亡・遺体を遺棄した罪など問われた男の裁判…",
+     "title": "インドネシア・パプアの暴動、3600人超が避難＝軍報道官（ロイター）",
+     "snippet": "관련 보도: インドネシアのパプア地方で62人死亡 偽情報の拡散が背景か | NHKニュース | インドネシア、フェイク対策 (NHKニュース) / 偽情報で暴動か、６２人死亡 インドネシア パプア地方 (読売新聞) / インドネシアのパプア地方暴動、1日以降の死者62人に＝警察 (Reuters)",
      "tag": "",
-     "published": "2026-12-07T09:56:32+00:00",
+     "published": "2026-12-08T03:49:43+00:00",
      "sources": [
       {
-       "name": "毎日新聞",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wZUlxX1N4aWV0OHd0cXlmZDg4d0NXcU1aa1dyMG1pUW9HaGtuVnIwUUlFZUpBVzhFUEVOQkI0OHpjX1pZWUZlOTNEdk15b193UEpJSjNsV19ZSnctNUc1YVoxV2NzQXJW?oc=5"
+       "name": "Yahoo!ニュース",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0akNUSDByMGpRdjdyMklnZ19QazUzczhvNl84QXlkZUZpUGluUThJNmJvRUZzTzZZbXNma2NsMVY4MVlWSUxXUzhOTVc4M1NKcV8yVS1zZUZqUG1UbHl4NXZqWDVnamNiQnU1UExTRW1Wc2tNS01DMzZvaS1MZWs?oc=5"
       },
       {
        "name": "NHKニュース",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0UHY3aWhGbGJlbGxLVkRJajJ0d2pISXh1OHByb2thU29HX1JMd2xmc1NDTFZqNGx6emxmUTRYOEFPbXBzMGYtdHo1dTV1T1piOWxwQkdsMDR0akZraXNZ?oc=5"
-      },
-      {
-       "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTC1aZjBMcTM2aDlPRFM1c01rS3l1V0RoNk94X0d2d2VVNTlfVUdvbmJHWngzZjFnS190dFJfQ2JrclNLQVh4aC10QWlTVGhMeWU0X1BMMDY0aVIxendXcjcxc1lGOEhENTVmQnRPYUtSYjhIclQ2UjFkRi1SWTA?oc=5"
-      },
-      {
-       "name": "時事ドットコム",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BR0VPX1FLMlFzNXRKVGNRSEY0UTZ3YUtLVUwzQWFsc2s2azFtdVVUQmsyRVdmRmM1bElCNnlQeUxwWDhsaU50T21qSUZzOWVHMFlzV254eUtzVWZjQnVCekJsRQ?oc=5"
-      },
-      {
-       "name": "au Webポータル",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pZ3haT1U2ZUNtd3dUQWlUN3dqcnUwM1hJaV9HSnM5WTh4d0w2WWptYlAzWUdpd19BN1VURHZkUjNoOVRoYXYtT2tGTFZiaTVYS2xmX2FIUm9jbXB4Q2M4bzZWdjJuRGJYTGl3LUZB?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "【復活記念】大阪・海遊館に「ラッコ」グッズ続々…「全国的に珍しい」アイテムも",
-     "snippet": "관련 보도: ラッコ！ラッコ！ラッコ！ラッコ！ 海遊館9年ぶり一般公開 アラスカで保護の4頭、元気な姿を披露 (jocr.jp) / ラッコ4頭“お披露目”海遊館で9年ぶりの復活 “基準クリア”で受け入れ可能に (テレ朝NEWS) / 海遊館に9年ぶりラッコ アラスカで保護された4頭、元気に展示デビュー（みんなの経済新聞ネットワーク） (Yahoo!ニュース) / 水に浮かんで氷を食べるラッコ (大阪ベイ経済新聞)",
-     "tag": "",
-     "published": "2026-12-07T08:47:55+00:00",
-     "sources": [
-      {
-       "name": "Lmaga.jp",
-       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wSVhuNzRXODh5dkwwbHBXd3l6T0ZwRERvN1FUNkhFQVA4X1VUZzEwdVVDM2JzaGhkRnNBdzJNMUpINHgtT0RKZjZ4Sl9rMHJBb1NPQQ?oc=5"
-      },
-      {
-       "name": "jocr.jp",
-       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZNXg5RWhHR3Z3bHBsSm5XMklBYjNxOC1jRXZnU2Y2dk90RUFJUGo4YjY0OWFtTWVsWm9NdFptZXlOc2FKeUNCWTlDVDM2Ylo1cVNZbVdB?oc=5"
-      },
-      {
-       "name": "テレ朝NEWS",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QU1QwZldIYm9vWXFYU2l1VzBaYVdsSGJVdlpYRGEzUTFmZXJyekh0UHc0OFlfaFp3ckZHQW1GcFF2SGJydWs5eUxpd0tzMEc4Yncyb2Z5dTVSOFlKakRWSDZ1ZDdubnRnM0Jtb0VHLWJIZw?oc=5"
-      },
-      {
-       "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SZTZBejZOQl9teXp2clhjb3N5NS1qX3pfdW5naUVLZ0k1U0ZXeG5SRTN6TENZTlV3QU9fZVdrcjdXMEZzdWRnTVZqRkhraVlJczdyUGdDVUxaT19WLU9IVkk4Y1hYYk9FcVEyMDJCUS1QOGt4UEhpUjB5VVNTeVE?oc=5"
-      },
-      {
-       "name": "大阪ベイ経済新聞",
-       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KUUFjM0thWnc4ei1KaEFSWDhpLXAwZXdET1pCdDNmeDhVcHNad0xSVzR4NWs3Y2NTUjRvQmY0RnMxNU0zRzVyMlVEZXdvYzJZR0pEd2VRdw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "プーチン氏に伝えられる戦況、実態より「楽観的」 CIA長官が見解",
-     "snippet": "관련 보도: CIA長官 ロシアが来年春以降に外交的選択肢の検討に迫られるとの見方示す ウクライナ情勢めぐり（日テレNEWS NNN） (Yahoo!ニュース) / ＣＩＡ長官「プーチン氏はウクライナとの和平交渉望まず」、トランプ氏の主張を否定 (読売新聞) / プーチン大統領、来春以降に外交解決を検討する可能性 アメリカCIA長官が見方示す (FNNプライムオンライン) / WSJ日本版：プーチン氏はウクライナとの和平を望んでいない＝CIA長官 (毎日新聞)",
-     "tag": "",
-     "published": "2026-12-07T06:17:00+00:00",
-     "sources": [
-      {
-       "name": "CNN.co.jp",
-       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByUzAzWlJVdEFGUkZwRWdWVmJreEVUTWdCM3BzbGsyd0ZabVdIV29SYVkzc1B3ZDBGVUxkWU91NEhYSGpRaEktRzNLR0ZGWVB5bS1v?oc=5"
-      },
-      {
-       "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sZTdHMVRoRFBLQ3ZpQnJhMlpsT1hIZnFUcGFDM0p0UkF4OFFUNm1jVHk1dDUxRXNZbUNveHQwZFl2UzVIXzAwRUVfRkdNRU9wWU91eThlQ3kyemVQR0Uwd3RQcWtkVjJ1N2MyR2dRRjVYYkIxbkJZd3RlZ0E5TEk?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uSmVzbDZVRDFaSjlzbWhCclQ0UDhVUHQ3bWFfYURjUk5yTG5YUTVBX2tWUXE3aXpDOUdTM2NFMWlGUDczeklzQW1EQVFmaWVVUHpCaklKWGNjenFlOGMw?oc=5"
       },
       {
        "name": "読売新聞",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43MU5NTEQ3T0JHLTJrc21ENDJEc1Vma2F2R19INTNTOGxLcFF0WVlDSmRjR0VTdmlESUtsNE5pNnNLMGNsejJROTY0MF9ONjNVM0lEazBwSTVPRWtVcGl6NENR?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DOEQyVGRUTjBJVmxsaVB2UHQtalBGYVRIT01FN2lwWmVESzVYLWZjNXVqRkxLYlJWX2s5MkllXy1qdzhxREg2LWJSOXVhVGx2Q2RyOGt4Um1ULW1MNURZZmZGaw?oc=5"
       },
       {
-       "name": "FNNプライムオンライン",
-       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44dVBHazMycHVDUzJQdHhoMjNQZG42ZThCWGd2VHEyMUxwM0tSWHp6REFTMnpRR3VvclNCc0pibHZPUHFaSWdkb0FSVVhTdw?oc=5"
-      },
-      {
-       "name": "毎日新聞",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoMExXaXkxSWgtSTJNTmZWN3JHSDZCdVZodmUwZjB6bXFHMDZyZE56X3AtYnlJU0hWc04yRU9QZW9lRi00ZzJSRUUydjB0dzJ3VG94R1ZMR05obVR0bVprR1R5S3c3c2JP?oc=5"
+       "name": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0oxUTZHMktWMV8tRWl5QWhpbDVHazBKdmhrRGplblJEOV9XY3FNeklrNnVaend5bjVvUnhqSWVINzhqVmN3RTBHM1BGU0NWMG1JdzM3aWN0alVHZTIwazV4NVlEQTdwaDRRWkpYSnZvSmFMQjFGZE13dW83V3ZpMWVGQk5Bajg?oc=5"
       }
      ]
     },
     {
-     "title": "福岡県議会の視察公文書偽造 蔵内氏「深く反省」 コメント全文",
-     "snippet": "관련 보도: 藏内前議長らの訪中 獣医師会行事決定後に検討 反対の声も実施 (NHKニュース) / 百条委委員長もスイートルーム宿泊 福岡県議会“高額”海外視察（テレビ朝日系（ANN）） (Yahoo!ニュース) / 「ハワイ視察でゴルフ」証言の福岡県議、移動・食事代など不正支出分を返還の意向「軽率だった」 (読売新聞) / 【速報】蔵内氏の獣医師会関連訪中、事務局幹部反対 (47NEWS)",
+     "title": "福岡 駐輪場刺殺事件 奪った現金で逃走時にカーディガン購入か | NHKニュース | 事件・事故、福岡県",
+     "snippet": "관련 보도: 強盗殺人容疑で再逮捕の49歳「記憶にない」駐輪場刺殺、母に金無心 動画 (朝日新聞) / 逃走中に所持品など処分か 福岡駐輪場で男性“刺殺” 最新の社会ニュース【随時更新】 (ABEMA) / 「もう渡す金はない」事件当日朝、母親に金の無心 断られ母親の勤務先「駐輪場」訪れたか 直前、刃物購入も決済できず【福岡駐輪場刺殺事件】（RKB毎日放送） (Yahoo!ニュース)",
      "tag": "",
-     "published": "2026-12-07T04:28:55+00:00",
+     "published": "2026-12-08T02:57:00+00:00",
      "sources": [
-      {
-       "name": "毎日新聞",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MdDFCVl8zUjB1bmxva3lJR2NZdTNkaFRIVEFLMlFoQU5CVjFkcUV5RFdyNHJUVTJJUUU2bGhaV0FRbnMxVlBJdE5lMUFOUkxaSnlETlhJbGRUQkxnemZhLXc2VlgxTVZ3?oc=5"
-      },
       {
        "name": "NHKニュース",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nem9VLUplU0NRbkMxWnVlOXVPdW1ISHJvOGNRbjloa24xeVpTOUNjS010SllCcDZzS0pwLVVzMlNpV3dhbmFYSkNNLVhoRm50TWlhWG53RURVN2F1dFV3?oc=5"
-      },
-      {
-       "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RTENpR01zOGJnWlRzUktlRjNXYUVXQkhLUU1Ra1dXSlNvSGtDNndxR1ZnMUxocDVRdWRtU3YyMWwxWW9GS3poNzRjU0ZWb0VXTDBHX2lUZlVlTE9KUnhMMjlXMWJzSnhYU2RvUXBOT2RvVXg3bHZ2MS1iVEhfZkU?oc=5"
-      },
-      {
-       "name": "読売新聞",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FeGZzTEh0STBKMXlNVnh0ZVZEanlFS2xKR2RNaXlTT1NxTVhGUktIeUlNQzRfanVpVjFHb3hUN3c5QUhPRUlZYnZwUlhUQ19qS2tuakN1b1BTUDk1TE41LVNoTkpnUQ?oc=5"
-      },
-      {
-       "name": "47NEWS",
-       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BYnN5VnBKbk9vdUJMc3dVQjVoZXk1Xy1YWUxBUTVVNEdLM1FQN3hQRzQ5YnZ6Ry0zZzY4Qm5Da21CQmZHY05wZWt4Zw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Ｆ１６戦闘機墜落、米中央軍「別の米軍機が誤って標的として捕捉」…パイロット緊急脱出",
-     "snippet": "관련 보도: 墜落機は別米機が誤って捕捉 米軍 (Yahoo!ニュース) / 米戦闘機の墜落 味方が誤射の可能性も調査「イラン側が墜落に驚く」 (テレ朝NEWS) / 7月4日、米独立記念日の祝賀行事で首都ワシントン上空を飛行するF16戦闘機/Chip Somodevilla/Getty Images (CNN.co.jp) / 「別の米軍機が誤って標的に」 ホルムズ周辺の戦闘機墜落―初期調査 (時事ドットコム)",
-     "tag": "",
-     "published": "2026-12-07T04:14:00+00:00",
-     "sources": [
-      {
-       "name": "読売新聞",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9seUt5aWROZUxCWEVTbERDT1A0UkxEN1NNY2VMMmNfM1U0YkhwOVA1T0VNS04zQUUtSHFvYkNNOEJWc1k1Q0U3UjkzZW9OdVR5LWpPekVtZDRCWFlQN2xzMklR?oc=5"
-      },
-      {
-       "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ON2tFenpBdTRDV1hsQXZRQ0cyVFpXRXRsQy1VWTVCUjN4OVNkLUFHeF9uSXk1RHFudHhYTEZhTVlwV2FpZUd2QVZxbnhPOTMw?oc=5"
-      },
-      {
-       "name": "テレ朝NEWS",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRFNzcWJMamdBRU1xVlBCYlpXbDZLWk9ycXNxd3oySXkza1BRN09qaFYxa0xpdDRYT0hiU21mSklQM21ES0l3MXNZY0swUk5yZkpDS053Z0ZBWC1DdzJ3cXN5QngxZ1BfTklXaFZoUGt5VmZXZFN4a3BR?oc=5"
-      },
-      {
-       "name": "CNN.co.jp",
-       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jRk5DZGhzZkpnWnhkUW10dHVSM056QVpxZm5sZG1ERU84T194MUNkcTVjMDRiRE5qb0R3NVZrSlFEbktRcVRkb084NGlGQ1I0Zk00WA?oc=5"
-      },
-      {
-       "name": "時事ドットコム",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnZDNVU08zaHhYUkVmLUpORF9lMktzc3JqbTZ5UTdteTdWbllZd2hXZlRrOS1KdVNPdm5HUk9QVlNhdnNTVFQxZjNoYW5wVmloTkZmMHpxYlhpMjhoUjNoSEpYOA?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "元参謀総長、組閣完了を報告 ネタニヤフ首相退陣可能性強まる",
-     "snippet": "관련 보도: 「辞めない、戦う」 追い詰められたネタニヤフ首相、逆転へ勝算は？ [イスラエル・パレスチナ問題] (朝日新聞) / イスラエル野党のアイゼンコット氏、政権樹立が可能と発表 (日本経済新聞) / 政権交代でも「本質変わらず」 イスラエルは今後も脅威 イラン（時事通信） (Yahoo!ニュース) / 米国との対イラン作戦阻止の試み イスラエル国防相「組閣成功」アイゼンコット氏非難 (テレ朝NEWS)",
-     "tag": "",
-     "published": "2026-12-06T23:04:00+00:00",
-     "sources": [
-      {
-       "name": "47NEWS",
-       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wOGVkaFp2eTlEZkpkTFFvLTd5UFpjSGJHLVVXU3VZNjk4N0RKNDJ5bDZQaU5tTGxWQ0tnOFZFS1dIVGZUNXNsQkpidw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAza1A5NUR1MnFvQjhXSy1RaDdYZFpRa1daNXl3UGZQUUFQcHNTQXpPMEpDNjByOU1ld0tDaWI1Vm55dVZjLUdZNFduR0hSdHBYMzZROFNCb1lXUmVCeEx3?oc=5"
       },
       {
        "name": "朝日新聞",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZSGh1OUNMUEpDblJSZ0p1XzRpY1N2UTh1WHBvbkxNWjZidVVOcGQ0aFE5a2hkLThrby1WazZpZ1VUVmZOT0wtU2ZzYk9MeFJ1U0FQbnhaMWNMN2c3aHB4UDA0cVZ4Qnc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV0cybEdSRHg3LVNLVURhb1FGVjJrYXRDUl9KaEd2VkhTWHhwd3hienYtdlhCZnM1WlA2NndWV1pEcFhVWl9ab05lX2NGZ01icXlNNzVESllYNXVNUmRSa2dGV0pCWFZtcTdfOTh5YWJSYXRMU2hOQzVCSVkwUmFGUXEtT1ZDemxvU21SdDNaQWtRQQ?oc=5"
       },
       {
-       "name": "日本経済新聞",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WQ3JZWkJIOEVDUXJJb01XU3lMbnR3X1ROYTRYdFZzSlpiNDlmUjMwQkYtSjFVS0pOQUJkQ2ZOTV84Vy1EU0Y5WnRsU3BTNlR4aTRxWXA1T2hHSEt5cTdxdWpqelFGUWJNcWI4OWpvR3ZUdjB6Uldz?oc=5"
-      },
-      {
-       "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXUDBHbXVMZ1JmNzdFYVZFVDFqbW5wN0FXMVFhb3dFLWQ3dlc0azlTVTN2MGJScGR2VlNXaTFpc1p1N2tyUjF6MGpidnZaYnhSazd2eEdCQTVlcDhRMHhuODgyTlEwU1JhSjcyNTFTX0dOQ0xDYzYwdThLYVVKdlE?oc=5"
-      },
-      {
-       "name": "テレ朝NEWS",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RbGdtaUl0Z1lMTDdvRnJuV084UjNyeTZMMUp2VUFMdU1icXY1WEJucVQ2Zm8wNDRBemtBNUVLY2p5eDNwLW9DNWp5YTZqY3pBX0dITjNGTXNMbTYtM3ZqdkNObWZuVktrZ2wwem02b0ZxLUVfM2w0SUF3?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "上海市トップに張国清副首相 「重大な規律違反」陳吉寧氏は解任か（朝日新聞）",
-     "snippet": "관련 보도: 上海市トップに張国清副首相 「重大な規律違反」陳吉寧氏は解任か (朝日新聞) / 中国副首相上海トップ兼任／陳吉寧前書記は更迭 (四国新聞) / 中国全人代の開幕式に臨む張国清副首相＝3月、北京の人民大会堂（共同） - 中国副首相上海トップ兼任 陳吉寧前書記は更迭 - 写真・画像(1/1) (西日本新聞me)",
-     "tag": "",
-     "published": "2026-12-07T13:11:17+00:00",
-     "sources": [
-      {
-       "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wa1VzMC1zWjVvVmx4MFRuUjZzTXN2eU5fc1k4dVJNZDlITnZWVmQ3dkd6WWdNMTNzSnh5a0hDQzhHUVhoZ2xsMGdSZ0Q2b0Vld2JST2p5anFBTHVDU0dUWWtOaXN0djNodkdac2NjNEpWZ2RGWmVaWXd4QWpEVDQ?oc=5"
-      },
-      {
-       "name": "朝日新聞",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94T1I5WWk0THJzY044cEZlNldfOWRrU0hQMC1sa1dVV1o0YmpHd3cyTEhOUWp3V1Z2U0J6TXVtVVUtQW83RndUbk9uT1NrZGJ5SUFncGtqeElRdVZMUzRnUGpEYi1PVVk?oc=5"
-      },
-      {
-       "name": "四国新聞",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmhvNlRWajVXeVhBM3NORmdMNHJCV2NoR1VkSmxPRTJqZ0NkMUwtVXdtTXpfYmRUT2ZNeE02RDRMYW9CdFA2aU15eDRRYi1Tam9uMGlkdXplSmhCVFdXTzJ6ZkRUbWlreDdiUk5MZVR0cG9fS3J0eFJtVTQ4U3g3d3hvdUhKbXRUNXJpMw?oc=5"
-      },
-      {
-       "name": "西日本新聞me",
-       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zcHRaTDRWODVPX3pwLWx1SlJMNHd3NDBGZnJXVjdTUnl0TFhXTWdNenI4dXF0bkFGalEtVk45OS1HVGhwaGVtZjVzRi1yNFhqcm42UU02QQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "｢火災報知器が鳴っている」通報相次ぐ 消防出動は普段の26倍の260件 大雨の影響で誤作動多発か 広島",
-     "snippet": "관련 보도: 広島市と近隣で「火災報知機が鳴っている」と通報相次ぐ、１日で２６０件…大雨の影響で誤作動か（読売新聞オンライン） (Yahoo!ニュース) / 【まるで梅雨】12月に九州各地で記録的な大雨や雷…被害相次ぐ 背景にゴジラエルニーニョ (日テレNEWS NNN) / 明日8日(火)明け方にかけて中国地方で雷雨や激しい雨に 浸水や土砂災害に注意を(気象予報士 高田 尚美) (tenki.jp)",
-     "tag": "",
-     "published": "2026-12-07T09:17:00+00:00",
-     "sources": [
-      {
-       "name": "TBS NEWS DIG",
-       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nOUxBYVdvY1NLdVdhaGdlMEhiNjFSR2wyc293SWFLdE9IMDFBSVV0YVl3bjR4aWtaa2xIdklIMHRERXdtNnpCVG5ud2ZJWVZNUjZ5MkVGUQ?oc=5"
+       "name": "ABEMA",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QVzZwWHRTemY3TVAxWWJzYWxmZlprang5UnlaUTNBUEVEbDFXUmQ5VzFvbXpwSVFwRk43bDY0c21lSWNHQVhXbnFTMGh1dE1iVGdlOWJqbEY2ZkU?oc=5"
       },
       {
        "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jTkczcmd1UzdVVklGU0RIRUc3T2h6djBLN3BfOXZiTkxZZS1FQktqS1ZwSVFUT3Rrd1FHWFdJbTdkSWhwQks2eDFONVUwWlFLX2JEUC1IY2xMV1NRbW5UMWktdGNfV203S1BwclJqam9WR1pNNjM1T2dVZ2lUQmM?oc=5"
-      },
-      {
-       "name": "日テレNEWS NNN",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pN1lfczNYRFZSelBNdklVRGw5S2JoQU5WZ1JWb2ZFUi1ScHFndUE5djVWUDVmMXAxbWVEX2NGNmNRNGhiZm4tT3hRLUNwdnNySUwxRW4wUE80c0NXUWhYY1Z0eTRkWFY5enJyNl83Wjc4d1ljdGU3aVJFaGo?oc=5"
-      },
-      {
-       "name": "tenki.jp",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wMnBDZkY2Ym9Rd3pvOVVMZUoyYnU4UElyXzl4amRKVm5HSjRTczJVRXlQZFdGbVJwZmdMSUFkdnhtaEdiMGRmdzl5YWNlNHRndmFDZ2pxSHp4dTBrTm4zOGFlRkdnS0U3ZW5SVkYwdw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "「前橋クマ」厚さ1cmのベニヤ板こじ開け“ワナ”から逃走2人ケガ 緊急銃猟で駆除も早朝の脱出で市の対応に課題も",
-     "snippet": "관련 보도: 「パワーと知能が対策を上回った」わなをかいくぐり住民襲うなどしたクマ…群馬・前橋市が6日駆除 小学校は7日から「通常登校」再開 (TBS NEWS DIG) / 【詳報】群馬・前橋市のクマ 緊急銃猟で駆除 地下排水路から逃げ出す 男女2人が負傷 (上毛新聞電子版) / 「けがをされた方には申し訳ない気持ち」と群馬・前橋市長 “わなの横の板”を破ってクマ逃走後に2人が襲われ軽傷 ノンフィクションライター石戸氏「緊急銃猟のルール緩和など前提条件を見直すべきでは」 (ktv.jp)",
-     "tag": "",
-     "published": "2026-12-07T08:00:42+00:00",
-     "sources": [
-      {
-       "name": "Yahoo!ニュース",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPLVpCaWJfTUJSZWE0enFqWEFVWm9uYU1rZUtfU2dGRnN2SFBIS2tWaUYySUZzUk1QTlRxVUdsZ3JTc0ljZTh2M3ZMU1E2NlJNOG00VDh3ZUlwMUdMNGYzZzM1WVROMTBKcXAtaHVHMWF6c1VIVjYtOV85QzdBaDg?oc=5"
-      },
-      {
-       "name": "TBS NEWS DIG",
-       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KZFJ5WWlJMFl3blVSZGktb3l2dUh4NmhqNXBSeFRXZTQ4dFNBcDl2VklVNzF6X3hkT28yeDhOZkVNWmdzaFAtZVc3bUpEa3YtT3BGVVBVQQ?oc=5"
-      },
-      {
-       "name": "上毛新聞電子版",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MQmxibTFFY25CQS1NTklPVE4xeWtSRlZyRi13QVVROFJ0RTlzbFd4YlJfUUxDNDZuY201ZXJrLWpBeV96dWYwdGF6dVlYcE54anpPOE8zRFpUdw?oc=5"
-      },
-      {
-       "name": "ktv.jp",
-       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04Z3NRcjd3UEJpUEVXM3ZaSjRyclBnZ3FRZHhYTFpRNng5TWIwekRQOVd1UU5wNnQzSDBnSlM1QWVkZ0k5SnJvdHFBV3VQc0NHT2FEMg?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "硤合憲三さん、ノーベル受賞者と共同記者会見…研究者を志す若者に「新たな種類の化合物を作りだして」",
-     "snippet": "",
-     "tag": "",
-     "published": "2026-12-07T12:24:04+00:00",
-     "sources": [
-      {
-       "name": "読売新聞",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85WXNjVFh1a0E1b280RTlETXVXUzlRMVBVR2VJY1ppT0RoX1M3d0VDRVFUb2hYams5TUsyV3VBcmtBQWZMdkJ0WTl1SmxCbFZVZkJHa05VcDRadFY1TmVHUWZtVlo?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "マレーシア、ミャンマー人1400人超送還 人権団体が懸念",
-     "snippet": "",
-     "tag": "",
-     "published": "2026-12-07T07:08:00+00:00",
-     "sources": [
-      {
-       "name": "Infoseek",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9URUFEZlhSbEFBcVBnTXFYY3Y5NFF2cGNheDdGcVRfSEFUbjM5Z3Y1ZXUybGtvcTRaUkhBVFd6M3pkZml1TFVTQzhTQ1A1Wlp5TThWWkMyRmNQS2hCSXQ5OUYzemVTLVlkUWRTLQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMNWwwSTBkejFKU1d5X3VXMnVQbVE2X1lsY190ZWFJbnFwYXk1WWxwN01Pb040MnRzQm5RWm5rYk45NjRNRTgyX2s0T2tMWnVBNHhGblNYUjlkcWlOUXktZTlTeVRYbGk4NTB3VnZMYUZiRGFtdmIwR192REQ5UGc?oc=5"
       }
      ]
     }
@@ -1201,442 +1025,150 @@
    "name": "오늘의 주요 경제인 & 기업 동향",
    "articles": [
     {
-     "title": "Elon Musk's Tesla and SpaceX call off merger talks",
-     "snippet": "",
-     "tag": "일론 머스크",
-     "published": "2026-12-07T12:23:58+00:00",
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EcmxGaGxKYUhWZ1ZUdnpWSlNDSU9JY3I5VUJPcUh5WnA0dkVfUmRnZjF1ZDZiMHRvTHBoNDh5aEtuWnMxSTlsTHh3TF8wWmljWnFBWUhacExFNFU?oc=5"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0xwMTVyWmxmZEh2dzFmY0M1M2NMMDFMX0RTVExSSGN0emdNV0hVLThEYVpyTDZwMGFzRmk3YnZYMVpmRFpGMldJeWU1VlRMUER1TUVTUG5ZMjFQVGpndVlNQ0lHSU81dFhuM3VlRTdPN3pvd0F6TmVxdWZxTy10Zy01d3U2UzU2UzRyeFhZS3ZzWWZC?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
+     "title": "Trump pressures his hand-picked Fed chair to lower interest rates",
      "snippet": "",
      "tag": "연준 의장",
-     "published": "2026-12-07T09:45:58+00:00",
+     "published": "2026-12-07T21:08:27+00:00",
      "sources": [
       {
-       "name": "The Globe and Mail",
-       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWGN0OUxWVmlYLVM0VGNlQlVmMDRTWjdjckYtUll5S2NCZTh4RjhMV2UyOGYtelhaTmJXVzNQeVA1bk4zYUdHSjYwSFN2T3NjY0d4VDZUWjR5WXYzcEYxMGZFOHYwX0hTZEY2b0tBT0M2SXI5NEZ6QWhEdjVQVnlDNi1LUzUzc3JqeEVQcVpiZW1BaDdZWF81aUJrRVJETWlDVHdxRWlRaGpSZE9wUnNJM196R3VEZDVvcVJvTFNPSm4zQ0JUWkhDaUFFZW9xNU5VRUJJUWdOS1MxNGdYX1hHWHVQa0dvSjFsQXFXSTJSVQ?oc=5"
+       "name": "MS NOW",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHBtYThwVWVNQUlkeFNFcjN1M2QzdXQ5eDB0MFgyemh0dDl3TXFZSDlYb0ZFU3ZTQjNydFhyQkltWlpjU0hTT0h4X1N1RHMwM0luOGhHRXlOOXhDLXpHN1RsX3dXZkdTZDdNNGVaQXU3b1FDbGhMZ1A1T0hGUzQzRlpqYWhKV0t5RWk4WUJKVExrVnlZXzJvY0w0LVRpbFhkcGpteE1LX2pqWi1IaXg1blhpRQ?oc=5"
       },
       {
-       "name": "The Motley Fool",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2VyYW56VVZCVmQzNFlsaVF1eW5DX1FWeDRLcWRXRGFuaFp1aXlzc3gzZVdZc1huOGhkMWFrSkgxX2E2ZHNmbWVSM0YweDVzUk40b1NSSXJ2aE14NmM5V1MwcFpraWdQRTVnYXN3UWlVSHl6WnFHZ0VMQWpCUEhtMjhjaGRrdnlHd1Etd29LS0lQOXdKUmdqenV5enZDN0tfcEYxUld3MGV1WWJQVm1rbnZjMGlVMTQ?oc=5"
+       "name": "Yahoo",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN2x2SXdrZnlPY0xLUlJfal9yd1haNjNmQTB0QUlRV0lTMjg1SklwaVdkN05lX3ZWWDI5aDRpV3VzejlyZ3UtaU5YQ2dpRU5uTW9McWdYOG1wZzNCT3hQZ2k0VXFGTkJaOW40ZGdCay1MOF9VQ1p3LThvM2ZFQmktU2swTW5aTE0?oc=5"
       }
      ]
     },
     {
-     "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
-     "snippet": "",
-     "tag": "테슬라",
-     "published": "2026-12-07T15:16:42+00:00",
-     "sources": [
-      {
-       "name": "NBC News",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-     "snippet": "",
-     "tag": "테슬라",
-     "published": "2026-12-07T15:02:20+00:00",
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Musk Says Starlink V4 “Should Be Able to Beat Undersea Cable.” Jamie Dimon Wants to Test It",
-     "snippet": "",
-     "tag": "제이미 다이먼",
-     "published": "2026-12-07T15:01:06+00:00",
-     "sources": [
-      {
-       "name": "TIKR.com",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWkIzRFBDN2hhdUZMVzVDa1BHbDVyN3lwamo0TmtkNFFkdEhmcG1zRGlsQlhJYUNHUzFLbURmZzZTU3BPcWVuMmhDYklRVC0xUDUwc0FzRVlTby01dGxxUlZITUhZc21UU3AyS1pINTMyOUpLSG05eVBZTEMtMU5LM1ZRNVYwRU5nWWlFMHBrMndRT2NGVi1JNWxPVWZrSXJxZ3FHMmlaX1dmaTY4WUZKeDBYSDMyZ0p5SW9OUktuZEY5R3doMGNGcUtEM0x0OENhQV9WZnZUVjVjRzR5SkZNVEZGOWJBVnIwWEpz?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "ECB Next President Nominee Says AI and Trade Realignment Exert Conflicting Effects on Prices at Hearing",
+     "title": "Will the ECB Raise Interest Rates Again in 2027?",
      "snippet": "",
      "tag": "ECB 총재",
-     "published": "2026-12-07T14:55:00+00:00",
+     "published": "2026-12-08T07:10:22+00:00",
+     "sources": [
+      {
+       "name": "Morningstar",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Who Is Scott Bessent? Treasury Secretary and Former Investor",
+     "snippet": "",
+     "tag": "미국 재무장관",
+     "published": "2026-12-08T07:08:02+00:00",
+     "sources": [
+      {
+       "name": "Phemex",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RMHRjN1hHZno3Ml9md3hrOW00Sk9mYUNwZVpXN2NyRmYtajFJUEh3d2xHTGdhZ1NCLVNqelY3aXpXSWVmSFN4cVJ4RjUzbEs1MmVEYjRIdmEzRHM?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "South Korea's Samsung Electronics, SK Hynix ETFs Diverge: Shareholder Returns vs. Bargain Valuations",
+     "snippet": "",
+     "tag": "삼성전자",
+     "published": "2026-12-08T07:05:00+00:00",
      "sources": [
       {
        "name": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HUGFERE5NWWZSdGRINHBjZHhsN1Q0bWpkUV9tWHhyTmwwNmlHUjh6T0JJeklvX05JcnNFNW1sZTcza1NVR3FySno4VnNHSXJnSVlVVlBlR3gzTTJlVXczckRoUngwMjd1M0V5NmJIbnVPZzhITGc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41cmJlSUFKWWx1REJ2OTBONl96dk01M3A2aFNmMGQzXzQ1dFRvdWRTbEhmWDBXX0RkWnJJY1dNdG02cGRtUHl2RWxpZ3BzQXpQMmo3bjJONkNLV0F0UnBacHdXcnZYbU5pbjlRc0hjNTZlTEFHUEE?oc=5"
       }
      ]
     },
     {
-     "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
-     "snippet": "",
-     "tag": "엔비디아",
-     "published": "2026-12-07T14:48:48+00:00",
-     "sources": [
-      {
-       "name": "Yahoo Finance",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats",
-     "snippet": "",
-     "tag": "제이미 다이먼",
-     "published": "2026-12-07T14:46:35+00:00",
-     "sources": [
-      {
-       "name": "Yahoo Finance",
-       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0ZZSWxyd3dGY0NFQmhBSk5RdVFKczQwbDJOYUxOYV9QSmRPdy1tLVVzcG56RVFHMXdzZVBGRHJNOEJFQ0VGUkEtSDVOTTZJeWRURUFhQWV1R21VLW1uNENwWDFmYjlpcEo3QUdra1kyd0lGVjZob1R4dDFoTHFKZWtQcHBKbkdTaGp3SlhfaFhBNTE5UjgxWGZxWHRYM1FCTFBuV2JPMU92c3IwZ3VfQ0VOX05sNlVpY2taZC1wYnpiOU9ZTEhOcVZUTU5fZWVGbGsyUQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "De Cos Says He’s Ready to Act Decisively on Inflation at ECB",
-     "snippet": "",
-     "tag": "ECB 총재",
-     "published": "2026-12-07T14:46:24+00:00",
-     "sources": [
-      {
-       "name": "Bloomberg.com",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkFZdGh1dzlWV0hBZXpxVXNuMi0yMDl4WmYyZ2tBdndFVnVIMGt5bHdMc01Uc21Vem92WlFwaUFwWWtuYUhJd0p4aFl6djlXQ0MwUzhTUHNRQnJlR0FyNlZnaGItMEpPMzVwRzltbUE1MlVwVWZtUlZackxsUUpSZkxkYW1TXzNXRDlwcjhwV2xtbFpNU1RnYnRRUEhUZUlpV21PWmN1S1E1WDNWMGNMag?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
-     "snippet": "",
-     "tag": "테슬라",
-     "published": "2026-12-07T14:30:00+00:00",
-     "sources": [
-      {
-       "name": "WSJ",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWRGViZUcwZGl3b2lySVNRNGtlVVBWdTdIeDM2Y3ZRdlN0dUVpczZKR0F3YlA0S1B1Z2VZaHNXTWpMeTFFRFNlSEE1OTlZcWNsaU9zcWdTQThKZ2pja2ZPV0NCOGVYMGw2cFdkWWVqVm50VDVfcEdz?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Meta launches Muse AI agent in EU",
-     "snippet": "",
-     "tag": "마크 저커버그",
-     "published": "2026-12-07T14:29:46+00:00",
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Next ECB boss De Cos sees inflation being pulled in opposite directions",
-     "snippet": "",
-     "tag": "ECB 총재",
-     "published": "2026-12-07T14:05:43+00:00",
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWVfMWJDNG9rTlJLSXJpU2hsbzR5cGE2V2RjTWotbFBzRXN2WmdZb25sSTlRdHJsQ0pWMFpXNVFQbFhPZko3eTFGNVlkSGJ4X040WUlVMTl5dVRNVjQxeUw1aDdPU2tkdHpOVHRsdUxfMmtJem5iRG5vb2xTZkNzVExjYWR1ZzFweTQxZGFQa2k2TFUwcFpHNWtDUEdtVVBPOTBlRTZId3lUQ0ZITnNQdHg2d3BHTzdFX0Q3VW5n?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars 50%",
-     "snippet": "",
-     "tag": "삼성전자",
-     "published": "2026-12-07T13:56:00+00:00",
-     "sources": [
-      {
-       "name": "Investor's Business Daily",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbG90NlNfeUFfaTM2ZVkzMDJrQzY5NUhVamJDa3NNWkdSQXdlREpxbnFrVnFtOUZPRC1SRWdaa1Vqa3h1R0R4UDF2YlJNM0pUOXkyR01Xc1FXUko0ZVNYaHZJS2pYMGdmWEZCdDgyR3ZjeFNvbl9WR284R2VibEE4SFBQWnJUUG1FODBj?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Jensen Huang’s Senate Reality Check Signals the Tech Reckoning Ahead",
-     "snippet": "",
-     "tag": "젠슨 황",
-     "published": "2026-12-07T13:54:39+00:00",
-     "sources": [
-      {
-       "name": "WSJ",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3WEFsV2RFTzRzanY3NElPb3pWY28zQlVzRWp3alcyeTBrSFQ5cUFvZTRKOFRzVllZcGRfV3phSnh6cG4xMzVvUE54TVVnSXYyanMwUWMzSVVWZE5Ic3IxdmdEQ0RwVU1qQmkxYUFBXzhub09LLXhGTC1hbE5Zdw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Elon Musk Schedule & whereabouts",
-     "snippet": "",
-     "tag": "손정의",
-     "published": "2026-12-07T13:53:04+00:00",
-     "sources": [
-      {
-       "name": "finance.biggo.com",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YM3k0UHlBOTJJbFVlZjNlLWYtR2RncGMxZ2o1Y0lteVFBaHBSVGJ6UVM4YmtacW1QN0ZnZi0xOFdoeVZsWWhHZjJINXNkS2lnVE11bFR5MGJ3b0dHeVBYSGtJSGhPdw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Senator's Concerns Spark Treasury Review of UBS Bank Charter",
-     "snippet": "",
-     "tag": "미국 재무장관",
-     "published": "2026-12-07T13:37:08+00:00",
-     "sources": [
-      {
-       "name": "Banking Exchange",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTXhpNWg0RDl0Wks4c0hYTTNiZk1UTnRYT2VLd0NpS3F4cmo5SUlnXzhIVGxDb0J3UlBtTXh0emlfM0ozNGszRUV3VXUtYllFc0s5V2FTT2Y5c1d0QXFlT2w4d0MwblBDRWk5U2VGWU9SNUVMMzQ5TjJDM3JuLW1MX0JvM29ZU3l1UWc0emUyXzRQQXZMSmxmRm4zSVczWmNQSkZOMThZWURlM0NKTDFKYlRMQQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Microsoft CEO Satya Nadella's AI question for every business: How much intelligence is a task worth?",
-     "snippet": "",
-     "tag": "사티아 나델라",
-     "published": "2026-12-07T13:33:00+00:00",
-     "sources": [
-      {
-       "name": "Fortune",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYzJCRHVxTHYtUzBZM3huVmNRaloxTlpDaXJxUTB6Q1AxNTd2UjVNdG53Z0k2ZUhVYlNqNjczLWVhbUVFWXhLV29YRWU1ZVIybWpTeXFpTy1DclNEYmMxVWZQMDZDaWZHa3NFcHBQU01FUDJPd0hCV2Z1U2lvN0NJc2x2OHk0cjZOVEZZWUQzNHdRcWo3U09yZUVUYlQ5RnJ6M1JnNjRhajd0eFBMeWVraDV6eFR5cERPNmV3R20yZ0hDc0hsbWdueUtxbHVRM2NJTXNr?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
-     "snippet": "",
-     "tag": "엔비디아",
-     "published": "2026-12-07T13:20:00+00:00",
-     "sources": [
-      {
-       "name": "WSJ",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "VIEW Tesla, SpaceX end merger talks in setback for Elon Musk's AI plans",
+     "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
      "snippet": "",
      "tag": "일론 머스크",
-     "published": "2026-12-07T13:16:12+00:00",
+     "published": "2026-12-08T06:53:00+00:00",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2s3cUpfalh1bV9kbzI1Y3ppYVJKNmxiMHJSOHhJdjdpSDFkXzdKX25DTWREckVsRzI5c0FzbGdYd0xYNHBtMkZfbDlrbHFLWFlVWEtlTUg3N0xiWk5Tdm1tRWt1d01IUzRjLV9hblJGVUtDMDV6RlhPVHNuMENITGdxWjJDU0hNa0xlX2R5X2lVX0hTak1MNmlXZ3VIUzZYNlRfVTY1TXFNNDJaa0FSeElmaFpfV3M?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
+     "snippet": "",
+     "tag": "젠슨 황",
+     "published": "2026-12-08T06:44:28+00:00",
+     "sources": [
+      {
+       "name": "WSJ",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVVKSXkyOHNJV1l5TnFpelhiLU5yTnpTek13TXQ4Q0pGRGlDYmZLOWUtYnM4Q0Y0SGdiNGMwc0pOYi1CX01JOGJ3UzRiVHlra2NfNXdCSG9oRVJETUQzM2taRnRfZ0kwWnBJSnBSWlVuRzJhRVVGT3hwMzlTelRrMnBkQ1V0Uzk2bGZGRjBINlVEQnNTVTBERXd0QlFJNUYxYm1YY19aMjNyYUJpUTd1emtobUozdw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Where Will Nvidia Stock Be in 5 Years?",
+     "snippet": "",
+     "tag": "엔비디아",
+     "published": "2026-12-08T06:00:02+00:00",
+     "sources": [
+      {
+       "name": "The Motley Fool",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXcwc2dxdVYxRnR2TmtObVBPbVJjbXM2VWdtM0REYlUydFV5SUkyTjRwYmpmRFI0YVpQMW9iY0JUY29sSzVGRFQ3eHQzUTlHUFUwRUtpXzZzeVlfb3dFZFNoYTFNNGdJUl9VS1VYSlVGdi11R0hZRTRRWDRmNUJITjYzaVNQZ2s?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Global advanced TV shipments rise 31 pct in Q3; Samsung retains top spot",
+     "snippet": "",
+     "tag": "삼성전자",
+     "published": "2026-12-08T05:56:11+00:00",
+     "sources": [
+      {
+       "name": "The Korea Herald",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NWk95N25jUnl6ZjluREwzSHRvaVJlQUpYVnIyVUVvLU9CRjJzQWRkejg1WUVXS01sVE1uNGtSZ1FZaHJnQThWZDBVRXJ1Y08zVlRYRXNhcw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Transcript: OpenAI’s Sam Altman on Why The Future is Getting Harder to Predict",
+     "snippet": "",
+     "tag": "샘 올트먼",
+     "published": "2026-12-08T05:53:46+00:00",
+     "sources": [
+      {
+       "name": "The Singju Post",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1ZrNlRwczFOeHNmTTc2eURDNHVPSll0ejkzdTJ1OGJvSHV5ZTdnMm5ZSURFdjJ3N3QxdFEzQWx5ak9HLXNmWmtDMzdwVGdCejdtNy1fLWNvMnNIUy1uZGU2VXNWdTdSM1lQekVBbVRQckgxbjZrQ1ZuRlhSNkhQZDZYNGwwbXZRc3luNl84R3psaldOLWZ4SnA0ay1CWGF3UkE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "US Treasury Secretary Says Iran Could Lose All Oil Revenue by Month-End",
+     "snippet": "",
+     "tag": "미국 재무장관",
+     "published": "2026-12-08T05:32:27+00:00",
+     "sources": [
+      {
+       "name": "Open Magazine",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYlF2RG1oWkpzYmRYODlPY25wSUpZOHRZaTVOODM3eUE2V1Vxblp6WGRrQmtqNkdwNThSb2ptTWtxVzdPVWJ4ai16cnNRTF9EYk1wWFlEQWZJYkZ3MXVwWUx6dUpoZFI5OThTRFFLR2xMaXRjZURHMTNGc2pWbnhKWUNId3BvZUtxUXBmM2VjdC1fbnV3d19xSjFpMzdaNjJybkM2bkRMcVA?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
+     "snippet": "",
+     "tag": "엔비디아",
+     "published": "2026-12-08T05:28:42+00:00",
      "sources": [
       {
        "name": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEljdUR0VTlhTDdrU0tFdHlMdnpqSVU4RmlSd0dpaVFGX0dfSXpLdEp0U1ZzbHZhNGRoUDJ1TkoxakRRc3N0Mi1qbGc3LVU1T2pETWlaOEVYcVoya3o0R056aUVrdXQ4eEdJbzdVUEtJZ3UydERxeS03YmVQRWUtY0xXV0sxdXRiTmsyb1c1WjdOeFhEakUwb3ZTQVE5SFZ4ZDlrblRtTXlyTmxTTmFrbm1B?oc=5"
       }
      ]
     },
     {
-     "title": "Blanche denies DOJ is investigating Lutnick",
-     "snippet": "",
-     "tag": "미국 재무장관",
-     "published": "2026-12-07T13:08:24+00:00",
-     "sources": [
-      {
-       "name": "The Hill",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjJyQzB2eFkybWpBdVVFQmlHRG4zaUsydFZnUUNhWERDd0QtTXA2amdZMEtQMEVlVEZtT2NSOC1YVFNyeU1MUnQtOWRIRWdoVDVkSFZhZjFoVm92dVZiQTBoaFhDRG9YczI0LV80MEdOdG91Sml0Sjk2MWZRU1hjM1J3dFNvaGYxQUMxdEZ1UHlEMVdYOEZfQ0tXd19LanlQZEw2UTYtdHY4Zy0xdG1BStIBsAFBVV95cUxQdjJyQzB2eFkybWpBdVVFQmlHRG4zaUsydFZnUUNhWERDd0QtTXA2amdZMEtQMEVlVEZtT2NSOC1YVFNyeU1MUnQtOWRIRWdoVDVkSFZhZjFoVm92dVZiQTBoaFhDRG9YczI0LV80MEdOdG91Sml0Sjk2MWZRU1hjM1J3dFNvaGYxQUMxdEZ1UHlEMVdYOEZfQ0tXd19LanlQZEw2UTYtdHY4Zy0xdG1BSg?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Satya Nadella Says the Question Is Now “How Much Intelligence the Task Is Worth.” That’s Microsoft’s Hedge on OpenAI",
-     "snippet": "",
-     "tag": "사티아 나델라",
-     "published": "2026-12-07T13:07:30+00:00",
-     "sources": [
-      {
-       "name": "TIKR.com",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaW1UQzhwbExVMWYtQmQ5Nk9nU0lQeWpzTlI3OGVqbGVJUjAwNldBdkdaT2tkbGdIeGdxUjRYUGRkUl9oc3ZSTUx4cE1GX2szaVhLd3F3VWc5OG1MSExJQk5sR0dRVEtNbnd5UDYxbWdPTmliWTJ2Zzg2b3l6aEJ6cHpRYmtodDR2RFlqVGMxV0NZb1RDNzgzcDI3TUVHbU5xWmNUZDQ2Z19xZkRPM2J3OXpzOV9vbnliNWpRRVBFMmphQTYzUHdsbkt4RWQwMDg2MmxyNEZUWk9FMnkxU1VHUG5QaTg?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Nvidia Stock Falls Again. Jensen Huang’s Return Is Getting Costlier.",
-     "snippet": "",
-     "tag": "엔비디아",
-     "published": "2026-12-07T13:06:00+00:00",
-     "sources": [
-      {
-       "name": "Barron's",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1UUlNdmVmeThXbk8zM2o3RDNKeXFhQ2JFUmdjeDg0ZzYwNVhfMTVHS3dyazY4eFlPYlBnNnRIOU1YYmkwRi04TFlYV0ZoMmI1UHRTZ1psN2h2cVMwSDBxd3drVXMwcEpLUXI3NTYtZWNxN3ZBWnpKRkxPV1JjZw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Worldwide Olympic Partner Samsung expands Solve for Tomorrow to help young innovators turn ideas into impact",
-     "snippet": "",
-     "tag": "삼성전자",
-     "published": "2026-12-07T12:55:54+00:00",
-     "sources": [
-      {
-       "name": "Olympics",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVGJPNUtyNlBLVU9kZ2FZWVRfOVk1TEs3SmFtWDFtOTJ3cE1jcUxZSmE0X2xQMmFMX3JYNUxTNHFTYlg5SWRCTlBOU0xmNHZXLUctcHFoNDdFUVpSSlF3YmxzVlNqWjJYRXhYX05uWGRCOEtkdGtLX0NmeS1nU3dzbWc4dUtkYnNOMlRDX3ZHeUJFRjlsZUlTM05PRmxtektiejZSamdIWkpPbml5dHQ3cmp6VUVHUzBOMnRZeVB4UFNiaHpmcEZBZGZVOGtva2NsN0VMRExzNW1ldw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Mark Zuckerberg's 387-foot Launchpad was ordered by a sanctioned Russian tycoon, and his ex-wife's lawyers are citing the $300 million yacht to justify her $800 million 'reasonable needs' claim",
-     "snippet": "",
-     "tag": "마크 저커버그",
-     "published": "2026-12-07T12:07:41+00:00",
-     "sources": [
-      {
-       "name": "Luxurylaunches",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT0ExQXlrcVZTY1lRV1JZeWxyR19nclM0MDlDdzNILThKNnpjY0JpVHRiTlRRS0ZqM0M2VG9oelRud003bmlxYkpBNk9uU2RNbndLbkZGRFQ1TkR4QzlRV0xISEFFRDNwWU5GZkFBZ2dUTVRONDRXamtuTmQtMElVbExUY0hYUWxnSTg1VDJFYl80OXRrdUl0aWM3MlgtLWJFWjN4N2hwdnRXdDJzdVZOQTdn?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Zuckerberg doesn’t believe in delegation. His shareholders don’t get a vote.",
-     "snippet": "",
-     "tag": "마크 저커버그",
-     "published": "2026-12-07T12:00:00+00:00",
-     "sources": [
-      {
-       "name": "Fortune",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazZOMDd4N282M1NxTm0zWE05dzZoS3hyS21wcjRpWHlYSzNFakpoTUhXc08wSlhnMngyd0tmbEJIYWh3Zms4T2RSbUpFYlFwaWFuSDNadnlFcnJybkxxRVlfQzlHWTAyLVR3d0lBTC1iYUphSWZMSmxnclpxR0otdDJIOXlzSUJP?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Apple CEO Tim Cook is stepping down, John Ternus set to replace him",
-     "snippet": "",
-     "tag": "팀 쿡",
-     "published": "2026-12-07T11:41:56+00:00",
-     "sources": [
-      {
-       "name": "ABC News - Breaking News, Latest News and Videos",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXg5VFBDbk1xMmlfZEdLVW1sOW5pOUd5ZWY5NWtFbzFwQmpDMzQ3c1lrVjhyVEVpZmhuZmh5X0VHeVVNV1d5d3VWTi1jazI5QjRoRkFrMTd1TnJER0lkS05hTGR4WTQyNUFNeDBOMkRBRFhPNlFkQ2tNbDdJUGdJc0lVTWVQbWo3OW56OFdn0gGTAUFVX3lxTE9Zbjg0dnVYX2NodkpINTY0UXJaNGdlYUp5MXNFcTJ2c3ZRQW5lVE5rX1Z6dEtYUVJBdjdJRmVsMjJtN21MVWhlZFBveE9SYmJMeDM5VTRfQWUyejNTYnY3RlBBdjd0OWgwOXRwaWtEN0x1Y0czWXhuRlJSWVlQUy11LXE1TDNrUTAzZlFRWGw0OG5zaw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Has Apple become too big to flop?",
-     "snippet": "",
-     "tag": "애플",
-     "published": "2026-12-07T11:36:31+00:00",
-     "sources": [
-      {
-       "name": "Macworld",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVndtd2hIWElhZUhTbnZyZWNrV1NYNE5tWG5VNFB0WEl2eExsUklKTWtYejEzdnRWSWVUcHJHMGRZLTFKRVNiUTdVblRZLUZoRjhhZ25WcDctTHF6M0wwaVVJZ2phOTlqeE1PaWVrMVNIcjdIZnRUNWxpekppUWo4SW1ONWQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "The Potential Case—Sorry, Cases —Against Jensen Huang",
+     "title": "Lawyer’s Testimony Raises Prospect of ‘Improper Actions’ by Huang, Lawmakers Say",
      "snippet": "",
      "tag": "젠슨 황",
-     "published": "2026-12-07T11:00:00+00:00",
+     "published": "2026-12-08T05:26:00+00:00",
      "sources": [
       {
-       "name": "WIRED",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUE9qVG52TWhaRXcwTUlWQlNySW5qVjZNMVFSVkV6TDBRWDg3eVBXbXgwWHE0UVlSamVRQXlULW9BUm03c3djZ1BGblJxX2NaNU43SzhuNHNlSmIzQno4S21fcm5mc2RsVGdOX0lzN1EtUDAwcHcyZnFnZDJBY2FtdENYaW1VbkU?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "OpenAI's Sam Altman says US government wants to oversee AI firms' work on cryptography",
-     "snippet": "",
-     "tag": "샘 올트먼",
-     "published": "2026-12-07T10:47:52+00:00",
-     "sources": [
-      {
-       "name": "BBC",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHNnVCYVFrXzdCSXVicVNBQkZ2WURKb1V6emgxaURzS1kzaFZ4NDhsNTRSbjlIMUZkZGVHUlUwdTRTX0ZfNEI1T2lDd1dzRG1tdGVCeWRET2tubGs?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Apple Inc. (AAPL19.BK) Stock Price, News, Quote & History",
-     "snippet": "",
-     "tag": "애플",
-     "published": "2026-12-07T10:47:44+00:00",
-     "sources": [
-      {
-       "name": "Yahoo! Finance Canada",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWcVNMNzA2eXNXN3R2ZDVYWXRHS05FR3ZDakZhcHhwQXhXUFYwM2MwYVJwTEM1ZGYwVjQ5UzhUVWNSN2lnS0xKREpXa0JfV1pYdkt2YnUyVEZlUXRGTVBxQ0ZKTUtRMnM4X19sNg?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Inside the Federal Reserve’s interest rate dilemma",
-     "snippet": "",
-     "tag": "연준 의장",
-     "published": "2026-12-07T10:42:30+00:00",
-     "sources": [
-      {
-       "name": "The Times",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGpxZnFUNzU1aEtyUXpyRXpKUkViMVR6QkVPNl9nd3AySHZreTBiczIycTdvOGVGNEpwdkt3Mm9GOGRqVFJoWGVJam5pVEp5TS02YXpBMWZGR0h5ekNUSnhmcGF5X1BjTXJoLTRNYTQydk1relZiV2RrZ3dHSi1CdlVPXzhmMjU1T09XOWhhem82M202d3VWODVmdy1VZFpCVXVNRmc5T3FGM2c?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-     "snippet": "",
-     "tag": "젠슨 황",
-     "published": "2026-12-07T10:30:00+00:00",
-     "sources": [
-      {
-       "name": "MarketWatch",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGwyaWlmRXJhNUtOZWpJRGJ2aXlheUpYR2hCY2x2VV9yUUFwa1hYTWlYQ1JzcHNzUEpYTEZQT2R5alBHOXZWbFZMVWM5NGw5WHhaaHhtSXFDNlNqcWw5MWVDX3EwbjFYbHViZGdnLTNLX3VfcnJoSTllU0NEYkdWVjVRclU3NzZ0VFdUTDhvVUpXVWxULU44cEFvNzhLaHZuM2JLbktnRVJSZDM1LXp6bEhGWTJtMk9DSnZRaA?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Sam Altman's Latest Unreserved Prophecy: Humanity Stands at the AI Singularity Eve – 2029 Predictions Are Utterly Impossible",
-     "snippet": "",
-     "tag": "샘 올트먼",
-     "published": "2026-12-07T10:03:34+00:00",
-     "sources": [
-      {
-       "name": "36Kr",
-       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByMHdGS1czT0F4OElvN0tKUF9OVlB3UC14bUU2MUxrd2lQMnkzX2tnV0ZfZTFnMEZDNHpnYzdvZ1VlUzRBNDJ1d0FhaW1zUlpxa3dZ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-     "snippet": "",
-     "tag": "마이크로소프트",
-     "published": "2026-12-07T09:34:17+00:00",
-     "sources": [
-      {
-       "name": "BleepingComputer",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHI0NTFLNFV5VDVRcDkzUXNZeXlWVVkxbDY2Z2ZMVENyZ0xlbmhCZURrcDctQzUtbzdkN0Rha3Bjb29obFZDVTF3dUhQUnQ0Yk1JUFFtWlhvbUFFQmRaMGV6ZWtwMWF2Zks0VC1qVFVza3dobk81ekNMd3RheDdoeFhjaF94TURrelZhb1dRRGNyN2t0U0YyNFdVU0pmZ0YxdDVaQWc2Rk04dHg3NUdF0gG0AUFVX3lxTE1ZMzJIXzJ1RUpqYlR0MndWdVRxWGZCU1JvcHhmYi03YmxjOU1BaTJJcTN5cEF5OWF1UHhCZV9mVWJsLXNRd3VsUDlRTlJCMjUtSW5UeTJiY0x2NHREU193NFpxcDNRcHhCVk9IdW9DNENGSXBMc2lZQzdTN1BsbWZONzIteVBkRDJOMmdSTnlYOUE4WHRhMzVGR1lqT3NReW9mWldWQ3BRWlFIOHBsTTZ3S2Uybg?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "BlackRock CEO Fink Warns of ‘Global Recession’ if Oil Goes to $150, BBC Reports",
-     "snippet": "",
-     "tag": "래리 핑크",
-     "published": "2026-12-07T09:29:00+00:00",
-     "sources": [
-      {
-       "name": "EnergyNow.com",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY1N1aTRrY3pYak44WGlkOHE5bEhLZEMyLXRONTY0M05WNE5mbWRiMXh2ZzdCWXQyZHBzSUZJY09ZY210cDhjeGxDYkJkVFNSQ1p2Z2hsMjhXWUhxZkhsNWY5M1EtbEhkZXRQT19aWFhPUXJ4OHJ4ZDVSeWNLRkVINXkwZExxeFNSMzBvV3NuWnNFQjk5ZlhvYm83bXRDTkhEMm5BQkFHMk43Zw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "AI Investment Map: Masayoshi Son Sells Nvidia, Bets $65 Billion on OpenAI",
-     "snippet": "",
-     "tag": "손정의",
-     "published": "2026-12-07T08:31:26+00:00",
-     "sources": [
-      {
-       "name": "매일경제",
-       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sOTJZSlI0SThwMlEtTnZqRTVFSE5FS1dWMGVoZnI2MzFkc0lsbEpiLTdLWDhtWWFKbkdWSlhoT3F1MXNwblJ2VGZpWQ?oc=5"
+       "name": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUW1YM0VKRzJNWTJtU2xBYVlZVHUxbEpvT01yZm5RYlRHTmxfRHpqRFJEZFQwbXNYOXVpUFZYU0NZOHJjb2VwQVpRbXdCdU9TcUdTRmlRZ0NYUEZXMGpNaEVTQ0xBbzFKR3A3cU9QcGVubTFFY2F2Z1psMjZlOXBTa1ln?oc=5"
       }
      ]
     }
