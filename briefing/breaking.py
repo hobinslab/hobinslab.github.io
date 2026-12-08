@@ -311,8 +311,17 @@ def section_html(state: dict, now: datetime, show_hours: int = 24) -> str:
     since = (now - timedelta(hours=show_hours)).astimezone(KST).isoformat()[:16]
     items = sorted((it for it in state.get("items", []) if it["detected_at"] >= since),
                    key=lambda x: x["detected_at"], reverse=True)
+    last = state.get("last_checked", "")
+    checked = f"마지막 확인 {datetime.fromisoformat(last).strftime('%H:%M')} · 1시간마다 확인" if last else "1시간마다 확인"
+    style = ("<style>.breaking{border:1.5px solid rgba(209,53,43,.35)}.breaking h2.sec{color:#d1352b}"
+             ".breaking.calm{border-color:rgba(255,255,255,.55);padding:14px 20px}.breaking.calm h2.sec{font-size:16px;margin:0}"
+             ".bkmeta{font-size:12.5px;font-weight:700;color:#d1352b;margin-bottom:6px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}"
+             ".bkdot{width:8px;height:8px;border-radius:50%;background:#d1352b;display:inline-block}"
+             ".calm .bkdot{background:#0e8a55}.bknone{font-size:13.5px;color:var(--sub);margin:4px 0 0}"
+             ".bkby{font-weight:600;color:var(--muted);background:var(--chip);padding:2px 8px;border-radius:999px}</style>")
     if not items:
-        return ""
+        return (f'{style}<section id="breaking" class="breaking calm card"><h2 class="sec">속보 <small>{checked}</small></h2>'
+                f'<p class="bknone"><span class="bkdot"></span> 지금은 큰 속보 없음. 큰일이 터지면 여기에 바로 떠요.</p></section>')
     rows = []
     for it in items:
         t = datetime.fromisoformat(it["detected_at"]).strftime("%m/%d %H:%M")
@@ -329,11 +338,7 @@ def section_html(state: dict, now: datetime, show_hours: int = 24) -> str:
         rows.append(f'<article class="item"><div class="bkmeta"><span class="bkdot"></span>{t} 감지 · {scope}'
                     f'{it["outlets"]}개 언론 {by}</div><h3>{escape(head)}</h3>{body}'
                     f'<div class="src"><span>{links}</span></div></article>')
-    style = ("<style>.breaking{border:1.5px solid rgba(209,53,43,.35)}.breaking h2.sec{color:#d1352b}"
-             ".bkmeta{font-size:12.5px;font-weight:700;color:#d1352b;margin-bottom:6px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}"
-             ".bkdot{width:8px;height:8px;border-radius:50%;background:#d1352b;display:inline-block}"
-             ".bkby{font-weight:600;color:var(--muted);background:var(--chip);padding:2px 8px;border-radius:999px}</style>")
-    return (f'{style}<section id="breaking" class="breaking card"><h2 class="sec">속보 <small>최근 {show_hours}시간</small></h2>'
+    return (f'{style}<section id="breaking" class="breaking card"><h2 class="sec">속보 <small>최근 {show_hours}시간 · {checked}</small></h2>'
             f'{"".join(rows)}</section>')
 
 
@@ -398,6 +403,7 @@ def run(root: Path, cfg: dict, render_only: bool = False, log=print) -> None:
         new = detect(state, stories, cfg, now, log)
         log(f"\n🚨 새 속보: {len(new)}건")
         summarize_pending(state, cfg, now, log)
+        state["last_checked"] = now.astimezone(KST).isoformat(timespec="minutes")
         _trim_usage(state, now)
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
