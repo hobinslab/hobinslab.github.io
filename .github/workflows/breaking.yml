@@ -1,0 +1,63 @@
+# 1시간마다 '큰 사건(속보)'이 터졌는지 확인해서 사이트 맨 위 '속보' 칸을 갱신합니다.
+# - 판정: AI 없이 여러 나라·언론이 동시에 보도했는지 숫자만 셈 (무료)
+# - 요약: Gemini 무료 API만 사용. Claude 는 절대 안 씀 (Claude 키를 아예 넘기지 않습니다)
+# - 아침 브리핑(daily.yml) 요약은 건드리지 않습니다.
+name: Breaking news check
+
+on:
+  schedule:
+    - cron: "17 0-21,23 * * *"   # 매시 17분 (아침 브리핑이 도는 한국 07시대만 쉼)
+  workflow_dispatch:
+  push:                           # (테스트용) 작업 브랜치에 올리면 저장 없이 한 번 돌려 봄
+    branches: ["claude/**"]
+    paths: ["briefing/breaking.py", ".github/workflows/breaking.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: breaking-news
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install feedparser google-genai pyyaml tzdata
+
+      - name: Check headlines
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # Gemini 키만 넘김 (Claude 키 없음)
+          BREAKING_DEBUG: ${{ github.event_name == 'push' && '1' || '' }}
+        run: python breaking.py
+
+      - name: Save website
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp docs/data/breaking.json /tmp/breaking.json
+          git add docs/data/breaking.json docs/index.html
+          git diff --cached --quiet && exit 0
+          git commit -m "breaking: $(TZ=Asia/Seoul date '+%F %H:%M')"
+          for i in 1 2 3 4; do
+            git push && exit 0
+            # 그 사이 아침 브리핑이 올라왔으면 최신 사이트 위에 속보 칸만 다시 붙여서 올림
+            sleep $((i * 5))
+            git fetch origin main && git reset --hard origin/main
+            cp /tmp/breaking.json docs/data/breaking.json
+            python breaking.py --render-only
+            git add docs/data/breaking.json docs/index.html
+            git diff --cached --quiet && exit 0
+            git commit -m "breaking: $(TZ=Asia/Seoul date '+%F %H:%M')"
+          done
+          exit 1

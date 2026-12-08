@@ -53,6 +53,61 @@ llm:
   price_input_per_million: 0.10
   price_output_per_million: 0.50
 
+# =====================================================================
+#  속보 감지 (아침 브리핑과 별개로 1시간마다 실행, .github/workflows/breaking.yml)
+#  - 판정은 AI 없이 '여러 곳에서 동시에 보도됐는지' 숫자만 셉니다 (무료).
+#  - 요약은 Gemini 무료 API만 씁니다. Claude 는 절대 안 씀. 실패하면 제목+링크만.
+#  - 속보가 너무 많이 뜨면 min_editions / min_outlets 숫자를 올리세요. 너무 안 뜨면 내리세요.
+# =====================================================================
+breaking:
+  max_per_day: 5                # 하루 최대 속보 개수
+  show_hours: 24                # 사이트에 최근 몇 시간 속보까지 보여 줄지
+  max_summary_tries: 12         # Gemini 요약 실패 시 다음 실행 때 다시 시도할 최대 횟수
+  retry_waits_sec: [10, 30]
+  # gemini_models: 비워 두면 위 llm.gemini_models 를 그대로 씀
+  rules:
+    global:                     # 세계: 여러 나라 Google News 첫 화면에 같은 사건이 동시에 뜨면
+      min_editions: 7           # 아래 8개 나라판 중 최소 몇 곳에 떠야 하는지
+      min_outlets: 12           # 서로 다른 언론사 최소 몇 곳
+      fresh_hours: 3            # 가장 최근 기사가 몇 시간 안에 나왔어야 하는지
+      max_age_hours: 6          # 처음 보인 지 몇 시간 안에 커진 사건만 (오래 끈 이슈 제외)
+      window_hours: 24          # 몇 시간 안의 기사만 볼지
+      match: words
+      similarity: 0.4
+      feeds:
+      - name: "미국판"
+        url: "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en"
+      - name: "영국판"
+        url: "https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en"
+      - name: "캐나다판"
+        url: "https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en"
+      - name: "호주판"
+        url: "https://news.google.com/rss?hl=en-AU&gl=AU&ceid=AU:en"
+      - name: "인도판"
+        url: "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en"
+      - name: "싱가포르판"
+        url: "https://news.google.com/rss?hl=en-SG&gl=SG&ceid=SG:en"
+      - name: "아일랜드판"
+        url: "https://news.google.com/rss?hl=en-IE&gl=IE&ceid=IE:en"
+      - name: "남아공판"
+        url: "https://news.google.com/rss?hl=en-ZA&gl=ZA&ceid=ZA:en"
+    kr:                         # 한국: 서로 다른 언론사 여러 곳이 같은 사건에 [속보]를 달면
+      min_outlets: 30           # 한국 언론은 [속보]를 자주 달아서 기준을 높게 (보통 뉴스도 10~25곳)
+      fresh_hours: 2
+      max_age_hours: 3
+      window_hours: 3
+      match: chars
+      similarity: 0.35
+      title_must_contain: ["속보"]
+      feeds:
+      - name: "연합뉴스"
+        url: "https://www.yna.co.kr/rss/news.xml"
+      - name: "Google News 한국 속보 검색"
+        url: "https://news.google.com/rss/search?q=%EC%86%8D%EB%B3%B4+when:3h&hl=ko&gl=KR&ceid=KR:ko"
+        max_items: 100
+      - name: "Google News 한국판"
+        url: "https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko"
+
 # ---------------------------------------------------------------------
 #  국가별 뉴스 피드
 #  - enabled: true 인 나라만 수집합니다. 처음엔 3개국으로 가볍게 시작!
