@@ -37,6 +37,7 @@ jobs:
       - name: Check headlines
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # Gemini 키만 넘김 (Claude 키 없음)
+          BREAKING_DEBUG: ${{ github.event_name == 'push' && '1' || '' }}
         run: python breaking.py
 
       - name: Save website

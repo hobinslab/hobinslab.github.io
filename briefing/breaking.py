@@ -197,6 +197,9 @@ def detect(state: dict, groups: list[dict], cfg: dict, now: datetime, log=print)
         if story["outlets"] >= 3:
             log(f"   {'★' if big and fresh and young and not old['flagged'] else '·'} [{story['kind']}] "
                 f"나라판 {len(story['editions'])} · 언론 {story['outlets']} · {story['title'][:70]}")
+            if os.getenv("BREAKING_DEBUG") and story["outlets"] >= 8:
+                for t in story["titles"][:6]:
+                    log(f"        - {t[:90]}")
         if not (big and fresh and young) or old["flagged"]:
             continue
         if flagged_today + len(new_items) >= cfg.get("max_per_day", 6):

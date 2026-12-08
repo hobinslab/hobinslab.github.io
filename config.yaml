@@ -67,11 +67,11 @@ breaking:
   # gemini_models: 비워 두면 위 llm.gemini_models 를 그대로 씀
   rules:
     global:                     # 세계: 여러 나라 Google News 첫 화면에 같은 사건이 동시에 뜨면
-      min_editions: 6           # 아래 8개 나라판 중 최소 몇 곳에 떠야 하는지
-      min_outlets: 10           # 서로 다른 언론사 최소 몇 곳
+      min_editions: 7           # 아래 8개 나라판 중 최소 몇 곳에 떠야 하는지
+      min_outlets: 12           # 서로 다른 언론사 최소 몇 곳
       fresh_hours: 3            # 가장 최근 기사가 몇 시간 안에 나왔어야 하는지
       max_age_hours: 6          # 처음 보인 지 몇 시간 안에 커진 사건만 (오래 끈 이슈 제외)
-      window_hours: 12          # 몇 시간 안의 기사만 볼지
+      window_hours: 24          # 몇 시간 안의 기사만 볼지
       match: words
       similarity: 0.4
       feeds:
@@ -92,7 +92,7 @@ breaking:
       - name: "남아공판"
         url: "https://news.google.com/rss?hl=en-ZA&gl=ZA&ceid=ZA:en"
     kr:                         # 한국: 서로 다른 언론사 여러 곳이 같은 사건에 [속보]를 달면
-      min_outlets: 5
+      min_outlets: 30           # 한국 언론은 [속보]를 자주 달아서 기준을 높게 (보통 뉴스도 10~25곳)
       fresh_hours: 2
       max_age_hours: 3
       window_hours: 3
