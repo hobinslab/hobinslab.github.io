@@ -93,6 +93,7 @@ h2.sec+.item{border-top:none}
 .urow{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
 .urow span:first-child{color:var(--muted);font-weight:600;flex:none}
 .urow span:last-child{text-align:right;color:var(--sub)}
+.ulog{list-style:none;margin:0;padding:0}.ulog li{padding:2px 0}
 footer{padding:8px 8px 0;font-size:12px;color:var(--muted);line-height:1.7}
 .archive ul{padding:0;margin:0}
 .archive li{list-style:none;border-top:1px solid var(--line)}
@@ -189,6 +190,7 @@ def _usage_html(briefing: Briefing, docs_dir: Path | None, date_key: str, limits
     if docs_dir is not None and date_key:
         month = date_key[:7]
         stat = {"gemini": [0, 0], "claude": [0, 0]}
+        claude_log = []  # Claude(구독)로 요약한 날마다 한 줄씩
         for f in sorted((docs_dir / "data").glob(f"{month}-*.json")):
             try:
                 d = json.loads(f.read_text(encoding="utf-8"))
@@ -200,8 +202,15 @@ def _usage_html(briefing: Briefing, docs_dir: Path | None, date_key: str, limits
             tk = d.get("tokens") or {}
             stat[k][0] += 1
             stat[k][1] += int(tk.get("in", 0)) + int(tk.get("out", 0))
+            if k == "claude":
+                claude_log.append((d.get("summarized_at") or f.stem,
+                                   _model_label(d.get("model")),
+                                   int(tk.get("in", 0)) + int(tk.get("out", 0))))
         rows.append(("이번 달", f"Gemini {stat['gemini'][0]}회 · {stat['gemini'][1]:,} 토큰 / "
                                f"Claude {stat['claude'][0]}회 · 약 {stat['claude'][1]:,} 토큰"))
+        if docs_dir is not None and date_key:
+            log = "".join(f"<li>{escape(w)} · {escape(m)} · 약 {n:,} 토큰</li>" for w, m, n in reversed(claude_log))
+            rows.append(("Claude 요약한 날", f"<ul class=ulog>{log}</ul>" if log else "이번 달 아직 없음"))
     if limits:
         per = int(limits.get("max_articles_per_section", 12))
         cap = int(limits.get("max_prompt_chars", 30000))
