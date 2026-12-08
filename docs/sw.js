@@ -1,5 +1,5 @@
 // 폰 홈 화면 앱용: 인터넷이 되면 항상 최신 브리핑을, 안 되면 마지막으로 본 브리핑을 보여 줍니다.
-const CACHE = "briefing-v1";
+const CACHE = "briefing-v2";
 self.addEventListener("install", (e) => self.skipWaiting());
 self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", (e) => {
