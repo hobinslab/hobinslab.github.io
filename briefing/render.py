@@ -330,6 +330,13 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing
     (docs_dir / "index.html").write_text(
         build_html(date_label, briefing, notice, nav='<a class="pillbtn" href="archive/">지난 브리핑</a>', app_base="", usage_html=usage),
         encoding="utf-8")
+    # 속보 칸(1시간마다 따로 갱신됨)도 첫 화면 맨 위에 다시 붙여 줍니다.
+    try:
+        from datetime import datetime, timezone
+        from .breaking import load_state, patch_index
+        patch_index(docs_dir / "index.html", load_state(data / "breaking.json"), datetime.now(timezone.utc))
+    except Exception as e:  # 속보 칸 때문에 아침 브리핑이 실패하면 안 됨
+        print(f"   (속보 칸 붙이기 건너뜀: {e})")
     (archive / f"{date_key}.html").write_text(
         build_html(date_label, briefing, notice, nav='<a class="pillbtn" href="../">오늘 브리핑</a>', app_base="../", usage_html=usage),
         encoding="utf-8")
