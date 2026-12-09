@@ -189,7 +189,7 @@ PAGE = r"""<!DOCTYPE html>
 <div class="stat"><strong id="n-hours">-</strong><span>최근 시간</span></div></div>
 <div class="meta" id="meta"></div>
 <div style="margin-top:16px"><button class="runbtn" id="run">⚡ 지금 최신 뉴스 요약하기</button></div>
-<p class="status" id="status">누르면 최근 몇 시간 뉴스를 새로 모아 Gemini가 요약해요. 보통 2~4분 걸려요.</p>
+<p class="status" id="status">누르면 최근 몇 시간 뉴스를 새로 모아 Gemini가 요약해요. 보통 1~3분 걸려요.</p>
 <div class="setup" id="setup">
 <b style="color:var(--ink)">처음 한 번만: 버튼용 열쇠 만들기</b>
 <ol>
@@ -243,7 +243,7 @@ function wait(since){
   setBusy(true); clearInterval(timer);
   var tick=function(){
     var s=Math.round((Date.now()-since)/1000);
-    status("<b>새 뉴스를 모으고 요약하는 중이에요</b> ("+Math.floor(s/60)+"분 "+(s%60)+"초). 보통 2~4분 걸려요. 이 화면을 닫아도 계속 진행돼요.");
+    status("<b>새 뉴스를 모으고 요약하는 중이에요</b> ("+Math.floor(s/60)+"분 "+(s%60)+"초). 보통 1~3분 걸려요. 이 화면을 닫아도 계속 진행돼요.");
     if(s%15===0) load().then(function(d){
       if(d&&Date.parse(d.generated_at)>=since-5000){clearInterval(timer);localStorage.removeItem(PEND);setBusy(false);
         status("✅ <b>방금 새로 정리했어요.</b> 아래로 내려 보세요.");}
