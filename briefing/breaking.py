@@ -146,6 +146,7 @@ def summarize_group(group: list[dict], kind: str, sim) -> dict:
         "editions": sorted({it["feed"] for it in group}),
         "outlets": len(outlets),
         "newest": max(it["published"] for it in group),
+        "oldest": min(it["published"] for it in group),
         "links": links[:8],
         "titles": titles[:12],
         "urls": sorted({normalize_url(l["url"]) for l in links} | {normalize_url(it["url"]) for it in group}),
@@ -210,6 +211,7 @@ def detect(state: dict, groups: list[dict], cfg: dict, now: datetime, log=print)
             "id": hashlib.sha1(story["urls"][0].encode()).hexdigest()[:10],
             "kind": story["kind"],
             "detected_at": now.astimezone(KST).isoformat(timespec="minutes"),
+            "published_at": story["oldest"].astimezone(KST).isoformat(timespec="minutes"),
             "title": story["title"],
             "editions": len(story["editions"]),
             "outlets": story["outlets"],
@@ -325,6 +327,8 @@ def section_html(state: dict, now: datetime, show_hours: int = 24) -> str:
     rows = []
     for it in items:
         t = datetime.fromisoformat(it["detected_at"]).strftime("%m/%d %H:%M")
+        pub = it.get("published_at")
+        when = f'{datetime.fromisoformat(pub).strftime("%m/%d %H:%M")} 첫 보도 · ' if pub else ""
         head = it["title_ko"] or it["title"]
         if it["points"]:
             body = "<ul>" + "".join(f"<li>{escape(p)}</li>" for p in it["points"]) + "</ul>"
@@ -335,7 +339,7 @@ def section_html(state: dict, now: datetime, show_hours: int = 24) -> str:
         links = " ".join(f'<a href="{escape(l["url"], quote=True)}" target="_blank" rel="noopener">{escape(l["name"])}</a>'
                          for l in it["links"][:5] if l["url"].startswith("http"))
         scope = f'{it["editions"]}개 나라판 · ' if it.get("kind") == "global" else ""
-        rows.append(f'<article class="item"><div class="bkmeta"><span class="bkdot"></span>{t} 감지 · {scope}'
+        rows.append(f'<article class="item"><div class="bkmeta"><span class="bkdot"></span>{when}{t} 감지 · {scope}'
                     f'{it["outlets"]}개 언론 {by}</div><h3>{escape(head)}</h3>{body}'
                     f'<div class="src"><span>{links}</span></div></article>')
     return (f'{style}<section id="breaking" class="breaking card"><h2 class="sec">속보 <small>최근 {show_hours}시간 · {checked}</small></h2>'

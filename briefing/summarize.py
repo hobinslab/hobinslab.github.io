@@ -139,6 +139,7 @@ class SummaryItem:
     points: list[str] = field(default_factory=list)    # AI 3줄 요약
     links: list[dict] = field(default_factory=list)    # [{"name": 언론사, "url": 링크}]
     tag: str = ""
+    published: str = ""                                # 기사가 처음 올라온 시간 (한국 시간 ISO, 예: 2026-12-09T06:30)
 
     @property
     def outlet_count(self) -> int:
@@ -197,6 +198,19 @@ def build_prompt(sections: list[dict], llm_cfg: dict) -> tuple[str, list[Article
     return "\n".join(lines), numbered
 
 
+def kst_iso(dt) -> str:
+    """UTC 시간을 한국 시간 '2026-12-09T06:30' 형태로 바꿉니다."""
+    from zoneinfo import ZoneInfo
+    return dt.astimezone(ZoneInfo("Asia/Seoul")).isoformat(timespec="minutes")[:16] if dt else ""
+
+
+def published_for(source_ids, numbered: list[Article]) -> str:
+    """이슈의 근거 기사들 중 가장 먼저 올라온 시간 (= 이 뉴스가 처음 나온 시간)."""
+    times = [numbered[sid - 1].published for sid in source_ids or []
+             if isinstance(sid, int) and 1 <= sid <= len(numbered)]
+    return kst_iso(min(times)) if times else ""
+
+
 def links_for(source_ids, numbered: list[Article], max_links: int = 6) -> tuple[list[dict], str]:
     links, tags, seen = [], [], set()
     for sid in source_ids or []:
@@ -216,7 +230,8 @@ def parse_result(data: dict, sections: list[dict], numbered: list[Article]) -> B
     for t in data.get("top3", [])[:3]:
         links, _ = links_for(t.get("source_ids"), numbered, 3)
         if links and t.get("text"):
-            top3.append(SummaryItem(headline=t["text"], links=links))
+            top3.append(SummaryItem(headline=t["text"], links=links,
+                                    published=published_for(t.get("source_ids"), numbered)))
 
     by_id = {s.get("section_id"): s.get("issues", []) for s in data.get("sections", [])}
     out_sections = []
@@ -227,7 +242,8 @@ def parse_result(data: dict, sections: list[dict], numbered: list[Article]) -> B
             if not links:
                 continue  # 근거 링크 없는 요약은 싣지 않음
             points = [p.strip() for p in iss.get("points", []) if p and p.strip()][:3]
-            items.append(SummaryItem(headline=iss.get("title", "").strip(), points=points, links=links, tag=tag))
+            items.append(SummaryItem(headline=iss.get("title", "").strip(), points=points, links=links, tag=tag,
+                                     published=published_for(iss.get("source_ids"), numbered)))
         out_sections.append({"id": sec["id"], "name": sec["name"], "items": items})
     mi = data.get("market_impact") or {}
     market_items = []
@@ -252,7 +268,8 @@ def headlines_only(sections: list[dict], per_section: int) -> Briefing:
     for sec in sections:
         items = [
             SummaryItem(headline=a.title, summary=a.snippet,
-                        links=[{"name": s.name, "url": s.url} for s in a.sources][:6], tag=a.tag)
+                        links=[{"name": s.name, "url": s.url} for s in a.sources][:6], tag=a.tag,
+                        published=kst_iso(a.published))
             for a in sec["articles"][:per_section]
         ]
         out.append({"id": sec["id"], "name": sec["name"], "items": items})
