@@ -74,6 +74,7 @@ h2.sec+.item{border-top:none}
 .src{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:12.5px;color:var(--muted)}
 .src a{text-decoration:none;border-bottom:1px solid var(--line)}
 .src a:hover{color:var(--ink);border-color:var(--ink)}
+.when{font-weight:600;color:var(--sub)}
 .count{font-weight:700;color:var(--ink);background:var(--chip);padding:2px 9px;border-radius:999px}
 .mstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
 .mstats div{border-radius:18px;padding:12px 14px;background:var(--mixbg)}
@@ -118,6 +119,13 @@ def _links_html(item, limit: int = 4) -> str:
     return shown + more
 
 
+def _when(published: str) -> str:
+    """'2026-12-09T06:30' → '12/09 06:30 보도' 칩. 시간 정보가 없는 옛날 데이터면 빈 칸."""
+    if len(published or "") < 16:
+        return ""
+    return f'<span class="when">{published[5:7]}/{published[8:10]} {published[11:16]} 보도</span>'
+
+
 def _item_html(item: SummaryItem) -> str:
     n = item.outlet_count
     count = f'<span class="count">{n}개 언론</span>' if n >= 2 else '<span class="count">단독 보도</span>'
@@ -127,13 +135,13 @@ def _item_html(item: SummaryItem) -> str:
     else:
         body = f'<p class="lead">{escape(item.summary)}</p>' if item.summary else ""
     return (f'<article class="item">{tag}<h3>{escape(item.headline)}</h3>{body}'
-            f'<div class="src">{count}<span>{_links_html(item)}</span></div></article>')
+            f'<div class="src">{_when(item.published)}{count}<span>{_links_html(item)}</span></div></article>')
 
 
 def _top3_html(items: list[SummaryItem]) -> str:
     if not items:
         return ""
-    lis = "".join(f'<li><div><p>{escape(i.headline)}</p><div class="src">{_links_html(i, 3)}</div></div></li>'
+    lis = "".join(f'<li><div><p>{escape(i.headline)}</p><div class="src">{_when(i.published)}<span>{_links_html(i, 3)}</span></div></div></li>'
                   for i in items)
     return (f'<section id="top" class="top card"><h2 class="sec">오늘의 핵심 <small>TOP 3</small></h2>'
             f'<ol>{lis}</ol></section>')
