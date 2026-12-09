@@ -328,7 +328,7 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing
     # 2) 오늘 페이지 + 보관본
     usage = _usage_html(briefing, docs_dir, date_key, limits)
     (docs_dir / "index.html").write_text(
-        build_html(date_label, briefing, notice, nav='<span style="display:flex;gap:6px"><a class="pillbtn" href="now.html">⚡ 지금 뉴스</a><a class="pillbtn" href="archive/" style="background:var(--chip);color:var(--ink)">지난 브리핑</a></span>', app_base="", usage_html=usage),
+        build_html(date_label, briefing, notice, nav='<span style="display:flex;gap:6px;white-space:nowrap"><a class="pillbtn" href="now.html" style="padding:8px 13px">⚡ 지금 뉴스</a><a class="pillbtn" href="archive/" style="background:var(--chip);color:var(--ink);padding:8px 13px">지난 브리핑</a></span>', app_base="", usage_html=usage),
         encoding="utf-8")
     # 속보 칸(1시간마다 따로 갱신됨)도 첫 화면 맨 위에 다시 붙여 줍니다.
     try:

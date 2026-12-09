@@ -139,7 +139,7 @@ def main() -> None:
     local = now.astimezone(KST)
     payload = {
         "generated_at": now.isoformat(timespec="seconds"),
-        "label": local.strftime("%m월 %d일 %H:%M").lstrip("0"),
+        "label": f"{local.month}월 {local.day}일 {local:%H:%M}",
         "hours": hours,
         "ai_used": briefing.ai_used,
         "model": briefing.model,
