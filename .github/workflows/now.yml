@@ -1,0 +1,59 @@
+# 사이트의 [⚡ 지금 최신 뉴스 요약하기] 버튼을 누르면 실행됩니다 (Actions 탭의 Run workflow 로도 가능).
+# - 최근 몇 시간 뉴스를 모아 Gemini 무료 API로만 요약 → docs/now.html + docs/data/now.json 갱신
+# - Claude 는 절대 안 씀 (Claude 키를 아예 넘기지 않습니다)
+# - 아침 브리핑·속보 파일은 건드리지 않습니다.
+name: Now news (button)
+
+on:
+  workflow_dispatch:
+  push:                           # (테스트용) 작업 브랜치에 올리면 저장 없이 한 번 돌려 봄
+    branches: ["claude/**"]
+    paths: ["now.py", ".github/workflows/now.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: now-news
+  cancel-in-progress: false
+
+jobs:
+  now:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install feedparser google-genai pyyaml tzdata
+
+      - name: Collect and summarize
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # Gemini 키만 넘김 (Claude 키 없음)
+        run: python now.py
+
+      - name: Save website
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/now && cp docs/data/now.json docs/now.html /tmp/now/
+          git add docs/data/now.json docs/now.html
+          git diff --cached --quiet && exit 0
+          git commit -m "now: $(TZ=Asia/Seoul date '+%F %H:%M')"
+          for i in 1 2 3 4; do
+            git push && exit 0
+            # 그 사이 다른 갱신이 올라갔으면 최신 위에 '지금 뉴스' 파일 두 개만 다시 올림
+            sleep $((i * 5))
+            git fetch origin main && git reset --hard origin/main
+            cp /tmp/now/now.json docs/data/now.json && cp /tmp/now/now.html docs/now.html
+            git add docs/data/now.json docs/now.html
+            git diff --cached --quiet && exit 0
+            git commit -m "now: $(TZ=Asia/Seoul date '+%F %H:%M')"
+          done
+          exit 1
