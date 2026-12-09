@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지금 뉴스 · 글로벌 팩트 브리핑</title>
+<meta name="robots" content="noindex">
+<style>
+html{color-scheme:light}
+:root{--ink:#111214;--sub:#4b4f58;--muted:#8b909a;--line:rgba(17,18,20,.07);--card:rgba(255,255,255,.62);
+      --card-solid:#fff;--chip:rgba(255,255,255,.7);--up:#0e8a55;--upbg:#dcf3e6;--down:#d1352b;--downbg:#fde3e0;
+      --mixbg:#eef0f4;--bg1:#cfe0ff;--bg2:#fff1b8;--bg3:#e6ecff;--shadow:0 10px 30px rgba(40,60,110,.08)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;color:var(--ink);background:var(--bg3);
+     font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+     line-height:1.65;letter-spacing:-0.015em;word-break:keep-all;position:relative;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(80px);opacity:.9;pointer-events:none}
+body:before{width:70vmax;height:70vmax;left:-25vmax;top:-30vmax;background:var(--bg1)}
+body:after{width:60vmax;height:60vmax;right:-25vmax;top:10vmax;background:var(--bg2)}
+a{color:inherit}
+.wrap{max-width:680px;margin:0 auto;padding:20px 16px 64px}
+.card{background:var(--card);backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);
+      border:1px solid rgba(255,255,255,.55);border-radius:26px;box-shadow:var(--shadow);padding:22px 20px;margin:0 0 14px}
+header.hero{padding:26px 22px 22px}
+.topline{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.brand{font-weight:800;font-size:15px;letter-spacing:-0.02em}
+.brand b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:10px;background:var(--ink);color:var(--card-solid);
+      font-size:13px;margin-right:8px;vertical-align:middle}
+.pillbtn{display:inline-block;background:var(--ink);color:var(--card-solid);text-decoration:none;font-size:13px;font-weight:600;
+      padding:8px 16px;border-radius:999px}
+.date{font-size:14px;color:var(--sub);font-weight:600}
+h1{font-size:34px;font-weight:800;line-height:1.2;margin:4px 0 14px;letter-spacing:-0.04em}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0 14px}
+.stat{background:var(--chip);border-radius:18px;padding:12px 14px}
+.stat strong{display:block;font-size:26px;font-weight:800;letter-spacing:-0.04em;line-height:1.1}
+.stat span{font-size:12px;color:var(--muted);font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-block;font-size:12px;font-weight:600;color:var(--sub);background:var(--chip);padding:5px 11px;border-radius:999px}
+nav.tabs{position:sticky;top:10px;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:6px;margin:0 0 14px;scrollbar-width:none;
+      background:var(--card);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-radius:999px;box-shadow:var(--shadow)}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:var(--sub);padding:7px 14px;border-radius:999px;transition:.15s}
+nav.tabs a.on,nav.tabs a:hover{background:var(--ink);color:var(--card-solid)}
+.notice{font-size:14px;color:var(--sub);background:var(--chip);padding:12px 16px;border-radius:16px;margin:0 0 14px}
+section{scroll-margin-top:72px}
+h2.sec{display:flex;align-items:center;justify-content:space-between;font-size:20px;font-weight:800;margin:0 0 6px;letter-spacing:-0.03em}
+h2.sec small{font-size:12px;font-weight:700;color:var(--muted);background:var(--chip);padding:3px 10px;border-radius:999px;letter-spacing:0}
+.top ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.top li{counter-increment:t;display:grid;grid-template-columns:40px 1fr;gap:0 10px;padding:14px 0;border-top:1px solid var(--line)}
+.top li:first-child{border-top:none}
+.top li:before{content:counter(t);display:grid;place-items:center;width:34px;height:34px;border-radius:12px;background:var(--ink);
+      color:var(--card-solid);font-size:16px;font-weight:800}
+.top p{margin:0 0 4px;font-size:16.5px;font-weight:700;line-height:1.5}
+.item{padding:18px 0;border-top:1px solid var(--line)}
+h2.sec+.item{border-top:none}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--sub);background:var(--chip);padding:3px 9px;border-radius:999px;margin-bottom:8px}
+.item h3{font-size:17.5px;font-weight:800;line-height:1.45;margin:0 0 8px;letter-spacing:-0.03em}
+.item ul{list-style:none;margin:0 0 10px;padding:0}
+.item li{position:relative;padding-left:14px;margin:0 0 5px;color:var(--sub);font-size:15px}
+.item li:before{content:"";position:absolute;left:2px;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--muted)}
+.item p.lead{margin:0 0 10px;color:var(--sub);font-size:15px}
+.src{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:12.5px;color:var(--muted)}
+.src a{text-decoration:none;border-bottom:1px solid var(--line)}
+.src a:hover{color:var(--ink);border-color:var(--ink)}
+.count{font-weight:700;color:var(--ink);background:var(--chip);padding:2px 9px;border-radius:999px}
+.mstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.mstats div{border-radius:18px;padding:12px 14px;background:var(--mixbg)}
+.mstats .u{background:var(--upbg)} .mstats .d{background:var(--downbg)}
+.mstats strong{display:block;font-size:26px;font-weight:800;line-height:1.1;letter-spacing:-0.04em}
+.mstats .u strong{color:var(--up)} .mstats .d strong{color:var(--down)}
+.mstats span{font-size:12px;font-weight:600;color:var(--sub)}
+.market .ov{font-size:16px;font-weight:600;line-height:1.65;margin:4px 0 6px}
+.mrow{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.pill{align-self:start;text-align:center;font-size:12px;font-weight:700;padding:4px 0;border-radius:999px;background:var(--mixbg);color:var(--sub)}
+.pill.up{background:var(--upbg);color:var(--up)} .pill.down{background:var(--downbg);color:var(--down)}
+.mrow p{margin:0 0 4px;font-size:15px}
+.mrow .sectors{font-size:12.5px;color:var(--muted)}
+.disclaimer{font-size:12px;color:var(--muted);margin:12px 0 0}
+.usage{font-size:13px}
+.usage h2.sec{font-size:16px}
+.urow{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.urow span:first-child{color:var(--muted);font-weight:600;flex:none}
+.urow span:last-child{text-align:right;color:var(--sub)}
+.ulog{list-style:none;margin:0;padding:0}.ulog li{padding:2px 0}
+footer{padding:8px 8px 0;font-size:12px;color:var(--muted);line-height:1.7}
+.archive ul{padding:0;margin:0}
+.archive li{list-style:none;border-top:1px solid var(--line)}
+.archive li:first-child{border-top:none}
+.archive a{display:block;padding:14px 0;text-decoration:none;font-size:16px;font-weight:700}
+@media (max-width:520px){h1{font-size:29px}.stat strong,.mstats strong{font-size:22px}.card{border-radius:22px;padding:20px 18px}}
+
+.runbtn{display:block;width:100%;border:0;background:var(--ink);color:var(--card-solid);font:inherit;font-size:16px;font-weight:700;
+  padding:15px 18px;border-radius:999px;cursor:pointer;margin-top:4px}
+.runbtn[disabled]{opacity:.55;cursor:default}
+.status{font-size:14px;color:var(--sub);margin:12px 2px 0;min-height:1em}
+.status b{color:var(--ink)}
+.setup{display:none;margin-top:14px;background:var(--chip);border-radius:18px;padding:16px;font-size:14px;color:var(--sub)}
+.setup ol{margin:6px 0 10px;padding-left:20px}.setup li{margin:4px 0}
+.setup input{width:100%;font:inherit;font-size:14px;padding:11px 13px;border-radius:12px;border:1px solid var(--line);background:#fff;margin:6px 0}
+.setup .pillbtn{border:0;cursor:pointer;font:inherit;font-size:13px;font-weight:600}
+.small{font-size:12px;color:var(--muted)}
+.small a{color:var(--muted)}
+</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#dfe8ff"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="팩트브리핑"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");</script></head>
+<body><div class="wrap">
+<header class="hero card">
+<div class="topline"><span class="brand"><b>F</b>팩트브리핑</span><a class="pillbtn" href="./">오늘 브리핑</a></div>
+<div class="date" id="when">아직 만든 적 없음</div>
+<h1>지금 세계에서<br>일어나는 일</h1>
+<div class="stats"><div class="stat"><strong id="n-issues">-</strong><span>정리한 이슈</span></div>
+<div class="stat"><strong id="n-outlets">-</strong><span>참고한 언론</span></div>
+<div class="stat"><strong id="n-hours">-</strong><span>최근 시간</span></div></div>
+<div class="meta" id="meta"></div>
+<div style="margin-top:16px"><button class="runbtn" id="run">⚡ 지금 최신 뉴스 요약하기</button></div>
+<p class="status" id="status">누르면 최근 몇 시간 뉴스를 새로 모아 Gemini가 요약해요. 보통 2~4분 걸려요.</p>
+<div class="setup" id="setup">
+<b style="color:var(--ink)">처음 한 번만: 버튼용 열쇠 만들기</b>
+<ol>
+<li><a id="patlink" target="_blank" rel="noopener">여기를 눌러 GitHub 열쇠 만들기 화면 열기</a> (로그인 필요)</li>
+<li><b>Repository access</b>에서 <b>Only select repositories</b> → <b>hobinslab.github.io</b> 선택</li>
+<li>맨 아래 <b>Generate token</b> → 나온 열쇠(github_pat_…) <b>복사</b></li>
+<li>아래 칸에 붙여 넣고 저장</li>
+</ol>
+<input id="tok" type="password" placeholder="github_pat_로 시작하는 열쇠 붙여 넣기" autocomplete="off">
+<button class="pillbtn" id="save">저장하고 바로 실행</button>
+<p class="small">열쇠는 이 폰 브라우저에만 저장되고 사이트에는 올라가지 않아요. '뉴스 실행' 권한만 있어서 다른 건 못 바꿔요.
+홈 화면 앱으로 쓰면 앱 안에서 한 번 더 넣어야 할 수 있어요.</p>
+</div>
+</header>
+<div id="nav"></div>
+<div id="notice"></div>
+<div id="body"><p class="notice">아직 '지금 뉴스'를 만든 적이 없어요. 위 버튼을 눌러 주세요.</p></div>
+<p class="small" style="padding:0 8px">아침 브리핑·속보와는 따로 만드는 화면이에요. 요약은 Gemini 무료 버전만 써요.
+<a href="#" id="forget">버튼 열쇠 지우기</a></p>
+<footer>각 항목은 여러 언론의 공개된 기사 제목과 요약문을 바탕으로 정리했으며, 기사 원문을 싣지 않습니다. 요약에는 오류가 있을 수 있으니 중요한 내용은 출처 링크의 원문을 확인해 주세요. &#x27;N개 언론&#x27;은 서로 다른 언론사 N곳이 같은 사건을 보도했다는 뜻입니다.</footer>
+</div>
+<script>
+(function(){
+var REPO="hobinslab/hobinslab.github.io", WF="now.yml", KEY="now_gh_token", PEND="now_pending_at";
+var $=function(id){return document.getElementById(id)};
+var lastGen=0, timer=null;
+$("patlink").href="https://github.com/settings/personal-access-tokens/new?name="+encodeURIComponent("news-now-button")+
+  "&description="+encodeURIComponent("hobinslab 지금 뉴스 버튼용 (Actions 실행만)")+"&target_name=hobinslab&expires_in=366&actions=write";
+function ago(t){var m=Math.round((Date.now()-t)/60000);if(m<1)return"방금";if(m<60)return m+"분 전";var h=Math.floor(m/60);return h<24?h+"시간 전":Math.floor(h/24)+"일 전"}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function show(d){
+  lastGen=Date.parse(d.generated_at)||0;
+  $("when").textContent=d.label+" 기준 ("+ago(lastGen)+" 정리)";
+  $("n-issues").textContent=d.issues; $("n-outlets").textContent=d.outlets; $("n-hours").textContent=d.hours+"h";
+  $("meta").innerHTML=d.ai_used?'<span class="chip">요약 '+esc(d.model_label)+'</span>':'<span class="chip">요약 없음 · 원문 제목 모음</span>';
+  $("notice").innerHTML=d.notice?'<p class="notice">'+esc(d.notice)+'</p>':"";
+  $("nav").innerHTML=d.nav||""; $("body").innerHTML=d.html||"";
+  spy();
+}
+function spy(){var t=[].slice.call(document.querySelectorAll('nav.tabs a[href^="#"]'));if(!t.length)return;
+  function f(){var y=window.scrollY+90,c=t[0];t.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s&&s.offsetTop<=y)c=a});
+  t.forEach(function(a){a.classList.toggle('on',a===c)})}
+  window.onscroll=f;f();}
+function load(){
+  return fetch("data/now.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null})
+    .then(function(d){if(d)show(d);return d}).catch(function(){return null});
+}
+function status(h){$("status").innerHTML=h}
+function setBusy(b){$("run").disabled=b;$("run").textContent=b?"⏳ 모으고 요약하는 중…":"⚡ 지금 최신 뉴스 요약하기"}
+function wait(since){
+  setBusy(true); clearInterval(timer);
+  var tick=function(){
+    var s=Math.round((Date.now()-since)/1000);
+    status("<b>새 뉴스를 모으고 요약하는 중이에요</b> ("+Math.floor(s/60)+"분 "+(s%60)+"초). 보통 2~4분 걸려요. 이 화면을 닫아도 계속 진행돼요.");
+    if(s%15===0) load().then(function(d){
+      if(d&&Date.parse(d.generated_at)>=since-5000){clearInterval(timer);localStorage.removeItem(PEND);setBusy(false);
+        status("✅ <b>방금 새로 정리했어요.</b> 아래로 내려 보세요.");}
+    });
+    if(s>600){clearInterval(timer);localStorage.removeItem(PEND);setBusy(false);
+      status('⚠️ 10분이 지나도 안 끝났어요. <a href="https://github.com/'+REPO+'/actions/workflows/'+WF+'" target="_blank" rel="noopener">진행 상황 보기</a>');}
+  };
+  tick(); timer=setInterval(tick,1000);
+}
+function run(){
+  var tok=localStorage.getItem(KEY);
+  if(!tok){$("setup").style.display="block";status("버튼을 쓰려면 처음 한 번만 아래 열쇠를 넣어 주세요.");return}
+  setBusy(true); status("실행 요청 보내는 중…");
+  var since=Date.now();
+  fetch("https://api.github.com/repos/"+REPO+"/actions/workflows/"+WF+"/dispatches",{method:"POST",
+    headers:{"Authorization":"Bearer "+tok,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"},
+    body:JSON.stringify({ref:"main"})}).then(function(r){
+      if(r.status===204||r.status===200){localStorage.setItem(PEND,String(since));wait(since);return}
+      setBusy(false);
+      if(r.status===401||r.status===403||r.status===404){$("setup").style.display="block";
+        status("⚠️ 열쇠가 안 맞거나 기한이 지났어요 (오류 "+r.status+"). 아래에서 새 열쇠를 넣어 주세요.");}
+      else status("⚠️ 실행 요청 실패 (오류 "+r.status+"). 잠시 뒤 다시 눌러 주세요.");
+    }).catch(function(){setBusy(false);status("⚠️ 인터넷 연결을 확인하고 다시 눌러 주세요.")});
+}
+$("run").onclick=run;
+$("save").onclick=function(){var v=$("tok").value.trim();if(!v)return;localStorage.setItem(KEY,v);$("tok").value="";$("setup").style.display="none";run()};
+$("forget").onclick=function(e){e.preventDefault();localStorage.removeItem(KEY);status("버튼 열쇠를 지웠어요.")};
+load().then(function(){var p=+localStorage.getItem(PEND);if(p&&Date.now()-p<600000)wait(p);});
+setInterval(function(){if(lastGen)$("when").textContent=$("when").textContent.replace(/\(.*\)/,"("+ago(lastGen)+" 정리)")},60000);
+})();
+</script>
+</body></html>
