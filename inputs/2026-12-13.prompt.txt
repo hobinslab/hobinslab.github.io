@@ -28,140 +28,141 @@
 섹션 순서와 section_id 는 그대로 유지하세요.
 
 ===== 섹션: 한국 (section_id: kr) =====
-[1] (5개 언론: MBC 뉴스, 경향신문, 연합뉴스, 제민일보, 한겨레)
-제목: 세르비아 화약공장 연쇄 폭발로 최소 11명 숨져…“사보타주 배제 안 해”
-소개: 관련 보도: 모두가 잠든 새벽 3시 ‘쾅쾅쾅’ 연쇄 폭발···세르비아 폭약 제조 공장서 대규모 폭발, 300여 명 부상 (경향신문) / 세르비아 군수공장 연쇄 폭발 참사…부상자 최대 600명 이상 추정 (제민일보) / 세르비아 폭약 공장서 대규모 폭발로 700여명 사상 (MBC 뉴스) / 세르비아 공장 폭발 11명 사망·1600명 부상…"사보타주도 의심"(
-[2] (5개 언론: 뉴데일리, 뉴시스, 마켓인, 연합뉴스, 파이낸셜뉴스)
-제목: 밴스 "부의 불평등 해결을"…보수진영선 "사회주의자냐" 비판도
-소개: 관련 보도: 美부통령 "공화당, 경제 불평등 해결 못하면 미국서 혁명 일어날 것" (뉴시스) / 밴스, 2028년 대선 출마 새해 검토 … 루비오도 가능성 열어둬 (뉴데일리) / 밴스 "진지한 고민"·루비오 '마라톤 회견'…대권경쟁 꿈틀 (파이낸셜뉴스) / 보수가 불평등 외면하면 혁명 온다…밴스의 경고 (마켓인)
-[3] (5개 언론: KBS 뉴스, MBC 뉴스, 머니투데이, 연합뉴스, 연합뉴스TV)
-제목: 트럼프 "12세라 사람 죽이고 18개월형" 소년범 처벌 강화 촉구
-소개: 관련 보도: [크랩] 뉴욕 10대들은 왜 중국인 요리사를 집단 폭행했을까? (KBS 뉴스) / 미 전역서 피살 이민자 재키 량 추모…"아시아인 생명도 소중" (연합뉴스TV) / [특파원 시선] 3달러의 자유, 뉴욕 지하철의 불안 (연합뉴스) / 케이팝 스타들, 차별과 혐오의 '개소리'를 내친다 [iZE 포커스] (머니투데이)
-[4] (5개 언론: 경향신문, 동아일보, 세계일보, 연합뉴스, 조선일보)
-제목: 조희대 탄핵 뒤 누가 웃나…헌재 결론 늦어질수록 민주당에 유리?
-소개: 관련 보도: 민주당, 대학가 조희대 탄핵 반대 시국선언에 “취지 부합 안 해···정당한 견제 장치” (경향신문) / 대학 이어 고교서도 시국선언…“이게 그대들 외치던 국민정부냐” (동아일보) / ‘曺 탄핵’ 비판 여론에… 민주 “취지 오해” vs 국힘 “기상천외한 ‘마일리지 탄핵’” (세계일보) / '曺탄핵'에 국힘 내홍 잠잠…張강경투쟁에 비당권파도 일단 
-[5] (5개 언론: 마켓인, 매일경제 마켓, 연합뉴스, 연합뉴스TV, 연합인포맥스)
-제목: 트럼프, G20 마지막 날 시진핑과 만찬…미중 무역휴전 연장 등 논의
-소개: 관련 보도: 트럼프, G20서 15일 시진핑과 만찬…백악관 "별도 발표 없다"(종합) (연합뉴스) / 트럼프, G20서 시진핑과 별도 만찬…무역 상황 점검 (연합인포맥스) / 中, 미중 정상회담 앞두고 미국산 수수 구매재개…11개월來 최대 (매일경제 마켓) / 中 '수수 35만t' 구매·美 '배터리 관세'...회담 전야 ‘동상이몽’ (마켓인)
-[6] (5개 언론: MBC 뉴스, YTN, 뉴스1, 연합뉴스, 한겨레)
-제목: 후티 반군, 예멘 아덴 공격…"선박 나포에 보복"
-소개: 관련 보도: 사우디 공습에 후티 보복 경고...이란은 가스난에 또 '셧다운' (YTN) / 사우디·후티 충돌 격화‥빈살만, G20 참석 취소 (MBC 뉴스) / 킹덤타워의 연기와 동맹의 딜레마 [코즈모폴리턴] ​ (한겨레) / 빈살만, 美 G20 정상회의 불참…"사우디 안보 직접 감독" (뉴스1)
-[7] (5개 언론: 동아일보, 서울경제, 연합뉴스TV, 주간조선, 중앙일보)
-제목: 파타야 콘도서 2주 지난 한국인 여성 시신…20대 한국인 남성 체포
-소개: 관련 보도: 파타야 콘도서 韓 여성 숨져…2주간 시신 옆에서 지낸 남성 체포 (동아일보) / “시신과 함께 2주를”…태국서 한국인 추정 女 사망, 韓남성 체포 (중앙일보) / 태국 파타야 콘도서 숨진 韓 여성…달아난 20대 한국인 男 잡고 보니 ‘인터폴 적색수배자’였다 (서울경제) / 태국 파타야서 30대女 시신과 2주 지낸 20대 한국男…체포 후에도 미소
-[8] (5개 언론: KBS 뉴스, 국제신문, 뉴스1, 뉴시스, 연합뉴스)
-제목: 내일(13일) 남부·동해안 또다시 눈비…강원 산지 최대 30cm 대설
-소개: 관련 보도: 강원 산지 모레까지 40㎝ 이상 폭설…"시설물 피해 주의해야" (연합뉴스) / [오늘의 날씨]대구·경북(13일, 일)…곳에 따라 눈·비, 낮 8~13도 (뉴스1) / 대구·경북 내륙 오전 영하권…낮 기온 7~12도 (뉴시스) / 13일 전국 대체로 흐리고 비, 부산 경남도 비소식 있어 (국제신문)
-[9] (5개 언론: 경향신문, 뉴시스, 에너지경제신문, 연합뉴스, 지디넷코리아)
-제목: 李대통령, '모두의 AI' 출시에 "모두의 아이, 함께 키워가야"
-소개: 관련 보도: 이 대통령 “‘모두의 AI’는 우리 모두의 아이, 함께 잘 키워가자” (경향신문) / 내주 출시하는 ‘모두의 AI’…에이전트 범람 속 무사 안착할까 (에너지경제신문) / 플랫폼 차단 뚫고 기차표 예매한 AI…공정경쟁·피해구제 기준은 언제[춘추전국 AI비서 ③] (뉴시스) / "빅테크 버티는데 왜 세금 쓰나"...'모두의 AI'가 필요한 이유 (
-[10] (5개 언론: MBC 뉴스, 뉴시스, 제민일보, 조선일보, 한겨레)
-제목: 일요일, 제주·남부지방에 또 겨울비…강원 산지엔 30㎝ 이상 폭설
-소개: 관련 보도: 충남권 아침엔 0도 안팎…고기압 가장자리 들어 흐려져 (뉴시스) / 일요일 13일 제주 비 오전으로 앞당겨…강원 산지엔 밤부터 눈 (제민일보) / 돌아온 영하권 추위...내일부터 다시 전국 곳곳 눈·비 (조선일보) / [날씨] 전국 강한 바람‥강원·남부에는 눈 (MBC 뉴스)
-[11] (5개 언론: KBS 뉴스, MBC 뉴스, YTN, 문화일보, 시사매거진)
-제목: 경찰, '3명 사상' 약수역 돌진사고 운전자 구속영장 신청
-소개: 관련 보도: [속보]‘3명 사상’ 약수역 돌진 60대 운전자 “급발진” 주장…구속영장 (문화일보) / 수원 인계동에서 승용차가 보행자 추돌...1명 부상 (YTN) / 60대 몰던 승용차 인도 돌진…보행자 2명 숨지고 1명 중상 (KBS 뉴스) / 인도로 돌진한 자동차, 국민은 언제까지 목숨을 걸고 걸어야 하는가? (시사매거진)
-[12] (5개 언론: MBC 뉴스, 국민일보, 연합뉴스, 주간경향, 한겨레)
-제목: 한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류
-소개: 관련 보도: “형님 한준호입니다”···민주 14일 한준호 청문보고서 채택 (주간경향) / "지지율 20%대로 떨어질라"…與, 한준호 논란에 '속앓이' (연합뉴스) / 이력 과장 풍자한 ‘한주노 놀이’ 사이트⋯“평범한 일상을 화려한 스펙으로!” (국민일보) / 국힘 "강금실, 청문회서 무능한 민낯 확인‥물러나야" (MBC 뉴스)
+[1] (5개 언론: JTBC, 뉴시스, 문화일보, 서울신문, 한국경제)
+제목: 이재명 대통령 "성남집 근저당 비판, 명예훼손"
+소개: 관련 보도: [속보]李 “불법 부동산 투기, 전담 기구 설치…예외없는 형사처벌” (문화일보) / 李 “불법 투기 이익 이상 환수”… 부동산감독원 지연에 ‘전담팀’ 먼저 가동 (서울신문) / 이 대통령 "서울 주요지역 내년 종부세 줄어들 것"…집값 정상화 강조 (JTBC) / 이 대통령 "분당주택 근저당권 설정, 비난할 이유 없는 정상적 시장거래" (뉴시스)
+[2] (5개 언론: 경향신문, 뉴스1, 동아일보, 마켓인, 세계일보)
+제목: 마윈처럼 AI 기업도 철퇴?…中상하이 당서기 숙청 뒤 'AI 갈등'
+소개: 관련 보도: 中 사정 칼날 지방정부·군부로 확대 (세계일보) / ‘시진핑 후계자 후보’ 천지닝 낙마 후…후임에 장궈칭 부총리 (경향신문) / "문제 서적 읽은 것도 사유"…中충칭시 前고위간부 당적·공직 박탈 (뉴스1) / 中 상하이 당서기에 장궈칭 부총리…당대회 앞두고 안정 택해 (동아일보)
+[3] (5개 언론: KBS 뉴스, 뉴시스, 머니투데이, 인천일보, 조선일보)
+제목: 李, G20 순방 출국… 트럼프와 회담 성사 주목
+소개: 관련 보도: 환송객들과 인사하는 이재명 대통령 부부 (뉴시스) / 이재명 대통령, 미국-페루 순방…인천 바이오·경기 반도체도 기회 모색 (인천일보) / 이 대통령, 미국 G20 참석차 출국…한미 정상회담 성사 주목 (KBS 뉴스) / 李 대통령, G20 참석차 미국行…"불확실성 극복·새 성장동력 논의" (머니투데이)
+[4] (5개 언론: BBC, GeekNews, 경향신문, 동아일보, 마켓인)
+제목: 미국 덮친 IT 장애에 사재기·여행 취소···사이버 공격도 재난 변수로
+소개: 관련 보도: “통조림 사재기”…전쟁도 아닌데 생필품 쟁이는 美, 왜? (마켓인) / AI가 해킹하고 해킹당하는 시대…생산 설비까지 노린다 (동아일보) / ARTEX: AI 자율 침투 테스트 시스템 (GeekNews) / 'AI 해킹 대재앙'이 벌어진다면? … 대비 방법은? (BBC)
+[5] (5개 언론: MBC 뉴스, 경향신문, 국민일보, 문화일보, 한겨레)
+제목: 한준호 “피부과·스폰서·유흥업소 영상 의혹 사실무근…책임 묻겠다”
+소개: 관련 보도: “여론 최악” 지지율 20% 찍을까…청문회 후 더 나빠진 한준호 여론에 여당 내에서도 비토론 (경향신문) / ‘대통령의 입’ 김남준 “한준호, 중대 비리 없어”…野는 “이제 대통령 문제” (문화일보) / 이재명·한준호, 나란히 ‘허위 선동’에 경고글 (국민일보) / '친명' 일부, 한준호 임명 요구‥"중대한 불법·비리 없어" (MBC 뉴스)
+[6] (5개 언론: MBC 뉴스, 경향신문, 뉴시스, 머니투데이, 연합뉴스)
+제목: '약수역 돌진 사고' 피의자 60대 남성 구속심사 "죄송하다"
+소개: 관련 보도: [속보]보행자 2명 사망 약수역사거리 사고 운전자 구속···“도주 우려” (경향신문) / '3명 사상' 약수역 돌진 60대 운전자 "급발진 아닌듯…죄송하다" (연합뉴스) / '3명 사상' 약수역 운전자 영장실질심사 출석 (뉴시스) / '약수역 3명 사상' 60대 운전자, 급발진 주장 번복…"정말 죄송" (머니투데이)
+[7] (5개 언론: KBS 뉴스, 경향신문, 동아일보, 연합뉴스, 연합뉴스TV)
+제목: ‘힙불교’ 열풍도 도로아미타불···불교 신자 20년 만에 반토막, 10명 중 7명 50세 이상
+소개: 관련 보도: 국민 3명 중 2명 “종교 없어”…10년 새 9.1%p 뚝 (KBS 뉴스) / 10년새 개신교 123만명-천주교 58만명 줄어 (동아일보) / 불교 인구 10명 중 7명은 50세 이상…20년만에 신자도 '반토막' (연합뉴스) / 불교 신자 10년 새 32% 급감…고령화도 뚜렷 (연합뉴스TV)
+[8] (5개 언론: BBC, MBC 뉴스, 동아일보, 연합뉴스, 전자신문)
+제목: 피살된 요리사 량제차이 유족, 연대 촉구...미국 전역서 추모 집회
+소개: 관련 보도: “12세든 100세든 범죄자는 대가 치러야”…중국계 살인 촉법소년에 美 분노 (동아일보) / [특파원 시선] 3달러의 자유, 뉴욕 지하철의 불안 (연합뉴스) / 트럼프 "12세라 사람 죽이고 18개월형" 소년범 처벌 강화 촉구 (MBC 뉴스) / 쓰러진 여학생 얼굴까지 걷어찼다… 美 지하철 살인 혐의 13세 소년, 6개월 전에는 집단 괴롭힘 (
+[9] (5개 언론: MBC 뉴스, 뉴스1, 마켓인, 연합뉴스, 제민일보)
+제목: 트럼프 "푸틴, G20 정상회의에 화상으로 참석"
+소개: 관련 보도: 트럼프 "푸틴, 美 G20 정상회의에 화상으로 참석" (MBC 뉴스) / 푸틴, 미국 G20 정상회의 원격 참여…트럼프 “줌 통해 회의 참석” (제민일보) / 트럼프 "푸틴 G20 화상 참석"…젤렌스키는 배제 (마켓인) / [속보] 트럼프 "푸틴, 美 G20 정상회의에 화상으로 참석"-로이터 (뉴스1)
+[10] (5개 언론: MBC 뉴스, 경기일보, 뉴스1, 동아일보, 연합뉴스)
+제목: 남친 폭행 피해 3층서 뛰어내린 30대 여성 숨져…남친 징역 7년
+소개: 관련 보도: 연인 위협해 추락사 이르게 한 30대 징역 7년 선고 (MBC 뉴스) / 평택서 폭행·협박해 동거 연인 추락·사망 야기한 30대...1심서 징역 7년 (경기일보) / 남친 폭행 피하려다 추락사…가해 30대男에 징역 7년 (동아일보) / 연인 폭행 피하려던 30대 여성 추락사…가해자 징역 7년 (연합뉴스)
+[11] (5개 언론: YTN, 동아일보, 마켓인, 연합뉴스, 한겨레)
+제목: 세르비아 화약공장 연쇄 폭발로 최소 11명 숨져…러시아 배후설 증폭
+소개: 관련 보도: 세르비아 방산공장 대폭발로 마을 쑥대밭…러 파괴 공작설 증폭 (마켓인) / 폭격 당한 듯 참혹한 폐허로...공장 대폭발에 1,700여 명 사상 [자막뉴스] (YTN) / [그래픽] 세르비아 폭발물 제조공장 폭발 사고 발생 (연합뉴스) / 세르비아 폭약 공장 폭발 1300여명 부상…소방관 등 최소 7명 사망 (동아일보)
+[12] (5개 언론: OhmyNews, 뉴스1, 뉴시스, 연합인포맥스, 제민일보)
+제목: "네타냐후, 아이젠코트에 이란 즉시 공격 촉구…인수인계차 만나"
+소개: 관련 보도: 네타냐후 물러난 이스라엘, 과연 달라질까 (OhmyNews) / 이스라엘, 주미 대사에 론 프로소르 발탁…아이젠코트 취임 직후 인선 (제민일보) / 이스라엘 텔아비브에서 주말 신정부 찬· 반시위 동시에 발생 (뉴시스) / 19년 만에 떠난 네타냐후, 이란전쟁 달라질까…"위험선호 전환점" (연합인포맥스)
 
 ===== 섹션: 미국 (section_id: us) =====
-[13] (5개 언론: AP News, FOX6 News Milwaukee, NBC News, The New York Times, WSJ)
-제목: Gunman Kills One in Milwaukee Mosque Shooting
-소개: 관련 보도: LIVE UPDATES | Milwaukee Islamic Dawah Center shooting: 2 dead, 1 hurt (FOX6 News Milwaukee) / A 21-year-old volunteered to stand watch. His community says he saved countless lives during deadl
-[14] (5개 언론: Al Jazeera, BBC, Inquirer.net, Reuters, The Independent)
-제목: Pregnant woman and husband among nine killed in Israeli attacks on Gaza
-소개: 관련 보도: Gaza doctors save baby delivered from mother killed in Israeli air strike (BBC) / Gaza doctors save baby after mother killed in Israeli airstrike (The Independent) / Palestinian basketball play
-[15] (5개 언론: ABC7 New York, CNN, NPR, The Boston Globe, The New York Times)
-제목: Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway
-소개: 관련 보도: Rallies and vigils being held coast-to-coast to demand justice in fatal NYC subway beating of Jacky Liang (CNN) / Thousands gather in Boston to mourn Chinese chef fatally beaten on NYC subway (
-[16] (5개 언론: AP News, CBS News, CNN, Reuters, The New York Times)
-제목: Blasts at Serbian explosives plant kill 11, injure more than 1,700
-소개: 관련 보도: ‘As if an atomic bomb had hit’: What we know about the blasts that destroyed a Serbian explosives factory (CNN) / At least 11 killed, more than 1,700 injured after huge blast at explosives fact
-[17] (5개 언론: Al Jazeera, New York Post, The Economist, The Guardian, USA Today)
-제목: AOC preps for big-money Senate race after staggering $690M spent in Texas race: ‘Plenty of foolish billionaires’
-소개: 관련 보도: Which Democrats might run for president in 2028? (The Guardian) / Gavin Newsom is a fighter. Is that what America wants? (The Economist) / NY Republicans are eager to challenge AOC for Senate s
-[18] (5개 언론: Axios, Haaretz, Reuters, The New York Times, The Washington Post)
-제목: Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.
-소개: 관련 보도: Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power (Reuters) / Israelis take to streets after election of Eisenkot in support and protest (The Washington Post) / Tr
-[19] (5개 언론: Nacionale, The Economic Times, The New York Times, Yahoo, ИФЗ РАН)
-제목: ICE Claims Authority to Investigate Its Own Shootings
-소개: 관련 보도: Leak Exposes Secret Memo About ICE Shooting Investigations (Yahoo) / Why Ice Investigating Its Own Shootings Breaks Public Trust (ИФЗ РАН) / 'Was the shooting just a fault?': Mullin faces tough
-[20] (5개 언론: Barron's, MarketWatch, The Motley Fool, The New York Times, Yahoo Finance)
-제목: Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress?
-소개: 관련 보도: Nvidia’s Stock Erases Gains Since Jensen Huang’s Return (The New York Times) / Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 (Yahoo Finance) / Why Nvidia Stock’s Jensen Hu
-[21] (5개 언론: France 24, HuffPost, NOTUS, Politico, WPBF)
-제목: Trump invited world leaders to his Doral resort. Many said no.
-소개: 관련 보도: Weakened Trump seeks to bedazzle G20 at his golf club (France 24) / The G20 Summit Is Set To Be Trump's Latest Cash Cow (HuffPost) / Trump’s Plan to Host Leaders at Doral Was an Outrage — Until
-[22] (5개 언론: Al Jazeera, BBC, CNN, NPR, Reuters)
-제목: Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile
-소개: 관련 보도: Catalan separatist Carles Puigdemont returns to Spain after years of self-imposed exile (CNN) / Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from
-[23] (5개 언론: AP News, CNBC, Politico, The Economist, The Hill)
-제목: Here’s why 14 senators voted ‘no’ on the House-backed government funding bill
-소개: 관련 보도: Trump signs funding bill to avoid government shutdown (CNBC) / Trump signs 3-month funding stopgap to avoid holiday shutdown (Politico) / A budget brawl exposed deep divides among Republicans (
-[24] (5개 언론: CBS News, CNN, Fox News, Rolling Stone, The New York Times)
-제목: Federal prosecutors seek life sentence for Luigi Mangione, liken UnitedHealthcare CEO murder to terrorism
-소개: 관련 보도: Brian Thompson's Family Describes Grieving His Death While People Celebrated His Murder (Rolling Stone) / Luigi Mangione: Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an 
+[13] (5개 언론: AP News, Al Jazeera, ClickOnDetroit | WDIV Local 4, FOX6 News Milwaukee, The Washington Post)
+제목: Mosque shooting victim was working his first day as a volunteer security guard
+소개: 관련 보도: LIVE UPDATES | Milwaukee Islamic Dawah Center shooting: 2 dead, 1 hurt (FOX6 News Milwaukee) / 19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police sa
+[14] (5개 언론: CBS News, Demokratis.co.id, New York Post, The Sun, Yahoo)
+제목: A NJ woman vanishes on a holiday trip. Police say her fiancé used a suitcase to conceal her body.
+소개: 관련 보도: The Missing Fiancée (Yahoo) / Chilling video shows entrepreneur dragging suitcase in Hollywood hours after fiancee vanished (New York Post) / Chilling moment killer, 39, drags ‘fiancee, 22, in 
+[15] (5개 언론: CBS News, NBC News, Reuters, The New York Times, WTOP News)
+제목: Judge issues order keeping East Potomac golf course open indefinitely
+소개: 관련 보도: Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course (The New York Times) / Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington re
+[16] (5개 언론: AP News, BBC, CNN, Reuters, The Guardian)
+제목: Rescuers capture an elusive tiger after a frustrating 8-day search in southern India
+소개: 관련 보도: Escaped tiger recaptured alive in India after a week on loose (BBC) / Escaped tiger in India captured alive after search involving drones and elephants (The Guardian) / Escaped killer tiger, In
+[17] (5개 언론: CBS News, CNN, NBC News, Politico, The Guardian)
+제목: Republicans win last 2 House seats of midterms in Louisiana runoffs, CBS News projects
+소개: 관련 보도: Republicans will win two Louisiana House seats, CNN projects, delivering rare victory for GOP’s redistricting efforts (CNN) / Louisiana House District 5 General Election Runoff 2026 Live Result
+[18] (5개 언론: AP News, BBC, CTV News, Politico, WSJ)
+제목: Canada and India will cut or eliminate most bilateral tariffs, Carney says
+소개: 관련 보도: Trump's tariff war fuels Canada’s reset with India (Politico) / Canada and India reach free trade deal as Modi echoes Carney’s Davos message (AP News) / PM Carney announces conclusion of Canada
+[19] (5개 언론: AP News, CNN, FOX 5 New York, NBC News, The New York Times)
+제목: Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack
+소개: 관련 보도: What We Know About Liang Jiecai’s Fatal Subway Attack (The New York Times) / Rallies and vigils across America demand justice in fatal NYC subway beating of Jacky Liang (CNN) / GoFundMe for Bro
+[20] (5개 언론: Al Jazeera, CNN, Haaretz, The New York Times, The Times of Israel)
+제목: 30 arrested as right-wing protest blocks Tel Aviv highway for 5 hours; Netanyahu: ‘We’re just getting started’
+소개: 관련 보도: Israelis hail ‘miracle’ at Hostages Square rally after Eisenkot unseats Netanyahu (CNN) / Thousands Heed Netanyahu’s Call to Protest Israel’s New Government (The New York Times) / Israelis hold
+[21] (5개 언론: Al Jazeera, CNBC, NBC News, The Guardian, The Hill)
+제목: Vance draws Trump-Reagan economic parallels, says globalism era ‘is over’
+소개: 관련 보도: JD Vance warns CEOs that growing economic inequality will lead to US socialism (The Guardian) / US’s Vance tells CEOs that ‘era of globalism is over’ (Al Jazeera) / Vance tells Fortune 100 CEOs
+[22] (5개 언론: CNBC, Federal News Network, PBS, Politico, The Economist)
+제목: Trump signs bill that keeps the government open and averts shutdown
+소개: 관련 보도: A budget brawl exposed deep divides among Republicans (The Economist) / Trump signs funding bill to avoid government shutdown (CNBC) / Senate passes stopgap bill to keep government open, sends 
+[23] (5개 언론: BBC, CBS News, CNN, The Guardian, The New York Times)
+제목: Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion
+소개: 관련 보도: Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates (The Guardian) / At least 11 killed, more than 1,700 injured after huge blasts at explosives factory in Ser
+[24] (1개 언론: NPR)
+제목: New law bans Japanese princess from becoming empress, prompting protests
+소개: Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.
 
 ===== 섹션: 일본 (section_id: jp) =====
-[25] (5개 언론: TBS NEWS DIG, Yahoo!ニュース, テレ朝NEWS, 時事ドットコム, 読売新聞)
-제목: 死亡の３等陸尉が「私的訓練」で骨折の際、指導役「一人で山歩きで転んだことにしろ」と口止め指示
-소개: 관련 보도: 死亡の３等陸尉が「私的訓練」で骨折の際、指導役「一人で山歩きで転んだことにしろ」と口止め指示（読売新聞オンライン） (Yahoo!ニュース) / 問われる私的訓練「黙認」姿勢 実態把握遅く・陸自隊員死亡事件―防衛省 (時事ドットコム) / 拷問想定した“訓練”か 「いじめのようだった」20代の陸自隊員が死亡 長野・松本市の山中で「私的な訓練」参加 (TBS NEWS DIG) / 「
-[26] (5개 언론: Yahoo!ニュース, 時事通信ニュース, 産経ニュース, 西日本新聞me, 読売新聞)
-제목: 米中首脳会議はＧ２０最終日に「少人数の夕食会」「台本がない会合になる」とホワイトハウス（読売新聞オンライン）
-소개: 관련 보도: 米中首脳会議はＧ２０最終日に「少人数の夕食会」「台本がない会合になる」とホワイトハウス (読売新聞) / トランプ氏、習氏を特別扱い 15日に夕食会 今年4回目の会談で貿易休戦やAI協議へ (産経ニュース) / トランプ大統領と習近平国家主席＝11月、深セン（ロイター＝共同） - 米中首脳、15日に夕食会 今年4回目、対話姿勢鮮明 - 写真・画像(1/1) (西日本新聞me) / １
-[27] (5개 언론: Yahoo!ニュース, 大分合同新聞, 日本経済新聞, 西日本新聞me, 読売新聞)
-제목: 117年稼働 世界遺産クレーン停止
-소개: 관련 보도: 世界遺産に登録 日本初の電動クレーン「ジャイアント・カンチレバークレーン」の構造調査 (読売新聞) / 三菱重工、長崎造船所の世界遺産クレーン上部が地上に 老朽化で調査 (日本経済新聞) / 作業を見守る人々 - 「世界遺産」長崎市の巨大クレーンのアーム65年ぶり取り外し【比較写真】 - 写真・画像(6/6) (西日本新聞me) / 世界遺産クレーン取り外し (大分合同新聞)
-[28] (5개 언론: TBS NEWS DIG, Yahoo!ニュース, 毎日新聞, 産経ニュース, 西日本新聞me)
-제목: 北朝鮮、日本を「重要標的」に 12月の重要会議で決定と表明
-소개: 관련 보도: 北朝鮮、日本のミサイル拠点「標的」 北海道配備に反発（ロイター） (Yahoo!ニュース) / 北朝鮮高官 北海道の長射程ミサイル配備を批判「重要な標的に指定するしかない」と警告 (TBS NEWS DIG) / 「25式高速滑空弾」の発射車両＝6月、静岡県の東富士演習場 - 北海道ミサイル配備に反発 北朝鮮、対抗措置を警告 - 写真・画像(1/1) (西日本新聞me) / 北朝鮮「
-[29] (5개 언론: Yahoo!ニュース, 日テレNEWS NNN, 時事ドットコム, 朝日新聞, 産経ニュース)
-제목: 東京・足立区の住宅で女性死亡、殺人事件とみて捜査 港区で自殺の知人男性が関与か
-소개: 관련 보도: 住宅で女性死亡 自殺の男性関与か (Yahoo!ニュース) / 【速報】集合住宅で女性が死亡しているのが見つかる 何らかの事件に巻き込まれた可能性 東京・足立区（2026年12月12日掲載） (日テレNEWS NNN) / 集合住宅一室に女性の遺体、複数の刺し傷 警視庁が殺人事件で捜査 [東京都] (朝日新聞) / 集合住宅で女性遺体 頭や胸に複数刺し傷―警視庁：時事ドットコム (時
-[30] (5개 언론: TBS NEWS DIG, Yahoo!ニュース, 四国新聞, 朝日新聞, 毎日新聞)
-제목: 涙あり笑いありの“ノーベル硤合劇場” 手に時刻を書いて熱弁、漢字の書き間違いに大慌て 感謝語り涙ぐむ場面も 大忙しの1週間
-소개: 관련 보도: ノーベル化学賞・硤合憲三さん 一夜明け会見「メダルはずいぶん重い」「今後も研究を続けていく」 (TBS NEWS DIG) / メダルの重み「背負っていく」 ノーベル賞・硤合さん会見 (朝日新聞) / ☆（石ヘンに峡の旧字体のツクリ）合氏「憧れが続く社会に」／ノーベル行事終え帰国の途へ (四国新聞) / 毎小ニュース：科学 硤合憲三さんにノーベル化学賞授与 (毎日新聞)
-[31] (5개 언론: CNN.co.jp, FNNプライムオンライン, Yahoo!ニュース, 時事ドットコム, 読売新聞)
-제목: 米ミルウォーキーのモスク駐車場で銃撃、１人死亡…容疑者はインターネットでライブ配信か
-소개: 관련 보도: かぎ十字を付けた男がモスク襲撃、1人殺害した後警備員に射殺される 米（ＡＦＰ＝時事） (Yahoo!ニュース) / 米ミルウォーキーのイスラム教施設で銃撃 1人死亡、1人負傷 イスラム教徒を狙い撃ちか (CNN.co.jp) / モスクで銃撃、１人死亡 容疑者は射殺―米中西部 (時事ドットコム) / イスラム教施設で銃撃 2人死傷 教徒狙ったヘイトクライムか アメリカ (FNNプライ
-[32] (5개 언론: Yahoo!ニュース, au Webポータル, テレ朝NEWS, 四国新聞, 読売新聞)
-제목: 愛媛県沖の小型機墜落事故、海底で機体発見…調査官「通常であれば事故になる状況ではないと思われる」
-소개: 관련 보도: 【墜落事故】水深66メートル付近の海底で小型航空機の機体発見 3人の捜索続く (au Webポータル) / 海底で墜落した小型機発見 行方不明3人の捜索続く（FNNプライムオンライン（フジテレビ系）） (Yahoo!ニュース) / 突如不明、調査長期化か｜四国新聞WEB朝刊 (四国新聞) / 大分空港離陸の小型機墜落事故 愛媛沖の海底から“機体” (テレ朝NEWS)
-[33] (5개 언론: Yahoo!ニュース, au Webポータル, 時事ドットコム, 産経ニュース, 西日本新聞me)
-제목: 米、日本の防衛費増額方針を評価 ３．５％へ道筋「心強い」：時事ドットコム
-소개: 관련 보도: 防衛省「相手は財務省ではなく官邸だった」 屈辱の「56兆円」指示、防衛費6週間の攻防 岐路の国防 (産経ニュース) / 有識者会議「崩れない国」へ強化要請 防衛産業に国が関与、安保環境の理解促進 (西日本新聞me) / 「極めて危険な戦争前夜」小川淳也氏、防衛費増額に危機感…回避の鍵は「経済の相互依存」（産経新聞） (Yahoo!ニュース) / アメリカのトランプ政権 日本の防衛費増
-[34] (4개 언론: TBS NEWS DIG, Yahoo!ニュース, テレ朝NEWS, 朝日新聞)
-제목: セルビア 防衛産業の工場で大規模爆発相次ぐ 11人死亡 1600人以上けが
-소개: 관련 보도: セルビアの工場で大規模爆発 11人死亡、1600人以上負傷 (Yahoo!ニュース) / セルビアの爆薬製造工場で大規模爆発 死傷者1700人以上 (朝日新聞) / セルビアの工場で爆発、数百人負傷－「極めて大きな惨事」と当局者 (TBS NEWS DIG)
-[35] (4개 언론: TBS NEWS DIG, Yahoo!ニュース, au Webポータル, ウェザーニュース)
-제목: 明日12月13日(日)の天気予報 西から天気は下り坂 関東も夜は雨に
-소개: 관련 보도: 【警報級大雨と暴風】おそれ 低気圧が九州通過 九州北部は暴風 九州南部は大雨【１時間ごとの雨と風シミュレーション13日（日）14日（火）】気象庁「解説情報」福岡・佐賀・長崎・大分・熊本・宮崎・鹿児島 (TBS NEWS DIG) / 13日～14日 太平洋側で大雨の恐れ (Yahoo!ニュース) / 「南岸低気圧」が日本の南海上を通り13日(日)は西日本で雨の一日に 九州南部では土砂
-[36] (1개 언론: 日本経済新聞)
-제목: 米テック囲うアイルランド、税収10年で2倍 対日黒字も膨らむ
+[25] (5개 언론: CNN.co.jp, Yahoo!ニュース, ダイヤモンド・オンライン, 日本経済新聞, 読売新聞)
+제목: 「グローバリズムの時代終わった」「米国第一主義が成果」…バンス氏演説、左派伸長に危機感・次期大統領選に布石か
+소개: 관련 보도: 米副大統領 グローバリズムは終焉 (Yahoo!ニュース) / バンス米副大統領「グローバリズムは終焉」 左派への対抗訴え (日本経済新聞) / 米副大統領、AI企業経営者に労働者との「富の分配」促す | The Wall Street Journal発 (ダイヤモンド・オンライン) / G20サミットに先駆け、米フロリダ州ドラルで企業経営者に向けて講演するバンス副大統領 (CNN.
+[26] (5개 언론: Nippon.com, TBS NEWS DIG, Yahoo!ニュース, 毎日新聞, 産経ニュース)
+제목: 南京事件式典 演説で日本批判が増
+소개: 관련 보도: 「日本の軍国主義復活認めず」＝南京事件８９年で追悼式典―中国 (Nippon.com) / 「南京事件」から89年 中国・南京市で追悼式典 「30万人が犠牲に」と改めて強調 日本大使館「反日感情が特に高まりやすい」と安全確保呼びかけ (TBS NEWS DIG) / 中国、南京事件89年に合わせ「歴史歪曲」と日本を非難 原爆資料館の表記や生成AI巡り (産経ニュース) / 南京事件8
+[27] (5개 언론: Yahoo!ニュース, 日本経済新聞, 毎日新聞, 西日本新聞me, 読売新聞)
+제목: 米中間選挙の全議席確定 大勝の民主党、下院で36年ぶり260議席
+소개: 관련 보도: 米中間選挙 下院の全議席が確定 (Yahoo!ニュース) / 佐伯啓思さん - 米中間選挙「対立は上下」 「普通の人」守る価値とは - 写真・画像(1/1) (西日本新聞me) / 米下院選、全議席確定 民主260議席で上下両院とも多数派奪取 (毎日新聞) / 米中間選挙の連邦下院選、未確定の２選挙区はいずれも共和党候補が勝利…民主党２６０議席・共和党１７５議席で確定 (読売新聞)
+[28] (5개 언론: TBS NEWS DIG, Yahoo!ニュース, テレ朝NEWS, 日本経済新聞, 読売新聞)
+제목: トランプ氏、ゼレンスキー氏に電話で「モスクワを訪れプーチン氏と直接交渉を」…ロシア寄り姿勢鮮明
+소개: 관련 보도: トランプ氏 ウ大統領に訪露要求か (Yahoo!ニュース) / トランプ氏「ゼレンスキー氏が停戦を妨害」、声荒らげ非難 英紙報道 (日本経済新聞) / トランプ氏「ウクライナが和平を妨げている」ゼレンスキー氏との電話会談で声荒げて非難 英フィナンシャル・タイムズ報じる (TBS NEWS DIG) / トランプ氏 ゼレンスキー氏を声荒らげ非難か 「プーチン氏はG20にオンライン参加」
+[29] (5개 언론: Yahoo!ニュース, マネクリ, 日本経済新聞, 株探, 沖縄タイムス社)
+제목: カニや和牛が格安 ワケは賞味期限
+소개: 관련 보도: 日経平均は荒い値動き AI投資の不透明感続く (日本経済新聞) / 今週の【早わかり株式市況】3週ぶり反落、AI投資懸念再燃でリスクオフ (株探) / 東京株が反落 2249円安 AI投資先行き懸念 (沖縄タイムス社) / （まとめ）日経平均は2,249円安の57,564円と大幅反落 来週は日銀金融政策決定会合 (マネクリ)
+[30] (5개 언론: FNNプライムオンライン, NHKニュース, TBS NEWS DIG, Yahoo!ニュース, 日テレNEWS NNN)
+제목: 刺殺された28歳女性、30代男の死亡直前に現場近くのコンビニで買い物 2人の関係や事件の経緯捜査 東京・足立区
+소개: 관련 보도: 集合住宅の女性遺体は28歳の住人 (Yahoo!ニュース) / 東京・足立区のアパートで女性死亡 胸や背中などに刺し傷 自殺した男性が事件に関与した可能性があるとみて捜査 (TBS NEWS DIG) / 足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査 (NHKニュース) / 集合住宅で28歳女性死亡 現場に“知人男性”のバッグ 東京・足立区（2026年12月12日掲載）
+[31] (5개 언론: NHKニュース, Yahoo!ニュース, テレ朝NEWS, 日経クロステック, 産経ニュース)
+제목: 全日空 会員向けサービス不正アクセスで停止 情報流出は調査中
+소개: 관련 보도: ANA 会員向けサービスを一時利用停止に 不正アクセスの疑いで 運航に大きな影響なし (テレ朝NEWS) / 全日空が会員向けサービスを一時停止、不正アクセスの試みを確認 マイル積算にも影響（ビジネス＋IT） (Yahoo!ニュース) / ANA不正アクセス検知、宅配便に遅れの恐れ 貨物受け付け停止 日本郵便・ヤマト・佐川 (産経ニュース) / ANAのマイレージシステムが停止、不正
+[32] (5개 언론: Yahoo!ニュース, au Webポータル, カナロコ, テレ朝NEWS, 読売新聞)
+제목: 一時漂流の「飛鳥II」 主発電機室内から出火 けが人や油の流出はなし
+소개: 관련 보도: 旅客船「飛鳥II」がエンジン不具合で一時漂流 けが人や油流出なし (Yahoo!ニュース) / 大型クルーズ船「飛鳥２」が相模湾で一時漂流、エンジンに不具合…乗客・乗組員にけがなし (読売新聞) / クルーズ客船「飛鳥Ⅱ」が相模湾で一時漂流 エンジンに不具合、けが人なし 動画 (カナロコ) / 「飛鳥II」が一時漂流 出火で電源喪失か (au Webポータル)
+[33] (5개 언론: TBS NEWS DIG, Yahoo!ニュース, テレ朝NEWS, 時事ドットコム, 読売新聞)
+제목: 問われる私的訓練「黙認」姿勢 実態把握遅く・陸自隊員死亡事件―防衛省：時事ドットコム
+소개: 관련 보도: 【“リンチのよう”】米軍特殊部隊のマネごとか？...元自衛隊員3人の証言/遺族「対面したときの傷は...」『追跡取材 news LOG』 (Yahoo!ニュース) / 死亡の３等陸尉が「私的訓練」で骨折の際、指導役「一人で山歩きで転んだことにしろ」と口止め指示 (読売新聞) / 現場に居合わせた隊員「いじめのようだった。頭に袋、拷問模した訓練」 自衛官死亡 (テレ朝NEWS) / 「
+[34] (5개 언론: CNN.co.jp, ダイヤモンド・オンライン, テレ朝NEWS, 毎日新聞, 西日本新聞me)
+제목: セルビアの工場で大規模爆発 11人死亡、1600人以上負傷 [写真特集1/3]
+소개: 관련 보도: 「まるで原爆」、セルビアの工場大規模爆発でこれまでに分かっていること (CNN.co.jp) / セルビア 防衛産業の工場で大規模爆発相次ぐ 11人死亡 1600人以上けが (テレ朝NEWS) / セルビアの爆発物工場で爆発、11人死亡 1600人超負傷 | The Wall Street Journal発 (ダイヤモンド・オンライン) / 12日、爆発物製造工場の爆発で、立ち上る煙
+[35] (4개 언론: AFPBB News, CNN.co.jp, TBS NEWS DIG, Yahoo!ニュース)
+제목: ”トランプ氏盟友”退陣の波紋 イスラエル・ネタニヤフ氏退陣 政権交代で何が? トランプ氏「彼は有能だろう」反応割れるイスラエル市民… 【サンデーモーニング】（TBS NEWS DIG Powered by JNN）
+소개: 관련 보도: イスラエル新首相を歓迎するトランプ氏、ネタニヤフ氏に嫌気 (CNN.co.jp) / イスラエル軍攻撃で死亡の妊婦から赤ちゃん救出 ガザ (AFPBB News) / イスラエル新政権 駐米大使にベテラン外交官起用へ 対米関係の立て直し図る (TBS NEWS DIG)
+[36] (4개 언론: TBS NEWS DIG, Yahoo!ニュース, tenki.jp, ウェザーニュース)
+제목: クリスマスにかけての天気 晴天続かず 九州～関東で雨、東北で雪の日が多い(気象予報士 吉田 友海)
+소개: 관련 보도: 九州南部や沖縄など 竜巻に注意 (Yahoo!ニュース) / 鹿児島県内あす14日にかけて警報級大雨のおそれも 土砂災害や低地の浸水などに注意 (TBS NEWS DIG) / 九州南部に活発な雨雲が接近 今夜遅くは非常に激しい雨に警戒 (ウェザーニュース)
 
 ===== 섹션: 오늘의 주요 경제인 & 기업 동향 (section_id: people) =====
-[37] [대상: 팀 쿡] (2개 언론: Idaho State Journal, WV News)
+[37] [대상: 제이미 다이먼] (2개 언론: Idaho State Journal, WV News)
 제목: G20 Summit Doral
-[38] [대상: 젠슨 황] (2개 언론: The Motley Fool, Yahoo Finance)
-제목: Prediction: Nvidia Will Be Forced to Move On From Jensen Huang
-[39] [대상: 연준 의장] (2개 언론: MoneyWise.com, Yahoo Finance)
+[38] [대상: 연준 의장] (2개 언론: MoneyWise.com, Yahoo Finance)
 제목: 'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages
-[40] [대상: 애플] (1개 언론: ZDNET)
+[39] [대상: 마이크로소프트] (1개 언론: Help Net Security)
+제목: Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached
+[40] [대상: 테슬라] (1개 언론: The Motley Fool)
+제목: Dan Ives Says Tesla Investors Now Have to Judge the Stock on Its Own. Here's How to Do It.
+[41] [대상: 삼성전자] (1개 언론: Korea JoongAng Daily)
+제목: Samsung Electronics reportedly weighing investment in fabless firm Rebellions
+[42] [대상: 마이크로소프트] (1개 언론: PCWorld)
+제목: Ditch the Microsoft 365 renewal and own Office 2024 for $49.97
+[43] [대상: 손정의] (1개 언론: The Standard (HK))
+제목: SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports
+[44] [대상: 애플] (1개 언론: Benzinga)
+제목: JD Vance Wants Schools to Restrict Tablets, Putting Google and Apple Devices in Focus - Alphabet (NASDAQ
+[45] [대상: 애플] (1개 언론: Investing.com Canada)
+제목: Form 4 Apple Inc For: 13 December By Investing.com
+[46] [대상: 애플] (1개 언론: ZDNET)
 제목: How to get up to $95 from Apple’s Siri AI settlement – if you file by Dec 21
-[41] [대상: 샘 올트먼] (1개 언론: Business Insider)
-제목: A researcher leaked Sam Altman's passport online. Here’s what to do if someone steals your passport details.
-[42] [대상: 엔비디아] (1개 언론: The Motley Fool)
-제목: Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027
-[43] [대상: ECB 총재] (1개 언론: BigGo Finance)
-제목: Japan, Europe and UK Set for Simultaneous Rate Hikes; Will the Yen Move? Bank of Japan Eyes Third Hike in a Year for First Time in 37 Years
-[44] [대상: 마이크로소프트] (1개 언론: Mashable)
-제목: Microsoft 365's weekend outage is resolved now
-[45] [대상: 샘 올트먼] (1개 언론: finance.biggo.com)
-제목: AI Buildout in Trouble?, Sam Altman’s Future, Dario Unleashed｜Big Technology Podcast
-[46] [대상: 일론 머스크] (1개 언론: Teslarati)
-제목: Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’
-[47] [대상: 삼성전자] (1개 언론: Yahoo Finance)
-제목: Samsung Electronics (KOSE:A005930) Is Facing Fresh Patent And Import Curbs
-[48] [대상: ECB 총재] (1개 언론: Beinsure)
-제목: ECB targets 2029 digital euro launch with proposed €3,000 holding limit
+[47] [대상: 연준 의장] (1개 언론: TradingView)
+제목: Peter Schiff Sounds Alarm On Housing, Stocks And Banking System — ‘Everything Would Collapse’
+[48] [대상: 마크 저커버그] (1개 언론: The Times of India)
+제목: Tyler Winklevoss, the twin who once sued Mark Zuckerberg for 'stealing' Facebook, is now defending him ag
