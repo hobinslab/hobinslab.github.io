@@ -2,7 +2,7 @@
 
 - 데이터: Yahoo Finance 공개 차트 주소 (키 필요 없음). 종목 목록은 config.yaml 의 market: 에서 고칩니다.
 - 결과는 docs/data/market.json 에 저장되고, 주식시장 탭(docs/market.html)에 그려집니다.
-- AI 요약에는 숫자 몇 줄(약 600자)만 같이 보내서 '전체 흐름' 해석을 받습니다.
+- AI 요약에는 숫자 몇 줄(약 1,000자)만 같이 보내서 '전체 흐름' 해석을 받습니다.
 - 가져오기가 실패하면 그 종목만 빠지고, 전부 실패해도 아침 브리핑은 그대로 진행됩니다.
 """
 
@@ -90,14 +90,14 @@ def _sg(v) -> str:
 
 
 def prompt_block(snap: dict | None) -> str:
-    """AI에게 줄 짧은 숫자 요약 (종목당 한 줄, 약 600자)."""
+    """AI에게 줄 짧은 숫자 요약 (종목당 한 줄, 약 1,000자)."""
     if not has_data(snap):
         return ""
-    lines = ["===== 참고: 시장 전체 흐름 (전 거래일 종가 기준, 하루/1주/1달 등락) ====="]
+    lines = ["===== 참고: 시장 전체 흐름 (전 거래일 종가 기준, 하루/1주 등락) ====="]
     for g in snap["groups"]:
         if g["items"]:
             lines.append(f"[{g['name']}] " + " · ".join(
-                f"{x['name']} {_num(x['price'])} ({_sg(x['d1'])}/{_sg(x['d5'])}/{_sg(x['m1'])})" for x in g["items"]))
+                f"{x['name']} {_num(x['price'])} ({_sg(x['d1'])}/{_sg(x['d5'])})" for x in g["items"]))
     return "\n".join(lines) + "\n"
 
 
