@@ -19,6 +19,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
+from briefing import market, tracking
 from briefing.collect import collect_people_companies, collect_section
 from briefing.mailer import email_configured, send_email
 from briefing.render import build_html, build_text, save_site
@@ -99,12 +100,29 @@ def main() -> None:
         print("\n❌ 수집된 기사가 하나도 없어요. 인터넷 연결이나 config.yaml 의 피드 주소를 확인해 주세요.")
         sys.exit(1)
 
+    # ---- 1.4) 주식시장 전체 흐름 (시세 숫자, AI 안 씀) + 최근 이슈 목록 → AI 에게 짧게 같이 전달 ----
+    data_dir = ROOT / "docs" / "data"
+    mcfg = cfg.get("market") or {}
+    snap = None
+    if mcfg.get("enabled"):
+        try:
+            snap = market.fetch_snapshot(mcfg)
+            if market.has_data(snap):
+                market.save(data_dir / "market.json", snap)
+        except Exception as e:  # 시세 때문에 아침 브리핑이 실패하면 안 됨
+            print(f"   (시세 가져오기 건너뜀: {e})")
+    tcfg = cfg.get("issue_tracking") or {}
+    refs = tracking.recent_refs(data_dir, date_key, tcfg.get("days", 3), tcfg.get("per_section", 3),
+                                tcfg.get("max_lines", 40)) if tcfg.get("enabled") else {}
+    extra = market.prompt_block(snap) + tracking.prompt_block(refs, date_key)
+
     # ---- 1.5) 수집 결과 저장 (AI가 실패한 날 Claude가 같은 입력으로 대신 요약할 수 있게) ----
-    save_inputs(ROOT / "inputs", date_key, date_label, raw_sections, llm_cfg, cfg.get("claude_limits"))
+    save_inputs(ROOT / "inputs", date_key, date_label, raw_sections, llm_cfg, cfg.get("claude_limits"), extra)
 
     # ---- 2) 전체를 한 번에 AI 요약 ----
     print()
-    briefing = make_briefing(raw_sections, llm_cfg, usage, use_llm)
+    briefing = make_briefing(raw_sections, llm_cfg, usage, use_llm, extra=extra)
+    tracking.apply(briefing, refs, date_key)
     if briefing.ai_used:
         briefing.tokens = {"in": usage.input_tokens, "out": usage.output_tokens, "estimated": False}
         notice = ""

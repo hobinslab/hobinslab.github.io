@@ -1,0 +1,44 @@
+# (임시 테스트용, 22일 반영 전에 지움) 작업 브랜치에서 새 기능을 실제 데이터로 한 번 돌려 봄. 저장(push) 안 함.
+name: Test 12-22 features
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/test-1222.yml", "briefing/market.py", "briefing/tracking.py"]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run briefing (Gemini only, no save)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SUMMARY_MODE: gemini
+        run: python main.py --no-email
+      - name: Show results
+        run: |
+          python - <<'PY'
+          import json, glob
+          m = json.load(open("docs/data/market.json"))
+          for g in m["groups"]:
+              print(g["name"], len(g["items"]), [(x["name"], x["price"], x["d1"]) for x in g["items"]])
+          f = sorted(glob.glob("docs/data/20*.json"))[-1]
+          d = json.load(open(f)); print(f, d["model"], d["tokens"])
+          print(json.dumps(d["market_impact"], ensure_ascii=False)[:3000])
+          for s in d["sections"]:
+              for i in s["items"]:
+                  if i.get("ongoing_day"): print("ONGOING", i["ongoing_day"], i["headline"], "|", i["change"])
+          PY
+          python usage_report.py
+          wc -c inputs/*.prompt.txt | tail -3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: docs/
