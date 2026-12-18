@@ -22,9 +22,26 @@ def _load(data_dir: Path) -> dict:
         return {}
 
 
+def _seed(data_dir: Path, date_key: str, days: int) -> dict:
+    """처음 켰을 때 issues.json 이 없으면, 지난 날짜별 브리핑 데이터에서 제목만 뽑아 채웁니다."""
+    hist = {}
+    for f in sorted(data_dir.glob("20??-??-??.json")):
+        if f.stem >= date_key:
+            continue
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if d.get("ai_used"):
+            hist[f.stem] = [{"title": i["headline"], "section": s["id"], "chain": f"{f.stem}#{n}"}
+                            for s in d.get("sections", []) for n, i in enumerate(s.get("items", []), 1)]
+    return dict(sorted(hist.items())[-days:])
+
+
 def recent_refs(data_dir: Path, date_key: str, days: int = 3, per_section: int = 3, max_lines: int = 40) -> dict:
     """오늘 이전 며칠치 이슈를 P1, P2... 번호로. 같은 이슈가 여러 날 이어졌으면 가장 최근 것만."""
-    hist = _load(Path(data_dir))
+    data_dir = Path(data_dir)
+    hist = _load(data_dir) if (data_dir / FILE).exists() else _seed(data_dir, date_key, days)
     past = sorted((d for d in hist if d < date_key), reverse=True)[:days]
     refs, seen = {}, set()
     for d in past:  # 최근 날짜부터
