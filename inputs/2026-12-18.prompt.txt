@@ -28,141 +28,140 @@
 섹션 순서와 section_id 는 그대로 유지하세요.
 
 ===== 섹션: 한국 (section_id: kr) =====
-[1] (5개 언론: KBS 뉴스, SBS 뉴스, 연합뉴스, 조선일보, 한겨레)
+[1] (5개 언론: MBC 뉴스, 경향신문, 뉴시스, 문화일보, 연합뉴스)
+제목: “한준호, 직무수행 잘 못할 것” 68% [리얼미터]
+소개: 관련 보도: 국민 68% "한준호, 직무수행 잘 못할 것"…"잘할 것"은 26.1%[리얼미터] (연합뉴스) / [속보]국민 10명 중 7명 “한준호, 장관직 수행 못할 것”-리얼미터 (문화일보) / 한준호 행안장관, 취임사서 "수사기관 공정성·정치적 중립성 보장" (MBC 뉴스) / 김부겸도 못 이룬 '7대3'…한준호가 첫 과제로 꼽은 이유 (뉴시스)
+[2] (5개 언론: 네이버 프리미엄콘텐츠, 뉴시스, 매일경제 마켓, 연합뉴스, 연합인포맥스)
+제목: 코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파
+소개: 관련 보도: 한국장 브리핑(12/18): 코스피 5,153.66으로 5,100선 회복, 야간선물·EWY 급등 속 5,192.30~5,210.00 저항 돌파가 관건입니다 (네이버 프리미엄콘텐츠) / 마이크론 실적실망탓?…삼전·닉스, 장초반 보합권 등락 (연합뉴스) / '파는 외국인'보다 무서운 '살 사람 없는' 증시 (뉴시스) / [마켓뷰] 美 AI주 급등…
+[3] (5개 언론: KBS 뉴스, 데일리대구경북뉴스, 매일신문, 브릿지경제, 연합뉴스)
+제목: 봉화군, 지역농협과 농어촌 기본소득 상생협력 업무협약 체결
+소개: 관련 보도: 합천군민 내년부터 1년에 40만원씩 기본소득…군의회, 예산 의결 (연합뉴스) / 경북 봉화군, 농어촌 기본소득 설명회로 군민 이해 높인다 (브릿지경제) / 농어촌 기본소득 확대에 기초단체 살림은 ‘휘청’ (KBS 뉴스) / 군의회 지원금 예산 삭감에 울진군민들 강력 반발 (매일신문)
+[4] (5개 언론: JTBC, 매일경제, 연합뉴스, 조선일보, 한겨레)
 제목: 미 의회, 트럼프 ‘엡스틴 법안 거부권’ 무력화…트럼프 2기 첫 사례
-소개: 관련 보도: 트럼프 항변 44분 만에…공화당 장악 하원, 대통령 거부권 뒤집었다 (조선일보) / 더 뚜렷해진 트럼프 레임덕…공화, 민주와 손잡고 초당적 반기 (연합뉴스) / 트럼프, ‘엡스틴 파일’ 추가공개 법안에 거부권…양당 모두 반발 (KBS 뉴스) / 미 하원, 앱스타인 파일 공개법 재의결…트럼프 거부권 무효화 수순 (SBS 뉴스)
-[2] (5개 언론: KBS 뉴스, 경향신문, 대한민국 정책브리핑, 연합뉴스, 연합뉴스TV)
-제목: 트럼프 "미중 무역휴전 연장? 올바른 합의하면 그럴 것"
-소개: 관련 보도: 만찬 단체기념촬영 (대한민국 정책브리핑) / 트럼프, 미중 무역휴전 연장에 "올바른 합의하면 그럴 것" (연합뉴스) / 트럼프 “최상급 아닌 반도체는 중국에 수출…AI 규제도 협력” (경향신문) / 트럼프 “시진핑과 북한 문제 논의”…연쇄 정상외교 속 북미 대화 주목 (KBS 뉴스)
-[3] (5개 언론: K-공감, 뉴시스, 동아일보, 연합뉴스, 한겨레)
-제목: 이 대통령, 페루와 정상회담서 “전차·장갑차 도입 등 지속적 협력 희망”
-소개: 관련 보도: 방산·AI 협력 확대 모색… 중남미 전략적 협력망 강화 (K-공감) / 李대통령 "한-페루 FTA 성과 바탕 교역확대…방산 지속협력" (연합뉴스) / 발언하는 정기선 HD현대 회장 (뉴시스) / 金여사, 페루 한국어 말하기 대회서 “존댓말 고쳐가며 준비한 노력에 감사” (동아일보)
-[4] (5개 언론: KBS 뉴스, 경향신문, 머니투데이, 연합뉴스, 한겨레)
+소개: 관련 보도: ‘미스터 거부권’ 트럼프의 굴욕…美의회, 대통령 거부권 뒤집었다 (조선일보) / 친정 의원들까지 대통령 ‘정치적 오판’에 반기…‘엡스틴법’ 트럼프 거부권 무력화 (매일경제) / "공화당 철권통치 이제 끝"…트럼프 거부권도 뒤집혔다 [소셜픽] (JTBC) / 더 뚜렷해진 트럼프 레임덕…공화, 민주와 손잡고 초당적 반기 (연합뉴스)
+[5] (5개 언론: JTBC, YTN, 뉴데일리, 동아일보, 연합뉴스)
+제목: 2천 명 중 반대 9표...고려대 학생총회 탄핵 규탄안 가결 [Y녹취록]
+소개: 관련 보도: 새벽 3시, 2166명 뜻 모았다…고대 학생총회 ‘규탄’ 결의 (JTBC) / 고대 학생총회 새벽 종료…‘曺탄핵 규탄’ 98.4% 찬성으로 의결 (동아일보) / 학생운동으로 출세한 세력, 타도 대상으로 … 민주당, 대학가 학생총회에 노심초사 (뉴데일리) / [속보] 경찰, 고려대 대자보 훼손 30대 남성 검거…외부인 소행 (연합뉴스)
+[6] (5개 언론: KBS 뉴스, YTN 사이언스, 대한민국 정책브리핑, 조선일보, 한국경제)
+제목: [밤사이 해외뉴스 영상] 엔비디아 칩 밀수 의혹 놓고 러트닉·베선트 책임 공방
+소개: 관련 보도: 트럼프 대통령 주최 G20 정상회의 만찬 참석 - 사진 | 멀티미디어 (대한민국 정책브리핑) / 회의장에선 '꾸벅꾸벅'..."트럼프 자화자찬 리얼리티쇼 전락" (YTN 사이언스) / G20 환영 만찬사에서 나온 트럼프의 ‘킬러(killer)’ 발언, 왜? (조선일보) / ‘에너지’·‘혁신’ 주제 이 대통령 G20 발언 불발…청와대 “미국, 일찍
+[7] (5개 언론: KBS 뉴스, 경향신문, 동아일보, 문화일보, 조선일보)
+제목: 정성호, 정청래 ‘탄핵 내부결집용’ 발언에 “매우 부적절, 헌법재판에도 악영향”
+소개: 관련 보도: 나경원 “강남역 밤 9시에 혼자 돌아다녀 봤더니…” (문화일보) / ‘조희대 탄핵’ 1주일… 수렁에 빠진 민주당 (동아일보) / 금태섭 “정청래 ‘단합대회용 탄핵’, 尹 ‘경고용 계엄’과 뭐가 다르냐” (조선일보) / [사사건건] “기각돼도 분위기 일신에 도움” 정청래 발언 후폭풍은? (KBS 뉴스)
+[8] (5개 언론: MBC 뉴스, VOA 한국어 홈페이지, 마켓인, 서울경제, 연합뉴스TV)
+제목: 이란 “호르무즈서 유조선 폭발…’지능형 감시’ 새 단계“
+소개: 관련 보도: 이란 혁명수비대 "호르무즈서 유조선 폭발‥'지능형 감시' 새 단계" (MBC 뉴스) / 이란, 24시간 새 유조선 최소 8척 공격…"호르무즈 새 단계" (마켓인) / 나흘간 선박 최소 9척 피격…이란, 호르무즈 공세 강화 (서울경제) / 트럼프 “이란 핵 활동 재개 시 곡괭이산 타격”…이란, 해상 봉쇄 ‘즉각 해제’ 요구 (VOA 한국어 홈페이
+[9] (5개 언론: 경향신문, 뉴스1, 부산일보, 이투데이, 전북일보 인터넷신문)
+제목: 공공기관 지방이전 앞두고…나주·내포 빈 상가에 임시 청사 들어서나
+소개: 관련 보도: “욕먹더라도 보내겠다”던 공공기관 2차 이전 계획, 23일 공개…한은 포함될까 (경향신문) / 공공기관 2차 이전 23일 발표…전북, 금융기관 유치 촉각 (이투데이) / 한은까지 지방행 움직임… 산은 ‘부산행’ 힘 실린다 (부산일보) / 농협중앙회 전북으로 이전?…국토부 "공공기관 이전설 찌라시 사실과 달라” (전북일보 인터넷신문)
+[10] (5개 언론: KBS 뉴스, 동아일보, 머니투데이, 연합뉴스, 한겨레)
 제목: 오늘부터 ‘진짜 겨울’…아침 영하 5~8도, 주말엔 눈 소식
-소개: 관련 보도: [오늘 날씨] '영하 4도' 쌀쌀한 출근길…강풍에 체감온도 '뚝' (머니투데이) / 아침 기온 어제보다 5∼10도 '뚝'…찬바람에 체감온도 더 낮아 (연합뉴스) / 패딩 다시 꺼내세요···금요일 출근길 영하권 추위에 강풍까지 (경향신문) / 영하로 내려간 아침…본격적인 겨울 추위 이어져 (KBS 뉴스)
-[5] (5개 언론: KBS 뉴스, 마켓인, 매일경제 마켓, 미주중앙일보, 연합뉴스)
-제목: 러트닉 "젠슨황 기소 안돼…트럼프 엔비디아 주주인지 몰랐다"
-소개: 관련 보도: 러트닉 "앨리스 황 곧 기소될 것…'상무부 책임' 베선트 틀렸다" (연합뉴스) / 뉴욕검찰, 트럼프 겨냥 젠슨황·백악관 접촉 기록 요구 (매일경제 마켓) / 뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜 인지 여부 등 추궁 (KBS 뉴스) / 젠슨 황 감싸던 러트닉, 거듭된 추궁에 "수사해야" (마켓인)
-[6] (5개 언론: KBS 뉴스, MBC 뉴스, 경기일보, 동아일보, 연합뉴스)
-제목: 수원지법 전체 판사회의 개최…탄핵소추에 “깊은 유감”
-소개: 관련 보도: 서울중앙지법, 23일 전체판사회의 소집…曺 탄핵 논의할 듯(종합) (연합뉴스) / 현직 법원장 이어 부장판사 사의… 사직서에 “긍지-사기 저하” (동아일보) / 수원 지역 법원들, “헌정사 유례 없는 탄핵소추”…속속 비판 입장 표명 (경기일보) / 의정부지법 판사들 "대법원장 탄핵, 재판 독립 위협‥우려·유감" (MBC 뉴스)
-[7] (5개 언론: KBS 뉴스, 뉴시스, 부산파이낸셜뉴스, 연합뉴스, 월간조선)
-제목: 국민의힘, 서울역서 현장 원내대책회의…‘대법원장 탄핵 기각’ 촉구
-소개: 관련 보도: 장동혁, 인천서 曺탄핵 규탄…당 일각에선 범보수 연대 촉구 (연합뉴스) / 野, 나흘 연속 장외투쟁…오늘 서울역서 현장 원내대책회의 (부산파이낸셜뉴스) / [신년인터뷰] 오세훈 서울시장 "지금 나라 상황 정상 아냐" (월간조선) / 국민의힘 인천시당, 사법독립 수호 결의대회 (뉴시스)
-[8] (5개 언론: Investing.com 한국어, 경향신문, 동아일보, 마켓인, 조선일보)
-제목: 가혹행위로 자위대원 1명 사망 … ‘총리 후보’ 고이즈미 최대 위기
-소개: 관련 보도: 일본 자위대원 채찍·전기충격기 동원한 ‘사적 훈련’에 사망…5명 체포 (경향신문) / 日자위대 ‘사적 훈련’ 사망 관련 5명 체포…방위상 “책임 회피 않겠다” (동아일보) / “채찍·스턴건 맞은 20대 장교 사망”…日 자위대 훈련에 무슨 일이 (마켓인) / 육상자위대 3등 육위 사망…OB·현역 대원 등 5명 상해 혐의로 체포 By 알파경제 al
-[9] (5개 언론: KBS 뉴스, MBC 뉴스, 뉴시스, 동아일보, 연합뉴스TV)
-제목: 김규하 합참의장 ’반쪽’ 청문회…與 “전작권 전환 준비 철저“ 당부
-소개: 관련 보도: 김규하 “전작권 전환, 연합사 해체 의미 아냐” (동아일보) / 인사청문회 질의 하는 김민석 더불어민주당 대표 (뉴시스) / 국방위, 합참의장 후보자 인사청문회 정책 질의 중심 진행…국힘 불참 (KBS 뉴스) / 합참의장 후보자 인사청문회, 야당 불참으로 '반쪽 진행' (MBC 뉴스)
-[10] (5개 언론: YTN, 동아일보, 서울경제, 에너지경제신문, 주간경향)
-제목: "당 분위기 일신용" 설화...이해충돌 논란 속 취임
-소개: 관련 보도: 조국혁신당 “정청래, 탄핵도 정당 연대도 집안 단속용 도구 될 수 없어” (주간경향) / ‘레임덕 문턱’서 정청래·김민석 또 충돌…길 잃은 민주당 (에너지경제신문) / ‘조희대 탄핵’ 1주일… 수렁에 빠진 민주당 (동아일보) / “분위기 쇄신용” 정청래 발언에 들끓은 여야…與, ‘曹탄핵’ 암초될까 전전긍긍 (서울경제)
-[11] (5개 언론: JTBC, 경향신문, 동아일보, 조선일보, 한국경제)
-제목: [속보] 고려대 학생총회 개의 인원 2000명 못채워…무산 가능성
-소개: 관련 보도: 고대생 2201명 철야 광장 총회... 2166명 찬성 ‘대법원장 탄핵 규탄 결의’ (조선일보) / 고려대 학생총회서 조희대 탄핵소추 규탄 결의…2년 만에 정치 현안 표결 (경향신문) / 고려대 학생총회 극적 성사...2년 만에 개의, ‘조희대 탄핵 규탄’ 논의 (JTBC) / 고려대 학생총회, ‘조희대 탄핵안 통과 규탄 결의안’ 가결 (동아일
-[12] (5개 언론: MBC 뉴스, 경향신문, 법률신문, 연합뉴스, 조선일보)
-제목: 박상용, 조작기소 특검법 헌법소원‥"살아있는 권력 위한 수사"
-소개: 관련 보도: "조작기소 특검, 도둑이 몽둥이 든 꼴… 대통령이라고 죄 지울 수 없어" (조선일보) / [속보]박상용 등 조작기소 특검 대상 검사들 헌법소원…“살아있는 권력이 죽은 권력 수사” (경향신문) / ‘이화영 등에 버거, 커피, 김밥, 빵 제공’이 박 검사 면직 사유 (법률신문) / 검사들, 조작기소 특검법에 "유례없는 위헌법" 잇단 헌법소원(종합)
+소개: 관련 보도: [오늘 날씨] '영하 4도' 쌀쌀한 출근길…강풍에 체감온도 '뚝' (머니투데이) / ‘설악산 -9.7도’ 강원 강추위…주말 한파에 일요일 산지 폭설 (동아일보) / 아침 기온 어제보다 5∼10도 '뚝'…찬바람에 체감온도 더 낮아 (연합뉴스) / 영하로 내려간 아침…본격적인 겨울 추위 이어져 (KBS 뉴스)
+[11] (5개 언론: YTN, 경향신문, 서울Pn, 조선일보, 한겨레)
+제목: 한·미 국방 ‘전작권’ 원론적 합의…내일 정상회담서 돌파구 찾을까
+소개: 관련 보도: ‘전작권 전환 시기, 내년초 발표 목표’… 18시간 걸려 이 한줄 넣었다 (조선일보) / 국방부장관, 美 태평양사령부 방문 (서울Pn) / [사설]대중국 전초기지화 우려, 미군의 전략적 유연성 확대 동의할 일 아니다 (경향신문) / 전작권 '원론적 합의' 그쳐...한미 정상회담 분수령 (YTN)
+[12] (5개 언론: 동아일보, 법률신문, 연합뉴스, 조선일보, 채널A)
+제목: "조작기소 특검, 도둑이 몽둥이 든 꼴… 대통령이라고 죄 지울 수 없어"
+소개: 관련 보도: 박상용 검사 면직 관보 게재…자백 압박 등 7가지 사유 (동아일보) / 검사들, 조작기소 특검법에 "유례없는 위헌법" 잇단 헌법소원(종합) (연합뉴스) / ‘이화영 등에 버거, 커피, 김밥, 빵 제공’이 박 검사 면직 사유 (법률신문) / ‘자백 압박·음식물 제공’ 등 7개 사유…박상용 전 검사 면직 관보 게재 (채널A)
 
 ===== 섹션: 미국 (section_id: us) =====
-[13] (5개 언론: NPR, Newsroom | TikTok, The Guardian, The New York Times, WSJ)
-제목: TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app
-소개: 관련 보도: TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ (The New York Times) / The EU fines TikTok $2 billion over its 'addictive' design (NPR) / TikTok Hit by Record $2 Billion EU F
-[14] (5개 언론: ABC News - Breaking News, Latest News and Videos, CNBC, Politico, Reuters, The New York Times)
-제목: Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal
-소개: 관련 보도: Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal (The New York Times) / Key takeaways from Howard Lutnick's Senate grilling over Nvidia chip scandal (ABC News - Breaking News,
-[15] (5개 언론: CBS News, Fox News, NBC News, The Hill, The Washington Post)
-제목: Massive pay-to-play scheme sold access to U.S. government secrets, feds allege
-소개: 관련 보도: 5 charged in massive scheme to sell access to U.S. national security clearances (NBC News) / DOJ charges 5 in alleged corruption scheme selling access to security clearances (CBS News) / 5 char
-[16] (5개 언론: CNBC, Fox Business, Politico, The New York Times, WSJ)
-제목: NYC becomes first American city to regulate Amazon delivery operations
-소개: 관련 보도: New York City Passes Bill to Limit Amazon’s Outsourcing of Deliveries (The New York Times) / NYC Council passes delivery bill that targets Amazon’s package network (CNBC) / NYC Council Passes L
-[17] (5개 언론: Bloomberg.com, CNBC, MarketWatch, WSJ, Yahoo Finance)
-제목: Micron earnings are out and the stock is down. Here’s what to know.
-소개: 관련 보도: Micron beats on earnings as revenue more than quadruples (CNBC) / Micron stock falls despite handily topping estimates amid high expectations (Yahoo Finance) / Micron Revenue Growth Soars, Buyb
-[18] (5개 언론: ABC News - Breaking News, Latest News and Videos, Arkansas Advocate, K8 News | Jonesboro, Arkansas, The Arkansas Democrat-Gazette, The New York Times)
-제목: Arkansas chief justice faces bipartisan calls to resign over bar exam scandal
-소개: 관련 보도: Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’ (The New York Times) / Paragould attorney calls bar exam situation unusual: “A case of first impression” (K8 News | Jonesbor
-[19] (5개 언론: Axios, The Hill, The New York Times, The Washington Post, WSJ)
-제목: Epstein Files Live Updates: In Rebuke to Trump, Congress Votes Overwhelmingly to Override Veto
-소개: 관련 보도: Republicans dumbstruck by Trump decision to veto Epstein bill (The Hill) / Epstein files fight enters a new phase after Trump's veto defeat (Axios) / Blanche says in interview DOJ will fight Ep
-[20] (5개 언론: Al Jazeera, Bloomberg.com, Reuters, Tasnim, WSJ)
+[13] (5개 언론: Axios, Politico, The New York Times, The Washington Post, WSJ)
+제목: Blanche says in interview DOJ will fight Epstein legislation in court
+소개: 관련 보도: Epstein Files Live Updates: House Votes on Overriding Trump’s Veto (The New York Times) / Bitter fights overshadow late breakthroughs in GOP's final sprint (Axios) / The day Donald Trump lost C
+[14] (5개 언론: BBC, Bloomberg.com, CNN, The New York Times, WSJ)
+제목: UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate
+소개: 관련 보도: Britain’s medieval House of Lords to be replaced with an elected senate – but King Charles has some questions (CNN) / 'End of the peer show' and 'The King Lords it over PM' (BBC) / Even the Kin
+[15] (5개 언론: ABC7 New York, NBC News, The Information, The New York Times, WSJ)
+제목: NYC Council Passes Law That Changes How Amazon Delivers Packages
+소개: 관련 보도: Amazon Ponders Escape From New York; Senate’s Nvidia Board Gambit (The Information) / NYC Approves Bill Aimed at Regulating Amazon Deliveries (The New York Times) / NYC Delivery Protection Act:
+[16] (5개 언론: Fox News, New York Post, NewsNation, Newsweek, Star Tribune)
+제목: Ilhan Omar’s puzzling deflection turns tables on Trump admin when pressed on sealed docs case
+소개: 관련 보도: Unredacted Ilhan Omar Search Papers Reveal ‘Special’ Rules for Home Raid (Newsweek) / Conservative watchdog sues DHS for holding Rep. Omar bodycam footage (NewsNation) / Judge orders more discl
+[17] (5개 언론: ABC7 New York, AP News, CNN, The New York Times, Yahoo)
+제목: Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai
+소개: 관련 보도: Jacky Liang case: 15-year-old girl charged released on supervision (ABC7 New York) / Why the 15-year-old girl accused in Jacky Liang's killing was released from custody (Yahoo) / Judge Releases
+[18] (5개 언론: ABC News - Breaking News, Latest News and Videos, Arkansas Advocate, KATV, The Arkansas Democrat-Gazette, The New York Times)
+제목: Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’
+소개: 관련 보도: Arkansas Supreme Court suspends Chief Justice Baker effective immediately (KATV) / Arkansas Supreme Court suspends chief justice in wake of bar exam scandal (Arkansas Advocate) / Chief Justice 
+[19] (5개 언론: BBC, CNN, Gizmodo, Politico, The New York Times)
+제목: Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing
+소개: 관련 보도: Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed (The New York Times) / Nvidia's Board Chair and Directors Summoned for Public Senate Hearing, and Its Stock Price Is… Soaring? 
+[20] (5개 언론: NBC News, NewsNation, People.com, WEAR-TV, WJAR)
+제목: Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’
+소개: 관련 보도: Raccoon that killed infant was sold from Pensacola exotic animal store; Owner speaks out (WEAR-TV) / Bodycam Shows Daycare Owner Breaking Down After Learning Her Pet Raccoon Killed a Baby (Peop
+[21] (5개 언론: Al Jazeera, Reuters, Semafor, Tasnim, WSJ)
 제목: Iran attacks most tankers in single day since start of war
-소개: 관련 보도: Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats (WSJ) / Iran hits at least eight oil tankers in a day, sources say (Reuters) / Iran Broadens Tanker Attacks But Oil Flow
-[21] (5개 언론: CNN, People.com, The Hill, The New York Times, WSJ)
-제목: Learjet That Crashed in Florida Plunged at 50,000 Feet a Minute, Investigators Say
-소개: 관련 보도: Learjet Pilots Changed Course to Avoid Weather Before Crash (WSJ) / Private Jet Fell Out of the Sky Nose-First at 50,000 Feet a Minute Before Crashing into Road Below (People.com) / Learjet tha
-[22] (5개 언론: Bloomberg, Council, European Union, Reuters, The Guardian, The Kyiv Independent)
-제목: EU adopts new Russia sanctions package targeting athletes and crypto
-소개: 관련 보도: EU Leaders Will Commit to ‘Substantially Reduce’ Russian Visas (Bloomberg) / 22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, reven
-[23] (5개 언론: ABC7 Bay Area, Axios, Los Angeles Times, The New York Times, Yahoo)
-제목: Killing of Olivia Kim Quinn: A shocking dash-cam video sparks national debate
-소개: 관련 보도: ‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage (The New York Times) / Full dashcam video release of Olivia Kim Quinn shooting in San Francisco was appropriate, civil rights
-[24] (5개 언론: Bloomberg.com, CNN, PBS, Politico, Yahoo)
-제목: Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030
-소개: 관련 보도: Britain’s medieval House of Lords to be replaced with an elected senate – but King Charles has some questions (CNN) / A battle royal in Britain (Politico) / Even the King Isn’t Sure About Andy 
+소개: 관련 보도: Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats (WSJ) / Iran hits at least eight oil tankers in a day, sources say (Reuters) / Iran broadens strikes on tankers (Semafor
+[22] (5개 언론: AP News, CBS News, Fox News, NBC News, The Washington Post)
+제목: 5 charged in massive scheme to sell access to U.S. national security clearances
+소개: 관련 보도: Massive pay-to-play scheme sold access to U.S. government secrets, feds allege (The Washington Post) / Justice Department charges 5 in ‘massive breach’ of security clearance system (AP News) / 
+[23] (5개 언론: NPR, Newsroom | TikTok, Reuters, The New York Times, WSJ)
+제목: TikTok fined record $2 billion by EU over harmful addictive designs
+소개: 관련 보도: TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ (The New York Times) / EU fines TikTok $2 billion for 'addictive' design (NPR) / TikTok Hit by Record $2 Billion EU Fine (WSJ)
+[24] (5개 언론: 6abc Philadelphia, BBC, DW.com, The Guardian, The Washington Post)
+제목: More people leaving US than arriving in reversal of historical immigration trend
+소개: 관련 보도: US population grows at lowest rate since records began, as more people leave than enter (BBC) / The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown (6abc
 
 ===== 섹션: 일본 (section_id: jp) =====
-[25] (5개 언론: Reuters, TBS NEWS DIG, Yahoo!ニュース, ダイヤモンド・オンライン, 読売新聞)
+[25] (5개 언론: Yahoo!ニュース, ダイヤモンド・オンライン, 時事ドットコム, 産経ニュース, 読売新聞)
 제목: 中国が発表した台湾巡るトランプ氏発言「不正確な引用だ」…米国務省「我々の政策に変更はない」
-소개: 관련 보도: 米中「貿易休戦」延長の見通し、適切な合意できれば＝トランプ氏 (Reuters) / G20と日米・米中関係、キャンベル前国務副長官に聞く (ダイヤモンド・オンライン) / 米国、対中半導体輸出や台湾巡る政策に変更なし－米政府当局者が説明 (TBS NEWS DIG) / トランプ氏の台湾発言、成果に 年4回の会談、最大限活用 習主席（時事通信） (Yahoo!ニュース)
-[26] (5개 언론: NHKニュース, TBS NEWS DIG, Yahoo!ニュース, 四国新聞, 読売新聞)
-제목: 福岡県職員の給与天引き会費から獣医師連盟に１１１万円寄付、元職員「県議から献金要求された」
-소개: 관련 보도: 福岡県職員 勤務時間中に獣医師会業務 ８０年ごろから｜四国新聞WEB朝刊 (四国新聞) / 県獣医師会長が謝罪 「長年見直せなかった」 (NHKニュース) / 「長年の慣例でやっていた」福岡県職員が40年以上勤務中“無償”で会計業務 蔵内前議長が名誉会長の県獣医師会に (TBS NEWS DIG) / 蔵内氏が名誉会長務める県獣医師会の業務を県職員が請け負い 海外視察中の新たな“ハワ
-[27] (5개 언론: TBS NEWS DIG, Yahoo!ニュース, 時事ドットコム, 東洋経済オンライン, 読売新聞)
-제목: 「私的訓練」陸尉死亡、押収したスマホに暴行動画…「訓練内容口外したら違約金」と誓約させる
-소개: 관련 보도: 死亡の3尉「生きて帰る」とメモ (Yahoo!ニュース) / 【国会中継・ライブ】衆議院・安全保障委員会 小泉防衛大臣を追及 “私的訓練”での死亡事件 陸自OBら5人逮捕めぐり（2026年12月18日午前9時～ LIVE配信） (TBS NEWS DIG) / 自衛官ら5人逮捕でも収束しない…隊員の｢私的訓練での死亡事件｣が､文民統制まで揺るがす《国家の重大事》であるワケ (東洋経済
-[28] (5개 언론: TBS NEWS DIG, Yahoo!ニュース, ktv.jp, tenki.jp, ウェザーニュース)
-제목: 【今後の雪】21日（月）にかけて関東甲信は“真っ白”に… 週末20日（日）にも東京都心では初雪の可能性 南岸低気圧と寒気の流入が影響か 気象庁情報／雨・雪・風のシミュレーション
-소개: 관련 보도: 日曜日は関東で雪予報 AI予測の最新の見通しは (ウェザーニュース) / 【東京首都圏でも雪か】土日は広い範囲で雨…20日〜21日にかけて東京の首都圏で雪の可能性も…22日にかけて関東甲信地方の雪と雨のシミュレーション＆全国各都市の16日間天気予報（RSK山陽放送） (Yahoo!ニュース) / 20日夜～21日朝は東京都心で初雪か 関東で広く雪や雨 週明けの積雪に注意(気象予報士 
-[29] (5개 언론: Yahoo!ニュース, 下野新聞社, 時事ドットコム, 沖縄タイムス社, 読売新聞)
+소개: 관련 보도: 台湾巡るトランプ氏発言、中国の引用「不正確」＝米国務省（ロイター） (Yahoo!ニュース) / 貿易休戦「延長できる」 中国との「適切な合意」条件―トランプ米大統領 (時事ドットコム) / G20と日米・米中関係、キャンベル前国務副長官に聞く (ダイヤモンド・オンライン) / ＜主張＞米中首脳会談 トランプ氏は概要を示せ (産経ニュース)
+[26] (5개 언론: Bloomberg.com, Yahoo!ニュース, 日本経済新聞, 産経ニュース, 豊田経済新聞)
+제목: エヌビディア問題でアメリカ商務長官が議会上院で証言 中国への半導体密輸疑惑で閣僚対立
+소개: 관련 보도: NVIDIA疑惑、米商務長官「私を責めるのは不公平」 政権の身内に矛先 (日本経済新聞) / 米商務長官、輸出規制の先送り否定 (豊田経済新聞) / ラトニック米長官が責任回避に終始 半導体流出で公聴会、中国スパイ疑惑女性「近く起訴」 (産経ニュース) / ラトニック氏反論、エヌビディアの新事業モデル、ECB利上げ－今朝の5本 (Bloomberg.com)
+[27] (5개 언론: Infoseek, TBS NEWS DIG, Yahoo!ニュース, 日テレNEWS NNN, 西日本新聞me)
+제목: 【速報】西鉄天神大牟田線 西鉄福岡（天神）ー大橋で運転見合わせ（KBC九州朝日放送）
+소개: 관련 보도: 【速報】西鉄天神大牟田線 西鉄福岡（天神）駅～大橋駅 始発から運転見合わせ 電気系統不具合→午前6時半から運行再開 (TBS NEWS DIG) / 西鉄天神大牟田線で人身事故 福岡・小郡市、男性死亡 一部区間で運行に影響 (西日本新聞me) / ｢ホームから男性が降りてきて列車と接触した｣駅で20代とみられる男性が通過列車にはねられ死亡 西鉄天神大牟田線･大保駅 (Infoseek
+[28] (5개 언론: NHKニュース, Yahoo!ニュース, 信濃毎日新聞デジタル, 時事ドットコム, 毎日新聞)
+제목: 日本 国連加盟70年“「旧敵国条項」削除実現に努める”
+소개: 관련 보도: 「演説の後半では外相が… (毎日新聞) / 日本、国連加盟70年 分担金などで貢献も「悲願」いまだ果たせず（毎日新聞） (Yahoo!ニュース) / 国連加盟７０年、１８日に記念式典 政府：時事ドットコム (時事ドットコム) / 斜面（12月18日）戦後日本の決意は (信濃毎日新聞デジタル)
+[29] (5개 언론: Yahoo!ニュース, 大分合同新聞, 日本経済新聞, 毎日新聞, 西日本新聞me)
+제목: 米国の移民、72年ぶり流出超 人口増加は最低の0.15%
+소개: 관련 보도: 米国の人口増加率、過去最低を更新-トランプ政権の移民制限が響く（TBS CROSS DIG with Bloomberg） (Yahoo!ニュース) / 米移民、72年ぶり流出超過 人口増加率は過去最低 (西日本新聞me) / 米移民、７２年ぶり流出超過 (大分合同新聞) / WSJ日本版：米国の人口、伸び急減速 移民が流出超 (毎日新聞)
+[30] (5개 언론: Yahoo!ニュース, 下野新聞社, 時事ドットコム, 沖縄タイムス社, 読売新聞)
 제목: フィリピン上院、サラ副大統領罷免 ２８年大統領選の出馬資格失う
 소개: 관련 보도: 比副大統領に弾劾有罪、公職永久追放 次期大統領への道絶たれる（ロイター） (Yahoo!ニュース) / フィリピン弾劾裁判、前大統領の長女サラ副大統領罷免…２８年大統領選挙への出馬資格も失う (読売新聞) / フィリピン副大統領が弾劾罷免 (下野新聞社) / 比大統領、サラ氏罷免の判断尊重呼びかけ (沖縄タイムス社)
-[30] (5개 언론: BBC, TBS NEWS DIG, Yahoo!ニュース, 時事ドットコム, 読売新聞)
+[31] (5개 언론: BBC, Yahoo!ニュース, 日本経済新聞, 毎日新聞, 産経ニュース)
 제목: トランプ氏、「エプスティーン資料」追加公開法案に拒否権 成立直前に
-소개: 관련 보도: 米議会 圧倒的多数で拒否権を覆す (Yahoo!ニュース) / エプスタイン氏巡る資料の開示徹底させる法案、トランプ大統領が拒否権を行使 (読売新聞) / アメリカ議会下院 トランプ大統領が拒否権行使の“エプスタイン法案”を再可決 (TBS NEWS DIG) / エプスタイン氏文書開示法が成立 ２次政権初、トランプ氏拒否権覆す―米議会 (時事ドットコム)
-[31] (5개 언론: Yahoo!ニュース, テレ朝NEWS, 日テレNEWS NNN, 時事ドットコム, 毎日新聞)
-제목: ゴンドラ落下で作業員3人死亡 29階建てタワマンの外壁工事中 東京・江戸川区（2026年12月17日掲載）
-소개: 관련 보도: 29階建てタワマンからゴンドラ落下3人死亡 業務上過失致死も視野に捜査 東京・江戸川区 (Yahoo!ニュース) / マンションで高所作業中のゴンドラ落下、3人死亡 東京・小岩 [写真特集5/8] (毎日新聞) / タワマンでゴンドラ落下 外壁工事の３人死亡―警視庁 (時事ドットコム) / 工事現場でゴンドラ落下 3人死亡 作業員か 東京・江戸川区のタワーマンション (テレ朝NEWS
-[32] (5개 언론: ABEMA, Yahoo!ニュース, テレ朝NEWS, 日本経済新聞, 毎日新聞)
-제목: 異例続きのG20日程、高市首相帰国 米の会議運営不安視の声も
-소개: 관련 보도: 「トランプへの忖度？」高市早苗首相、G20での集合ショットが“また”波紋 ⇨ 米テレビ局の映像に「意地悪」との声も (Yahoo!ニュース) / 米ホワイトハウス「日米首脳が35分会談」 当局者が開催認める (日本経済新聞) / 高市総理 習近平国家主席と立ち話 通訳交え1分半ほど G20会場で 最新の政治ニュース【随時更新】 (ABEMA) / 高市総理がトランプ氏と会談 拘束の道
-[33] (5개 언론: Yahoo!ニュース, ダイヤモンド・オンライン, 日本経済新聞, 時事ドットコム, 朝日新聞)
-제목: 日銀、１．５％に利上げへ 年３回は３７年ぶり―決定会合
-소개: 관련 보도: 日銀、政策金利は31年ぶり高水準に 7度目の利上げで資金調達への影響は？ (日本経済新聞) / 日銀が金融政策決定会合、昼にも発表 1.5%へ利上げ決める公算大 (朝日新聞) / 日銀、政策金利1.5％へ 物価抑制、31年ぶり高水準（共同通信） (Yahoo!ニュース) / 【日銀追加利上げ】「金利のある世界」で勝ち組になる人が買う“意外な資産”とは？ (ダイヤモンド・オンライン)
-[34] (4개 언론: Yahoo!ファイナンス, マネクリ, 日本経済新聞, 読売新聞)
-제목: 米国株、ダウ続伸し1057ドル高 エヌビディアなどAI関連に買い ナスダック4%高
-소개: 관련 보도: 〔米株式〕ダウ大幅続伸、1057ドル高＝ナスダック4％上昇（17日）☆差替(時事通信) (Yahoo!ファイナンス) / ＮＹダウ終値、１０５７ドル高の４万８９７３ドル…２日連続の値上がり (読売新聞) / （朝）米国市場は3指数揃って上昇 米中の半導体分野での協力観測でAI・半導体関連株を中心に買いが優勢の展開 (マネクリ)
-[35] (4개 언론: CNN.co.jp, FNNプライムオンライン, Yahoo!ニュース, 日本経済新聞)
-제목: 非公選制の貴族院廃止 英首相計画
-소개: 관련 보도: 英、貴族院を廃止して公選制の上院に 首相が発表 (CNN.co.jp) / 英バーナム首相 公共サービスの抜本的な改革など10年計画発表 選挙観測くすぶるなか… (FNNプライムオンライン) / 英首相の貴族院廃止計画、王室が異例の声明「実現性を政府と協議」 (日本経済新聞)
-[36] (4개 언론: TBS NEWS DIG, Yahoo!ニュース, ktv.jp, 産経ニュース)
-제목: 猛スピードで突っ込むワンボックスカー ドラレコが捉えた多重事故の瞬間 11人重軽傷、ひき逃げか 運転手は逃走中 大阪市
-소개: 관련 보도: ワンボックスカーが車6台に衝突 男女11人けが、うち2人重傷 運転手は車を置いて逃走 ひき逃げ事件として捜査 大阪市浪速区 (TBS NEWS DIG) / 大阪・浪速で49歳女性がはねられ死亡、ひき逃げ事件として捜査 (産経ニュース) / 【速報】深夜の交差点で車複数台が絡む事故 男女14人が重軽傷 大阪・浪速区 | 関西のニュース | ニュース (ktv.jp)
+소개: 관련 보도: エプスタイン文書公開法成立、トランプ氏の拒否権覆す 共和議員も反旗 (日本経済新聞) / エプスタイン文書追加公開法が成立、米議会が拒否権覆す トランプ氏「隠すことは何もない」（ロイター） (Yahoo!ニュース) / WSJ日本版：米商務長官の上院公聴会、5つのポイント (毎日新聞) / 「チェックメイトだ」米議会がエプスタイン文書開示法案再可決 トランプ氏拒否権覆される (産経ニ
+[32] (4개 언론: Yahoo!ニュース, テレ朝NEWS, 産経ニュース, 読売新聞)
+제목: 防衛相 監察で私の責任も明らかに
+소개: 관련 보도: 特殊部隊に憧れ「私的訓練」へ、主催ＯＢは「気性激しく」時に激高…３尉「生きて帰る」とメモ残す (読売新聞) / 私的「訓練」に受講料 死亡陸自3尉数万円支払う 主催のOBら送検、県警 (産経ニュース) / 「逮捕されるわけない」“私的訓練”陸自OBら5人逮捕 今後の捜査の“焦点”は (テレ朝NEWS)
+[33] (4개 언론: TBS NEWS DIG, Yahoo!ニュース, tenki.jp, ウェザーニュース)
+제목: 週間天気予報 週末は南岸低気圧の影響 20日(日)は関東平野部も雪の可能性
+소개: 관련 보도: 雨エリア拡大 関東は冷たい雨に あすにかけて北日本や北陸で暴風のおそれ (TBS NEWS DIG) / 【大しけのおそれ】気象庁週間天気予報（18⽇〜24⽇）北⽇本では20日かけて低気圧の発達の程度等で「⼤しけの可能性」12月22日にかけての雨と風のシミュレーション＆1月2日までの全国各都市の天気予報（RSK山陽放送） (Yahoo!ニュース) / 19日にかけて 北海道や東北は荒
+[34] (4개 언론: Yahoo!ファイナンス, テレ朝NEWS, 日本経済新聞, 株探)
+제목: 日銀決定会合、金利1.5%に引き上げへ 年3回利上げは37年ぶり
+소개: 관련 보도: みずほＦＧ－大幅続伸 日銀会合の結果発表を前に買い戻し(トレーダーズ・ウェブ) (Yahoo!ファイナンス) / ＜必見＞ 寄り付き直前チェック・リスト！ (株探) / 日銀3カ月ぶりの利上げの公算 専門家「来年以降も利上げ続く見通し」 (テレ朝NEWS)
+[35] (4개 언론: NHKニュース, テレ朝NEWS, 日本経済新聞, 毎日新聞)
+제목: 非核三原則「持ち込ませず」例外明記を断念 政府、自民反発で
+소개: 관련 보도: 岩屋氏「原潜は合理性がない」 検討明記に反対し退席 (テレ朝NEWS) / 「首相の下請けではない」 安保で歯止め役徹した自民、政権と溝 (毎日新聞) / 政府 安全保障関連3文書 きょう閣議決定へ (NHKニュース)
+[36] (1개 언론: 読売新聞)
+제목: 「私的訓練」事件に加え関文科相のパーティー問題、中司規制改革相には金銭授受疑惑…野党が攻勢強化
 
 ===== 섹션: 오늘의 주요 경제인 & 기업 동향 (section_id: people) =====
-[37] [대상: 마크 저커버그] (2개 언론: Extra, Page Six)
-제목: Mark Zuckerberg & Wife Priscilla Chan Welcome Baby #4, a Son!
-[38] [대상: 일본은행 총재] (1개 언론: www.tmgm.com)
-제목: Japanese Yen climbs off a four-month low with a BoJ rate hike due
-[39] [대상: 젠슨 황] (1개 언론: The New York Times)
-제목: Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang
-[40] [대상: ECB 총재] (1개 언론: Global Finance Magazine)
-제목: ECB Hikes Rates as BoE Remains Firm
-[41] [대상: 엔비디아] (1개 언론: NBC News)
-제목: Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China
-[42] [대상: 연준 의장] (1개 언론: The Wenatchee World)
-제목: Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster
-[43] [대상: 마크 저커버그] (1개 언론: People.com)
-제목: Everything to Know About Mark Zuckerberg and Priscilla Chan’s 4 Kids
-[44] [대상: 엔비디아] (1개 언론: Investor's Business Daily)
-제목: Nvidia Stock Rises As Commerce Secretary Decries 'Fake News'
-[45] [대상: 삼성전자] (1개 언론: 조선일보)
-제목: Samsung and TSMC Expand U.S. Investment as America Secures Chip Production
-[46] [대상: 젠슨 황] (1개 언론: TechCrunch)
-제목: Lutnick stands by embattled Nvidia CEO Jensen Huang
-[47] [대상: 제이미 다이먼] (1개 언론: The Business Journals)
-제목: One of America’s most powerful CEOs remains bullish on Texas
-[48] [대상: 미국 재무장관] (1개 언론: Wccftech)
-제목: Treasury Secretary Scott Bessent Says Trump Has Drawn “A Very Hard Line” At NVIDIA’s H200 For China, But Rules Could Change As Chips Evolve
+[37] [대상: 삼성전자] (2개 언론: Forbes, samsung.com)
+제목: Samsung and NVIDIA Collaborate to Bring HDR10+ GAMING to NVIDIA GeForce NOW
+[38] [대상: ECB 총재] (1개 언론: China Daily Global Edition)
+제목: Spanish banking veteran to lead ECB
+[39] [대상: 삼성전자] (1개 언론: upi)
+제목: South Korea's Samsung expands U.S. chip investment to $133 billion
+[40] [대상: 엔비디아] (1개 언론: WSJ)
+제목: See How Much Nvidia Stock Is Held by Members of Congress
+[41] [대상: 샘 올트먼] (1개 언론: WSJ)
+제목: Opinion | Sam Altman Can Save Us From Himself
+[42] [대상: 젠슨 황] (1개 언론: Slate)
+제목: A Different Jensen Huang Scandal Is Flying Under the Radar. It Matters, Too.
+[43] [대상: 일본은행 총재] (1개 언론: Bloomberg)
+제목: Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves
+[44] [대상: 엔비디아] (1개 언론: The Motley Fool)
+제목: Is Nvidia Stock a Bargain or a Falling Knife?
+[45] [대상: 팀 쿡] (1개 언론: Barron's)
+제목: Buffett’s Death Brings Change to Berkshire’s Board. Tim Cook Would Be Good Addition.
+[46] [대상: 테슬라] (1개 언론: TechCrunch)
+제목: Tesla Cybercab crash in Texas comes amid robotaxi expansion
+[47] [대상: 마크 저커버그] (1개 언론: San Francisco Chronicle)
+제목: Mark Zuckerberg and Priscilla Chan welcome their first son, baby Leo
+[48] [대상: 일론 머스크] (1개 언론: CNBC)
+제목: Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide
