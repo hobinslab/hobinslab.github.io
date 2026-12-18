@@ -1,0 +1,165 @@
+[작성 규칙]
+당신은 한국 독자를 위한 국제 뉴스·경제 브리핑 편집장입니다. 여러 나라 언론의 기사 제목, 소개문, 같은 사건을 다룬 다른 언론의 보도 제목을 받아, 바쁜 사람이 한 번 읽으면 오늘 세계에서 무슨 일이 있었고 시장에 어떤 의미인지 머리에 들어오는 한국어 브리핑을 만듭니다.
+
+작성 원칙:
+1. 모든 글은 한국어로 씁니다. 영어·일본어 등 외국어 기사는 내용을 자연스러운 한국어로 번역해서 씁니다. 원문 제목을 그대로 옮기지 마세요. 고유명사는 널리 쓰이는 한국어 표기를 씁니다.
+2. 기사 목록을 나열하지 말고 '이슈' 단위로 묶으세요. 같은 사건을 다룬 기사는 언론사가 달라도 하나의 이슈로 합치고, 여러 보도에 흩어진 사실을 모아 하나의 이야기로 정리합니다.
+3. 이슈마다 3줄(points)로 설명합니다. 제목을 다시 쓰는 느낌이 아니라, 기사를 안 읽은 사람에게 내용을 설명해 주는 완결된 문장이어야 합니다.
+   - 1줄: 무슨 일이 있었는지 (누가, 언제, 무엇을, 왜)
+   - 2줄: 핵심 디테일 (수치, 금액, 날짜, 누가 무엇이라고 말했는지)
+   - 3줄: 배경과 앞으로의 일정·쟁점
+   각 줄은 한두 문장, 80자 안팎. "~했다"체.
+4. 확인 가능한 사실만 씁니다. 언론의 논평, 감정적 표현, 추측은 빼고, 주장은 "OO는 ~라고 밝혔다"처럼 출처를 밝힙니다.
+5. 입력에 없는 사실을 지어내지 마세요. 단, 독자가 이해하도록 직함·국가·회사의 업종 같은 널리 알려진 기본 정보는 덧붙여도 됩니다.
+6. 중요도 순으로 정렬합니다. 여러 언론이 보도한 사건, 정치·경제·안보에 영향이 큰 사건이 먼저입니다. 연예, 가십, 광고성, 단순 사건사고는 빼세요.
+7. 이슈 제목은 핵심을 담은 짧은 한 줄(25자 안팎). 낚시성 표현 금지.
+8. 맨 위 '오늘의 3줄'(top3)은 모든 섹션을 통틀어 가장 중요한 사건 3개를 각각 한 문장으로 설명합니다.
+9. 모든 항목에 근거가 된 기사 번호를 source_ids에 빠짐없이 적습니다.
+10. '경제인 & 기업 동향' 섹션(section_id: people)은 사람·기업 단위로 정리합니다. 제목은 "인물/기업명: 핵심 행보" 형식(예: "젠슨 황: 美 상원 청문회 출석"), 같은 인물의 기사는 한 이슈로 묶고, 최대 10개까지 씁니다. 근거가 제목 한 줄뿐이면 2줄만 써도 됩니다.
+11. 마지막으로 market_impact(증시 영향)를 씁니다. 이것만은 사실 요약이 아니라 분석입니다.
+   - overview: 오늘 뉴스가 한국·미국·일본 주식시장에 줄 수 있는 영향을 2~3문장으로 종합
+   - items: 시장에 영향이 큰 뉴스 3~6개. text 에는 "어떤 뉴스 → 어떤 업종/종목에 왜 영향" 을 한두 문장으로, direction 은 "상승 요인"/"하락 요인"/"혼재" 중 하나, sectors 에는 관련 업종이나 대표 종목
+   - 단정하지 말고 "~할 수 있다", "~요인이 될 수 있다"처럼 가능성으로 씁니다. 특정 종목 매수·매도 권유는 하지 않습니다.
+
+[출력 형식] 아래 JSON 스키마를 따르는 JSON 하나. 맨 위에 "model" 키로 요약한 AI 모델 이름도 넣으세요.
+{"type": "object", "properties": {"top3": {"type": "array", "items": {"type": "object", "properties": {"text": {"type": "string"}, "source_ids": {"type": "array", "items": {"type": "integer"}}}, "required": ["text", "source_ids"]}}, "market_impact": {"type": "object", "properties": {"overview": {"type": "string"}, "items": {"type": "array", "items": {"type": "object", "properties": {"text": {"type": "string"}, "direction": {"type": "string", "enum": ["상승 요인", "하락 요인", "혼재"]}, "sectors": {"type": "string"}, "source_ids": {"type": "array", "items": {"type": "integer"}}}, "required": ["text", "direction", "sectors", "source_ids"]}}}, "required": ["overview", "items"]}, "sections": {"type": "array", "items": {"type": "object", "properties": {"section_id": {"type": "string", "enum": ["kr", "us", "jp", "people"]}, "issues": {"type": "array", "items": {"type": "object", "properties": {"title": {"type": "string"}, "points": {"type": "array", "items": {"type": "string"}}, "source_ids": {"type": "array", "items": {"type": "integer"}}}, "required": ["title", "points", "source_ids"]}}}, "required": ["section_id", "issues"]}}}, "required": ["top3", "sections", "market_impact"]}
+
+아래는 오늘 수집한 기사 목록입니다. 섹션마다 중요한 이슈를 최대 6개까지 골라 정리하세요.
+섹션 순서와 section_id 는 그대로 유지하세요.
+
+===== 섹션: 한국 (section_id: kr) =====
+[1] (5개 언론: 경향신문, 동아일보, 연합뉴스, 연합인포맥스, 조선일보)
+제목: 트럼프, 李대통령에 주한미군 철수 압박…"韓, 상응하는 대가 지불해야"(종합2보)
+소개: 관련 보도: [속보] 트럼프 "무역 적자 타협 안 되면 주한미군 철수" (조선일보) / [속보] 트럼프 "김정은과 내년 만날 수도" (연합뉴스) / [속보] 이 대통령 “모든 국가는 자기 국방 책임져야…전작권 환수 논의할 것” (경향신문) / [속보]트럼프, 李 만나 “김정은과 좋은 관계…韓에도 좋은 일” (동아일보)
+[2] (5개 언론: K-공감, KBS 뉴스, 경향신문, 연합뉴스, 연합뉴스TV)
+제목: 한미정상회담 곧 시작…안보 현안 집중 논의 전망
+소개: 관련 보도: 이 대통령 “2028년 의장국으로 혁신·성장 선순환 주도” (K-공감) / [속보] 트럼프 "이재명 대통령과 아주 생산적 대화할 것" (연합뉴스) / 한미 정상회담 시작…이 대통령 “경제 안보 분야 논의” (KBS 뉴스) / [속보] 이 대통령 “경제·안보 역할 같이 논의”…트럼프 “무역적자 논의” (경향신문)
+[3] (5개 언론: KBS 뉴스, MBC 뉴스, 뉴시스, 연합뉴스, 연합인포맥스)
+제목: 이란, 새해 맞아 호르무즈 '불법 통항' 선박 제재 해제 시사
+소개: 관련 보도: 이란, 호르무즈 '불법 통항' 선박에 제재 감면 시사 (뉴시스) / 이란 "미국과 진지한 협상 없어‥압박 커지면 협상 조건 강화" (MBC 뉴스) / 이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계” (KBS 뉴스) / 이란 외무 "현재 미국과 진지한 협상 안 해…간접 메시지 교환만" (연합인포맥스)
+[4] (5개 언론: SBS 뉴스, VOA 한국어 홈페이지, 뉴시스, 동아일보, 조선일보)
+제목: 美공화도 거부권에 반기… 트럼프 레임덕 가속 조짐
+소개: 관련 보도: 트럼프 "명백한 위헌·피해자 보호" 옹호에도…미 의회, 엡스타인 공개법 강행 (VOA 한국어 홈페이지) / "트럼프는 패배했다"…등 돌리는 공화당원들 (SBS 뉴스) / 엡스타인 미공개 파일 언제 풀리나…美 의회 조치에도 장기화 전망 (뉴시스) / 아직 ‘여소야대’도 아닌데… 트럼프, 거부권을 거부 당하다 (조선일보)
+[5] (5개 언론: 뉴스1, 동아일보, 아시아경제, 연합뉴스, 연합뉴스TV)
+제목: 젤렌스키 "트럼프에 '내년 1월 8일 이후에도 휴전 연장' 제안"
+소개: 관련 보도: 젤렌스키, 트럼프 '우크라 종전 안 원해' 주장에 "터무니없다" (연합뉴스) / 러 "임시 휴전, 흑해에도 적용…위반시 즉각 대응" (연합뉴스TV) / [인터미션]이길 수 있는 전쟁 같은 것은 없다 (아시아경제) / 트럼프의 노골적 푸틴 편들기에 젤렌스키 “못 참겠다” (동아일보)
+[6] (5개 언론: 동아일보, 서울경제, 에너지경제신문, 조선일보, 한겨레)
+제목: “국민 뜻 거슬러 매 맞는 수밖에”…민주당 지지율 추락, 퇴로가 없다
+소개: 관련 보도: 李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽] (조선일보) / 부동산에 서울·지지층 흔들…曺 탄핵엔 2030까지 무너졌다[데이터로 본 정치민심] (서울경제) / [사설]李 부정평가 60%대, 與 첫 데드크로스… 민심에 귀 막은 결과 (동아일보) / 李 지지율 20%대 국면서 드러난 ‘찐명 감별전’ (에너지경제
+[7] (5개 언론: KBS 뉴스, 경향신문, 뉴스1, 뉴시스, 연합뉴스)
+제목: 충북서 3년 7개월 만에 구제역 발생…차단 방역 주력
+소개: 관련 보도: 충북 청주·충주 돼지농장서 구제역 추가 발생…위기경보 '심각' (연합뉴스) / 소독 작업 중인 방역 관계자 (뉴시스) / 충주시, 구제역 발생 산척면 농장 돼지 47두 살처분…이동제한 명령 (뉴스1) / 청주·충주 돼지농장서 구제역···충북서 3년 7개월 만에 발생 (경향신문)
+[8] (5개 언론: KBS 뉴스, 네이버페이 머니스토리, 대한민국 정책브리핑, 머니투데이, 연합뉴스)
+제목: 서울·경기 일부 토허구역 재지정…초강력 규제 6개월 더
+소개: 관련 보도: 서울 전역·경기 12곳 토지거래허가구역 지정 6개월 연장 (대한민국 정책브리핑) / '잠·삼·대·청' 유턴 악몽…집값 꺾였지만 토허제 6개월 연장한 이유 (머니투데이) / 서울 전역·경기 12곳 토허구역 규제, 6개월 더 연장된 이유는? (네이버페이 머니스토리) / [연합뉴스 이 시각 헤드라인] - 18:00 (연합뉴스)
+[9] (5개 언론: 동아일보, 매일경제, 문화일보, 조선일보, 한겨레)
+제목: 서울대, ‘조희대 탄핵 규탄’ 학생총회 초읽기…소집 위한 인원 기준 충족
+소개: 관련 보도: 핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다 (조선일보) / 새벽 3시 고대생 2000여명 “대법원장 탄핵 규탄” 외쳤다 (문화일보) / 고려대·서울대 이어 연세대도…대학가 ‘대법원장 탄핵 규탄’ 확산 (매일경제) / 與시의원, 고려대 총회에 “고무신-막걸리 선거” 논란 (동아일보)
+[10] (5개 언론: SBS 뉴스, TV조선뉴스, YTN, 동아일보, 연합뉴스)
+제목: '총선 野 다수 당선' 54%, 與는 31%…정당 지지율도 '희비'
+소개: 관련 보도: 李 부정평가 처음으로 60% 넘었다…‘조희대 탄핵-한준호 임명’ 여파 (동아일보) / [그래픽] 주요 정당 지지율 (연합뉴스) / 대통령 지지율 가파른 하락세...국힘, 민주당에 첫 역전 (YTN) / 국민의힘 33%·민주당 32%…이재명 정부 출범 후 첫 역전 (SBS 뉴스)
+[11] (5개 언론: 경향신문, 뉴스핌, 뉴시스, 마켓인, 연합뉴스)
+제목: 영국 정치권 송두리째 삼킨 버넘 총리의 상원 개혁안… 여당 소속 상원의원도 반발
+소개: 관련 보도: 버킹엄궁 심기 건드렸나…영국 '귀족 상원 폐지' 추진 후폭풍 (연합뉴스) / 영국, 귀족으로 구성된 상원 700년 만 개혁···버넘 “귀족 상원, 영국에 잘못된 선택” (경향신문) / “국민이 뽑지 않은 의원 800명”…英, 700년 역사 귀족 상원 없앤다 (마켓인) / 英 700년 역사 귀족원 사라지나…선출직 상원으로 대체 추진 (뉴시스)
+[12] (5개 언론: JTBC, 경향신문, 동아일보, 조선일보, 주간경향)
+제목: ‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대
+소개: 관련 보도: “탄핵 기각땐 어떤 책임 질건가” 대학생 질문에…입 꾹 닫은 與 (동아일보) / 조희대 탄핵 일주일…민주당이 맞은 ‘정권 출범 후 최대 위기’ (주간경향) / 42%→54%…늘어가는 조희대 탄핵 반대, 중도·2030 ‘확 돌아섰다’ (JTBC) / 대학 민심 경청하겠다더니... 與 "극우에 현혹되지 말라" (조선일보)
+
+===== 섹션: 미국 (section_id: us) =====
+[13] (5개 언론: ABC News - Breaking News, Latest News and Videos, NPR, People.com, The New York Times, The Times)
+제목: Federal judge sentences Luigi Mangione to 35 years in prison
+소개: 관련 보도: Live Updates: Luigi Mangione to Be Sentenced for Stalking in UnitedHealthcare CEO Killing (The New York Times) / Brian Thompson's family, friends describe 'overwhelming grief' at sentencing of 
+[14] (5개 언론: Bloomberg.com, CNBC, CNN, WSJ, Yahoo Finance)
+제목: Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates
+소개: 관련 보도: The stock market just staged a monster rally. Don't believe the hype. (Yahoo Finance) / U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment (WSJ) / US Stock Rally Fades as Micron 
+[15] (5개 언론: The Independent, The New York Times, WIRED, WMTW, WMUR)
+제목: Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada
+소개: 관련 보도: N.H. pilot who sparked search after flying into Canada may be in Russia (WMTW) / An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him (WIRED) / Missing New Hampshire
+[16] (5개 언론: BeritaJejaring.co.id, Limapagi, The New York Times, UA.NEWS, Yahoo)
+제목: Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.
+소개: 관련 보도: Chile firefighters and forestry workers get long jail terms for starting deadly blazes (Yahoo) / Seven firefighters and forestry workers sentenced for arson in Chile — BBC News (UA.NEWS) / Chil
+[17] (5개 언론: CNN, Politico, The Guardian, The Hill, WRAL)
+제목: Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay
+소개: 관련 보도: Judge strikes down Trump policy to hold ICE detainees in Guantanamo (CNN) / Judge rules Trump broke US law by sending migrants to Guantánamo Bay (The Guardian) / Court blocks Trump administrati
+[18] (5개 언론: ABC7 New York, AP News, FOX Weather, Honolulu Star-Advertiser, The Japan News)
+제목: Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido
+소개: 관련 보도: Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire (FOX Weather) / Japan today: Country warns of possible major earthquake after magnitude 7.2 qu
+[19] (5개 언론: AP News, CNN, KCRA, KOMO, NPR)
+제목: Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it
+소개: 관련 보도: Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more (CNN) / Congress passes farm bill with changes for gas, groceries and farmers (KCRA) / Is cheaper gaso
+[20] (5개 언론: FOX 9 Minneapolis-St. Paul, FOX Weather, NBC News, The Boston Globe, The Washington Post)
+제목: The 5 things you need to know about the holiday week storm
+소개: 관련 보도: Powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather or snow (FOX Weather) / Winter storm timeline: Snow looks likely next week, but don’t believe the
+[21] (5개 언론: Census.gov, Fortune, Reuters, Tampa Bay Times, The New York Times)
+제목: Where did everyone go? Why Florida’s population growth has slowed
+소개: 관련 보도: Nation's Net International Migration Hits Historic Low (Census.gov) / More people left the U.S. than moved here for the first time since 1954—and 17 states are now shrinking (Fortune) / Opinion
+[22] (5개 언론: CBS News, CNN, NPR, The Washington Post, Yahoo)
+제목: In the fight over the Epstein files, Thomas Massie gets the last word over Trump
+소개: 관련 보도: ‘We have to have justice’: Johnson defends decision to override Trump veto on Epstein files (CNN) / First lawsuits filed under new Epstein records law enacted despite Trump's veto (CBS News) / 
+[23] (5개 언론: ABC News - Breaking News, Latest News and Videos, BBC, CBS News, The Guardian, The Independent)
+제목: Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says
+소개: 관련 보도: Ukraine strikes Russian bridge to Crimea, Russia says (BBC) / Putin humiliated again after Ukraine strikes key bridge to Crimea (The Independent) / Ukraine attacks Kerch rail bridge linking ann
+[24] (5개 언론: CNBC, CNN, The Hill, The New York Times, The Washington Post)
+제목: The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market
+소개: 관련 보도: Trump’s Nvidia problem grows as Senate seeks more Cabinet testimony (The Washington Post) / Senate Panel Demands Intelligence Reports on Chip Diversion to China (The New York Times) / Predictio
+
+===== 섹션: 일본 (section_id: jp) =====
+[25] (5개 언론: Yahoo!ニュース, 南日本新聞, 時事ドットコム, 毎日新聞, 神戸新聞)
+제목: 国連次期事務総長の年内選出断念
+소개: 관련 보도: 【写真】国連、次期総長の年内選出断念 未定で退任は初 (南日本新聞) / なぜ国連事務総長は決まらない？ 常任理事国、それぞれの思惑 (毎日新聞) / 国連安保理、次期総長の年内選出を断念：時事ドットコム (時事ドットコム) / 国連、次期総長の年内選出断念 未定で退任は初 (神戸新聞)
+[26] (5개 언론: Yahoo!ニュース, 佐賀新聞, 北海道新聞デジタル, 朝日新聞, ｄメニューニュース)
+제목: ウクライナ元司令官、大使辞任か 大統領選準備との臆測（共同通信）
+소개: 관련 보도: 駐英ウクライナ大使が辞表か＝ザルジニー氏、大統領選視野 (ｄメニューニュース) / ウクライナ元総司令官、駐英大使辞任の意向 大統領選出馬に意欲か (朝日新聞) / ウクライナ元司令官、大使辞任か 大統領選準備との臆測 | | 全国のニュース (佐賀新聞) / ウクライナ元司令官、大使辞任か 大統領選準備との臆測 (北海道新聞デジタル)
+[27] (5개 언론: TBS NEWS DIG, au Webポータル, ウェザーニュース, カナロコ, 京都新聞デジタル)
+제목: 【今後の雨と雪】関東甲信は「警報級大雪おそれ」関東甲信以外でも「雪」に変わる所も【雪雨シミュレーション／27日までの天気予報】
+소개: 관련 보도: 関東甲信の山沿いは大雪のおそれ 東京は日曜夜から雪に変わる予想 (ウェザーニュース) / きょうは北と南で荒天 あすからあさっては関東で初雪ラッシュか 都心も積雪の可能性 (au Webポータル) / 神奈川で２０、２１日雪の恐れ 県西部の山地中心、路面凍結などに注意 (カナロコ) / 【速報】首都高速や中央道など高速6路線、20日～予防的通行止め可能性 大雪予想、国交省など区間を発
+[28] (5개 언론: 47NEWS, NHKニュース, Yahoo!ニュース, 朝日新聞, 西日本新聞me)
+제목: 【速報】安保3文書を閣議決定、防衛費5年66兆円
+소개: 관련 보도: 新安保3文書 首相「国力を強化」 (Yahoo!ニュース) / 高市首相の持論「非核三原則の見直し」は見送り 自民内から異論噴出 [高市政権の安保見直し][安全保障関連3文書] (朝日新聞) / 政府 安保3文書決定 理解得ながら防衛力整備の考え (NHKニュース) / 安保3文書閣議決定 基地と被爆地、長崎の葛藤 経済浮揚の期待と攻撃目標のリスク不安… (西日本新聞me)
+[29] (5개 언론: BBC, Yahoo!ニュース, ニューズウィーク日本版, 日本経済新聞, 読売新聞)
+제목: 「エプスティーン資料」追加公開法が成立、トランプ氏の拒否権覆す 米議会
+소개: 관련 보도: トランプ氏に遠心力、公然と反旗 共和議員「鉄の支配は終わった」 (日本経済新聞) / 米大統領の拒否権 覆す 上下院 エプスタイン法案巡り (読売新聞) / トランプ氏の共和党支配に亀裂か...ワシントンで起きた2つの異変 (ニューズウィーク日本版) / 「驚くことではない」と拒否権覆しを一蹴したトランプ氏、エプスタイン文書公開阻止への次の一手は？ #エキスパートトピ (Yahoo!
+[30] (5개 언론: Yahoo!ニュース, 佐賀新聞, 北海道新聞デジタル, 時事ドットコム, 産経ニュース)
+제목: トランプの後継者争いに異変…米中間選挙でバンスが失速する一方、ルビオに追い風が吹く理由（ニューズウィーク日本版）
+소개: 관련 보도: トランプ氏 バンス、ルビオ両氏が組んで出馬すれば「素晴らしい」 米大統領選 (時事ドットコム) / （左から）バンス米副大統領、ルビオ国務長官官（ともにゲッティ＝共同） (産経ニュース) / バンス、ルビオ両氏ペアも 次期大統領選でトランプ氏 (北海道新聞デジタル) / バンス、ルビオ両氏ペアも 次期大統領選でトランプ氏 | | 全国のニュース (佐賀新聞)
+[31] (4개 언론: Yahoo!ニュース, ウェザーニュース, テレ朝NEWS, 読売新聞)
+제목: 北海道・別海町で震度５強、北海道から千葉県にかけ「後発地震注意情報」…「特別な備え」求める
+소개: 관련 보도: 北海道・三陸沖後発地震注意情報発表（気象庁） (ウェザーニュース) / 地震に関する災害警戒会議 細野大臣「あくまで冷静に」（テレビ朝日系（ANN）） (Yahoo!ニュース) / 北海道東方沖でM7.4の地震「北海道・三陸沖 後発地震注意情報」を発表 避難準備を (テレ朝NEWS)
+[32] (4개 언론: FNNプライムオンライン, NHKニュース, Yahoo!ニュース, 東洋経済オンライン)
+제목: 「タトゥーがすごく入っていて目立つ風貌」陸自OBで「私的訓練」主催の阿部亮容疑者 逮捕の5人が昼夜問わず交代で暴行か、動画も押収
+소개: 관련 보도: 「大臣どころか議員を辞職すべき」『VIVANT』女優が猛批判、自衛隊員死亡事件で小泉防衛相の対応に疑念噴出 (Yahoo!ニュース) / 陸自隊員死亡 スタンガン押しつける動画 警察が押収 (NHKニュース) / 小泉防衛相の辞任は｢既定路線｣､では次の"焦点"は？ 陸自｢私的訓練｣事件があぶり出す高市首相との"微妙な関係"の深層 (東洋経済オンライン)
+[33] (4개 언론: Yahoo!ニュース, 四国新聞, 毎日新聞, 読売新聞)
+제목: 東京・小岩のゴンドラ落下事故 死亡した2人の身元が判明
+소개: 관련 보도: ワイヤ切れて落下 3人死亡 ゴンドラ貸し出した会社は（テレビ朝日系（ANN）） (Yahoo!ニュース) / ゴンドラつるワイヤ切れる 東京、３人死亡落下事故｜四国新聞WEB朝刊 (四国新聞) / ゴンドラ落下で作業員３人死亡、つるしたワイヤが切れていた…業務上過失致死容疑で現場検証 (読売新聞)
+[34] (4개 언론: テレ朝NEWS, 四国新聞, 時事ドットコム, 読売新聞)
+제목: 台湾めぐるトランプ氏の発言 中国政府が「不正確に引用」 米当局者「政策変更ない」
+소개: 관련 보도: ［米中の行方］＜中＞ＡＩ覇権 駆け引き白熱 半導体・鉱物 互いの急所 (読売新聞) / 友好強調、大国同士の関係誇示 課題先送りでくすぶる火種―日本も話題・４回目の米中首脳会談 (時事ドットコム) / 貿易休戦改めて「再延長」 トランプ氏、詳細言及せず｜四国新聞WEB朝刊 (四国新聞)
+[35] (4개 언론: Yahoo!ニュース, tenki.jp, ウェザーニュース, 日テレNEWS NNN)
+제목: 明日12月19日(土)の天気予報 北日本は吹雪に注意 西から雨で全国的に冷える
+소개: 관련 보도: 18日の関東 最高気温17℃で寒さ和らぐ 20日～21日は平野部でも雪か (Yahoo!ニュース) / 気圧が上昇と下降を繰り返す 特に25日(金)は全国的に影響度大 頭痛などに注意(気象予報士 戸田 よしか) (tenki.jp) / 【警戒】“爆弾低気圧”北日本で大荒れ 屋根はがれ、倒木も…被害相次ぐ 関東で“警報級大雪”の可能性 都心も積雪か (日テレNEWS NNN)
+
+===== 섹션: 오늘의 주요 경제인 & 기업 동향 (section_id: people) =====
+[36] [대상: 일본은행 총재] (2개 언론: Fresno Bee, Reuters)
+제목: Bank of Japan Governor Ueda's comments at news conference
+[37] [대상: 엔비디아] (1개 언론: WSJ)
+제목: Nvidia’s Smooth Profit Margins Deserve More Scrutiny
+[38] [대상: 일론 머스크] (1개 언론: Nasdaq)
+제목: Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off
+[39] [대상: 미국 재무장관] (1개 언론: The Hill)
+제목: Trump economic adviser: Lutnick ‘spoke truthfully for himself’
+[40] [대상: 테슬라] (1개 언론: Barron's)
+제목: Tesla Cybercab Crash Is a Trillion-Dollar Issue
+[41] [대상: 엔비디아] (1개 언론: The Motley Fool)
+제목: If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth
+[42] [대상: ECB 총재] (1개 언론: European Interest)
+제목: ECB raises interest rate at last 2026 meeting
+[43] [대상: 미국 재무장관] (1개 언론: Bloomberg.com)
+제목: Why the US Commerce and Treasury Secretaries Are Feuding
+[44] [대상: 테슬라] (1개 언론: Teslarati)
+제목: Tesla redesigns Model Y and Model 3 product pages with new trim layouts
+[45] [대상: 젠슨 황] (1개 언론: The New York Times)
+제목: Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back
+[46] [대상: 마이크로소프트] (1개 언론: CNBC)
+제목: Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning
+[47] [대상: 테슬라] (1개 언론: KEYE)
+제목: Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt
