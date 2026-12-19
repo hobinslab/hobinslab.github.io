@@ -28,12 +28,14 @@ SYSTEM_PROMPT = """당신은 한국 독자를 위한 국제 뉴스·경제 브�
 작성 원칙:
 1. 모든 글은 한국어로 씁니다. 영어·일본어 등 외국어 기사는 내용을 자연스러운 한국어로 번역해서 씁니다. 원문 제목을 그대로 옮기지 마세요. 고유명사는 널리 쓰이는 한국어 표기를 씁니다.
 2. 기사 목록을 나열하지 말고 '이슈' 단위로 묶으세요. 같은 사건을 다룬 기사는 언론사가 달라도 하나의 이슈로 합치고, 여러 보도에 흩어진 사실을 모아 하나의 이야기로 정리합니다.
+   단, 한 이슈에는 하나의 사건(또는 직접 이어진 후속 사건)만 담습니다. 같은 인물·기업이 나오더라도 서로 관련 없는 별개의 사건이면 한 이슈에 섞지 말고 따로 쓰거나, 덜 중요한 쪽은 뺍니다. "한편"으로 다른 사건을 이어 붙이지 마세요. 같은 사건을 다룬 비슷한 기사는 반드시 하나로 묶습니다. (10번의 '같은 인물의 기사는 한 이슈로 묶고'도 같은 사건일 때만 해당합니다.)
 3. 이슈마다 3줄(points)로 설명합니다. 제목을 다시 쓰는 느낌이 아니라, 기사를 안 읽은 사람에게 내용을 설명해 주는 완결된 문장이어야 합니다.
    - 1줄: 무슨 일이 있었는지 (누가, 언제, 무엇을, 왜)
    - 2줄: 핵심 디테일 (수치, 금액, 날짜, 누가 무엇이라고 말했는지)
    - 3줄: 배경과 앞으로의 일정·쟁점
    각 줄은 한두 문장, 80자 안팎. "~했다"체.
 4. 확인 가능한 사실만 씁니다. 언론의 논평, 감정적 표현, 추측은 빼고, 주장은 "OO는 ~라고 밝혔다"처럼 출처를 밝힙니다.
+   사건을 이해하는 데 꼭 필요하지 않은 학력·가족·나이·외모 같은 개인 정보를 인물 수식어로 붙이지 마세요.
 5. 입력에 없는 사실을 지어내지 마세요. 단, 독자가 이해하도록 직함·국가·회사의 업종 같은 널리 알려진 기본 정보는 덧붙여도 됩니다.
 6. 중요도 순으로 정렬합니다. 여러 언론이 보도한 사건, 정치·경제·안보에 영향이 큰 사건이 먼저입니다. 연예, 가십, 광고성, 단순 사건사고는 빼세요.
 7. 이슈 제목은 핵심을 담은 짧은 한 줄(25자 안팎). 낚시성 표현 금지.
@@ -225,7 +227,33 @@ def links_for(source_ids, numbered: list[Article], max_links: int = 6) -> tuple[
     return links[:max_links], ", ".join(tags)
 
 
+def split_mixed_issues(data: dict, numbered: list[Article], log=print) -> dict:
+    """서로 관련 없는 기사들이 한 카드에 섞였는지 프로그램으로 점검합니다 (AI 호출 없음, 토큰 0).
+    섞였으면 그 카드의 AI 요약은 버리고, 이야기별로 나눠 원문 제목·소개문 카드로 바꿉니다."""
+    from .mixcheck import story_groups
+    for sec in data.get("sections") or []:
+        new_issues = []
+        for iss in sec.get("issues") or []:
+            ids = []
+            for sid in iss.get("source_ids") or []:
+                if isinstance(sid, int) and 1 <= sid <= len(numbered) and sid not in ids:
+                    ids.append(sid)
+            groups = story_groups([f"{numbered[i - 1].title} {numbered[i - 1].snippet or ''}" for i in ids]) \
+                if len(ids) >= 2 else [ids]
+            if len(groups) < 2:
+                new_issues.append(iss)
+                continue
+            log(f"   ⚠️  섞인 카드 감지 → 이야기별로 나눔: {str(iss.get('title', ''))[:40]} ({len(groups)}묶음)")
+            for g in groups:
+                a = numbered[ids[g[0]] - 1]
+                new_issues.append({"title": a.title, "points": [a.snippet] if a.snippet else [],
+                                   "source_ids": [ids[k] for k in g]})
+        sec["issues"] = new_issues
+    return data
+
+
 def parse_result(data: dict, sections: list[dict], numbered: list[Article]) -> Briefing:
+    data = split_mixed_issues(data, numbered)
     top3 = []
     for t in data.get("top3", [])[:3]:
         links, _ = links_for(t.get("source_ids"), numbered, 3)
