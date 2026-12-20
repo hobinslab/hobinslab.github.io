@@ -96,3 +96,63 @@ def story_groups(texts: list[str]) -> list[list[int]]:
     for i in range(len(texts)):
         groups.setdefault(find(i), []).append(i)
     return list(groups.values())
+
+
+TRANSLATE_PROMPT = """아래 기사들의 제목과 소개문을 한국어로 옮기세요. 기사마다 따로 처리합니다.
+- title: 핵심을 담은 자연스러운 한국어 제목 한 줄(30자 안팎). 낚시성·감정적 표현은 빼고 사실만.
+- point: 소개문이 있으면 한 문장으로 번역, 없으면 빈 문자열.
+- 원문에 없는 내용, 사건과 관계없는 학력·가족·나이·외모 수식어를 덧붙이지 마세요.
+반드시 {"items": [{"i": 번호, "title": "...", "point": "..."}]} 형식의 JSON 하나만 출력하세요."""
+
+
+def is_korean(text: str) -> bool:
+    return _script(text) == "ko"
+
+
+@lru_cache(maxsize=1)
+def _light_models() -> tuple[str, ...]:
+    """번역은 가벼운 작업이라 '지금 뉴스'용 가벼운 Gemini 모델부터 씁니다 (아침 요약 모델 한도 아끼기)."""
+    try:
+        import yaml
+        cfg = yaml.safe_load((Path(__file__).parent.parent / "config.yaml").read_text(encoding="utf-8"))
+        return tuple((cfg.get("now") or {}).get("gemini_models") or cfg["llm"]["gemini_models"])
+    except Exception:
+        return ("gemini-3.5-flash-lite", "gemini-flash-lite-latest")
+
+
+def translate_ko(entries: list[dict], log=print) -> dict[int, dict]:
+    """나뉜 카드의 외국어 제목·소개문을 한국어로 (Gemini 전용, 무료. Claude 는 절대 안 씀).
+    entries: [{"i": 번호, "title": 원문 제목, "snippet": 소개문}]  →  {번호: {"title", "point"}}
+    실패하면 빈 dict (원문 그대로 둠)."""
+    import json
+    import os
+    if not entries or not (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")):
+        return {}
+    lines = []
+    for e in entries:
+        lines.append(f"[{e['i']}] 제목: {e['title']}")
+        if e.get("snippet"):
+            lines.append(f"    소개: {e['snippet'][:300]}")
+    try:
+        from google import genai
+        from google.genai import types
+        client = genai.Client()
+    except Exception as e:
+        log(f"   ⚠️  번역 준비 실패: {e}")
+        return {}
+    for model in _light_models():
+        try:
+            resp = client.models.generate_content(
+                model=model, contents="\n".join(lines),
+                config=types.GenerateContentConfig(system_instruction=TRANSLATE_PROMPT,
+                                                   response_mime_type="application/json",
+                                                   max_output_tokens=2000))
+            data = json.loads(resp.text or "")
+            out = {d["i"]: d for d in data.get("items", [])
+                   if isinstance(d, dict) and isinstance(d.get("i"), int) and str(d.get("title", "")).strip()}
+            if out:
+                log(f"   ✓ 나뉜 카드 {len(out)}개 한국어 번역 ({model})")
+                return out
+        except Exception as e:
+            log(f"   ⚠️  번역 {model} 실패: {type(e).__name__}: {str(e)[:120]}")
+    return {}
