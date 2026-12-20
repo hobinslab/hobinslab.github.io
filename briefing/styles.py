@@ -74,6 +74,17 @@ h2.sec+.item{border-top:none}
 .mrow .sectors{font-size:12.5px;color:var(--muted)}
 .disclaimer{font-size:12px;color:var(--muted);margin:12px 0 0}
 .ongo{display:inline-block;font-size:11.5px;font-weight:800;color:#b4570b;background:#fff0d9;padding:3px 9px;border-radius:999px;margin:0 6px 8px 0}
+.days .dhint{float:right;font-size:11.5px;font-weight:600;color:var(--muted);margin-top:4px}
+.dtabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 10px;clear:both}
+.dtabs::-webkit-scrollbar,.dtrack::-webkit-scrollbar{display:none}
+.dtabs button{flex:none;border:0;font:inherit;font-size:12.5px;font-weight:800;padding:6px 12px;border-radius:999px;background:var(--chip);color:var(--sub);cursor:pointer}
+.dtabs button small{font-size:11px;font-weight:600;margin-left:5px;opacity:.75}
+.dtabs button.on{background:var(--ink);color:var(--card-solid)}
+.dtrack{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
+.dslide{flex:0 0 88%;scroll-snap-align:start;box-sizing:border-box;border-radius:18px;padding:14px 16px;background:var(--chip)}
+.dslide.now{background:rgba(255,240,217,.45);border:1px solid #f6dcb4}
+.dslide.past h3{font-size:16px}
+.dlabel{font-size:11.5px;font-weight:800;color:#b4570b;margin:0 0 6px}
 .chg{margin:0 0 10px;font-size:13.5px;font-weight:600;color:#8a4a0f;background:rgba(255,240,217,.6);padding:7px 11px;border-radius:12px}
 .mmeta{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:12.5px;color:var(--sub);margin-top:4px}
 .mmeta b{font-weight:700;color:var(--ink)}.mmeta .hz{font-weight:700;background:var(--chip);padding:1px 8px;border-radius:999px}
@@ -110,3 +121,13 @@ FONTS = '<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pr
 SPY = """<script>(function(){var t=[].slice.call(document.querySelectorAll('nav.tabs a[href^="#"]'));if(!t.length)return;
 function f(){var y=window.scrollY+90,c=t[0];t.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s&&s.offsetTop<=y)c=a});
 t.forEach(function(a){a.classList.toggle('on',a===c)});}window.addEventListener('scroll',f,{passive:true});f();})();</script>"""
+
+# 대형 이슈 추적: 일차 카드 넘겨 보기 (처음엔 오늘 칸, 일차 버튼 누르면 그 날로, 넘기면 버튼 불 따라감)
+DAYS_JS = """<script>(function(){[].forEach.call(document.querySelectorAll('.item.days'),function(a){
+var tr=a.querySelector('.dtrack'),bs=[].slice.call(a.querySelectorAll('.dtabs button')),ss=tr.children;
+function go(i,sm){tr.scrollTo({left:ss[i].offsetLeft-tr.offsetLeft,behavior:sm?'smooth':'auto'})}
+function on(i){bs.forEach(function(b,k){b.classList.toggle('on',k===i)});var b=bs[i];if(b)b.parentNode.scrollLeft=b.offsetLeft-b.parentNode.offsetLeft-40}
+bs.forEach(function(b,i){b.onclick=function(){go(i,1);on(i)}});
+tr.addEventListener('scroll',function(){var x=tr.scrollLeft,c=0;for(var i=0;i<ss.length;i++)if(ss[i].offsetLeft-tr.offsetLeft<=x+20)c=i;
+if(x+tr.clientWidth>=tr.scrollWidth-4)c=ss.length-1;on(c)},{passive:true});
+go(ss.length-1,0);});})();</script>"""

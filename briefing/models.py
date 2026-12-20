@@ -30,6 +30,7 @@ class SummaryItem:
     change: str = ""                                   # (이슈 추적) 전날 대비 변동 한 줄
     ongoing_day: int = 0                               # (이슈 추적) 2 이상이면 '진행 중 · N일차'
     chain: str = ""                                    # (이슈 추적) 같은 이슈 묶음 표시 "처음 나온 날#번호"
+    history: list[dict] = field(default_factory=list)  # (이슈 추적) 지난 일차들 [{"date","day","headline","points","change"}] - 화면용, JSON엔 저장 안 함
 
     @property
     def outlet_count(self) -> int:

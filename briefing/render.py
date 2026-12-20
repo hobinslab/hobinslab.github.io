@@ -21,7 +21,7 @@ from . import market as mk
 from . import tracking
 from .models import Briefing, SummaryItem
 from .ads import ad_card_html, ad_note_html
-from .styles import CSS, FONTS, SPY  # noqa: F401  (now.py 등 예전 import 경로 유지)
+from .styles import CSS, DAYS_JS, FONTS, SPY  # noqa: F401  (now.py 등 예전 import 경로 유지)
 
 def _links_html(item, limit: int = 4) -> str:
     links = [l for l in item.links if l["url"].startswith(("http://", "https://"))]
@@ -50,8 +50,29 @@ def _item_html(item: SummaryItem) -> str:
         body = "<ul>" + "".join(f"<li>{escape(p)}</li>" for p in item.points) + "</ul>"
     else:
         body = f'<p class="lead">{escape(item.summary)}</p>' if item.summary else ""
-    return (f'<article class="item">{tag}<h3>{escape(item.headline)}</h3>{chg}{body}'
-            f'<div class="src">{_when(item.published)}{count}<span>{_links_html(item)}</span></div></article>')
+    inner = (f'<h3>{escape(item.headline)}</h3>{chg}{body}'
+             f'<div class="src">{_when(item.published)}{count}<span>{_links_html(item)}</span></div>')
+    if item.history and item.ongoing_day >= 2:
+        return _days_html(item, tag, inner)
+    return f'<article class="item">{tag}{inner}</article>'
+
+
+def _days_html(item: SummaryItem, tag: str, today_inner: str) -> str:
+    """대형 이슈 추적: 1일차 → 오늘까지 카드를 옆으로 넘겨 보기 (폰은 스와이프, 위 일차 버튼 눌러 이동).
+    처음엔 맨 오른쪽(오늘)이 보이고, 오른쪽으로 밀면 지난 일차가 나옵니다."""
+    tabs, slides = [], []
+    for h in item.history:
+        md = f'{h["date"][5:7]}/{h["date"][8:10]}'
+        tabs.append(f'<button type="button">{h["day"]}일차<small>{md}</small></button>')
+        pts = "".join(f"<li>{escape(p)}</li>" for p in h.get("points") or [])
+        chg = f'<p class="chg">전날 대비 변동: {escape(h["change"])}</p>' if h.get("change") else ""
+        slides.append(f'<div class="dslide past"><div class="dlabel">{h["day"]}일차 · {md}</div>'
+                      f'<h3>{escape(h["headline"])}</h3>{chg}{"<ul>" + pts + "</ul>" if pts else ""}</div>')
+    md = f'{item.published[5:7]}/{item.published[8:10]}' if len(item.published or "") >= 10 else "최신"
+    tabs.append(f'<button type="button" class="on">{item.ongoing_day}일차<small>{md}</small></button>')
+    slides.append(f'<div class="dslide now"><div class="dlabel">{item.ongoing_day}일차 · 최신</div>{today_inner}</div>')
+    return (f'<article class="item days">{tag}<span class="dhint">옆으로 밀면 1일차부터 ↔</span>'
+            f'<div class="dtabs">{"".join(tabs)}</div><div class="dtrack">{"".join(slides)}</div></article>')
 
 
 def _top3_html(items: list[SummaryItem]) -> str:
@@ -225,7 +246,7 @@ def build_html(date_label: str, briefing: Briefing, notice: str = "", nav: str =
 {market}
 {ad_card_html()}
 <footer>{escape(FOOTER)}{ad_note_html()}</footer>
-</div>{SPY}</body></html>"""
+</div>{SPY}{DAYS_JS}</body></html>"""
 
 
 def build_text(date_label: str, briefing: Briefing) -> str:
@@ -249,6 +270,13 @@ def build_text(date_label: str, briefing: Briefing) -> str:
     return "\n".join(out)
 
 
+def _plain(item: SummaryItem) -> dict:
+    """JSON 저장용 (지난 일차 history 는 화면에만 쓰고 저장하지 않음 → 파일이 날마다 불어나지 않게)."""
+    d = asdict(item)
+    d.pop("history", None)
+    return d
+
+
 def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing, notice: str = "",
               limits: dict | None = None) -> Path:
     archive = docs_dir / "archive"
@@ -261,6 +289,10 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing
         tracking.save_today(data, date_key, briefing)
     except Exception as e:
         print(f"   (이슈 기록 건너뜀: {e})")
+    try:  # 이어지는 이슈엔 지난 일차 카드를 붙여 옆으로 넘겨 보게 (AI 호출 없음)
+        tracking.attach_history(data, date_key, briefing)
+    except Exception as e:
+        print(f"   (일차별 카드 붙이기 건너뜀: {e})")
 
     # 1) 데이터(JSON) 저장
     payload = {
@@ -271,8 +303,8 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing
         "tokens": briefing.tokens,
         "market_impact": {"overview": briefing.market_overview, "flow": briefing.market_flow,
                           "items": [asdict(m) for m in briefing.market_items]},
-        "top3": [asdict(i) for i in briefing.top3],
-        "sections": [{"id": s["id"], "name": s["name"], "items": [asdict(i) for i in s["items"]]}
+        "top3": [_plain(i) for i in briefing.top3],
+        "sections": [{"id": s["id"], "name": s["name"], "items": [_plain(i) for i in s["items"]]}
                      for s in briefing.sections],
     }
     (data / f"{date_key}.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
