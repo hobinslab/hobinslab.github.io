@@ -20,6 +20,7 @@ from pathlib import Path
 from . import market as mk
 from . import tracking
 from .models import Briefing, SummaryItem
+from .ads import ad_note_html
 from .styles import CSS, FONTS, SPY  # noqa: F401  (now.py 등 예전 import 경로 유지)
 
 def _links_html(item, limit: int = 4) -> str:
@@ -222,7 +223,7 @@ def build_html(date_label: str, briefing: Briefing, notice: str = "", nav: str =
 {notice_html}
 {''.join(body)}
 {market}
-<footer>{escape(FOOTER)}</footer>
+<footer>{escape(FOOTER)}{ad_note_html()}</footer>
 </div>{SPY}</body></html>"""
 
 
