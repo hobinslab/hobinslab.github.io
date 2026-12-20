@@ -15,3 +15,14 @@ def ad_note_html() -> str:
                 'style="color:inherit">쿠팡 둘러보기</a> · ')
     return (f'<div class="ad-note" style="margin-top:6px;font-size:11px;opacity:.7">'
             f'{link}{escape(COUPANG_NOTE)}</div>')
+
+
+def ad_card_html() -> str:
+    """뉴스가 다 끝난 뒤, footer 바로 위에 붙는 작은 쿠팡 카드. 링크가 없으면 아무것도 안 보임."""
+    if not COUPANG_URL.startswith("https://"):
+        return ""
+    return (f'<a class="card" href="{escape(COUPANG_URL)}" target="_blank" rel="sponsored noopener" '
+            'style="display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;'
+            'padding:14px 18px">'
+            '<span style="font-size:14px;font-weight:700">🛒 오늘의 쿠팡 특가 둘러보기</span>'
+            '<span style="font-size:11px;color:var(--muted);font-weight:600">광고</span></a>')
