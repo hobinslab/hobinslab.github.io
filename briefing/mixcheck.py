@@ -57,6 +57,18 @@ def entity_words() -> frozenset[str]:
     return frozenset(words)
 
 
+@lru_cache(maxsize=1)
+def entity_groups() -> dict[str, str]:
+    """인물 → 소속 기업 (config.yaml 의 group). 예: CEO 와 그 회사 기사는 같은 묶음으로 봅니다."""
+    try:
+        import yaml
+        cfg = yaml.safe_load((Path(__file__).parent.parent / "config.yaml").read_text(encoding="utf-8"))
+        ents = (cfg.get("people_companies") or {}).get("entities") or []
+        return {e["name"]: e["group"] for e in ents if e.get("group")}
+    except Exception:
+        return {}
+
+
 def keywords(text: str) -> tuple[str, set[str]]:
     """(문자 종류, 핵심 단어 집합). 영어는 앞 5글자로 맞춰 welcome/welcoming 을 같게 봅니다."""
     ignore = entity_words()
@@ -77,9 +89,13 @@ def _related(a: tuple[str, set[str]], b: tuple[str, set[str]]) -> bool:
     return len(shared) >= 2  # 한글·일본어는 두 글자 조각 2개 이상 겹치면 같은 이야기
 
 
-def story_groups(texts: list[str]) -> list[list[int]]:
-    """기사들을 '서로 이어지는 이야기' 묶음으로 나눕니다. 묶음이 2개 이상이면 섞인 카드입니다."""
+def story_groups(texts: list[str], tags: list[str] | None = None) -> list[list[int]]:
+    """기사들을 '서로 이어지는 이야기' 묶음으로 나눕니다. 묶음이 2개 이상이면 섞인 카드입니다.
+    tags(인물/기업 이름)가 같은 기사끼리는 소식이 달라도 같은 묶음으로 봅니다
+    (같은 인물의 여러 소식은 한 카드에 있어도 됨. 서로 다른 인물·기업이 섞인 경우만 나눔)."""
     kws = [keywords(t) for t in texts]
+    groups_of = entity_groups()
+    tags = [groups_of.get(t, t) for t in (tags or [""] * len(texts))]
     parent = list(range(len(texts)))
 
     def find(i):
@@ -90,7 +106,7 @@ def story_groups(texts: list[str]) -> list[list[int]]:
 
     for i in range(len(texts)):
         for j in range(i + 1, len(texts)):
-            if _related(kws[i], kws[j]):
+            if (tags[i] and tags[i] == tags[j]) or _related(kws[i], kws[j]):
                 parent[find(i)] = find(j)
     groups: dict[int, list[int]] = {}
     for i in range(len(texts)):
