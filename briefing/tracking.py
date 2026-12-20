@@ -105,3 +105,36 @@ def save_today(data_dir: Path, date_key: str, briefing, keep_days: int = 14) -> 
     for d in sorted(hist)[:-keep_days]:
         hist.pop(d, None)
     (data_dir / FILE).write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def attach_history(data_dir: Path, date_key: str, briefing) -> None:
+    """이어지는 이슈(같은 chain)에 지난 일차 내용을 붙입니다 → 화면에서 1일차부터 옆으로 넘겨 보기.
+    AI 호출 없음: issues.json 의 chain 기록 + 그날그날 저장된 docs/data/날짜.json 만 읽습니다."""
+    data_dir = Path(data_dir)
+    items = [it for sec in briefing.sections for it in sec["items"] if it.chain and it.ongoing_day >= 2]
+    if not items:
+        return
+    hist = _load(data_dir)
+    days: dict[str, dict] = {}  # 날짜 → {제목: 그날 카드}
+
+    def day_items(d: str) -> dict:
+        if d not in days:
+            try:
+                raw = json.loads((data_dir / f"{d}.json").read_text(encoding="utf-8"))
+                days[d] = {i.get("headline"): i for s in raw.get("sections", []) for i in s.get("items", [])}
+            except (OSError, ValueError):
+                days[d] = {}
+        return days[d]
+
+    for it in items:
+        first = it.chain[:10]
+        out = []
+        for d in sorted(x for x in hist if x < date_key):
+            e = next((e for e in hist[d] if e.get("chain") == it.chain), None)
+            if not e:
+                continue
+            old = day_items(d).get(e.get("title"), {})
+            out.append({"date": d, "day": day_no(first, d), "headline": e.get("title", ""),
+                        "points": (old.get("points") or ([old["summary"]] if old.get("summary") else []))[:3],
+                        "change": old.get("change", "") if old.get("ongoing_day", 0) >= 2 else ""})
+        it.history = out
