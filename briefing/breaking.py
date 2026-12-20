@@ -322,10 +322,12 @@ def section_html(state: dict, now: datetime, show_hours: int = 24) -> str:
              ".bkmeta{font-size:12.5px;font-weight:700;color:#d1352b;margin-bottom:6px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}"
              ".bkdot{width:8px;height:8px;border-radius:50%;background:#d1352b;display:inline-block}"
              ".calm .bkdot{background:#0e8a55}.bknone{font-size:13.5px;color:var(--sub);margin:4px 0 0}"
+             ".bkcalm{display:flex;align-items:center;font-size:14px;font-weight:700;color:var(--sub)}.bkcalm .brand b{margin-right:10px}"
              ".bkby{font-weight:600;color:var(--muted);background:var(--chip);padding:2px 8px;border-radius:999px}</style>")
-    if not items:
-        return (f'{style}<section id="breaking" class="breaking calm card"><h2 class="sec">속보 <small>{checked}</small></h2>'
-                f'<p class="bknone"><span class="bkdot"></span> 지금은 큰 속보 없음. 큰일이 터지면 여기에 바로 떠요.</p></section>')
+    if not items:  # 속보 없을 때: 로고 + 한 줄만
+        hm = f" · 마지막 확인 {datetime.fromisoformat(last).strftime('%H:%M')}" if last else ""
+        return (f'{style}<section id="breaking" class="breaking calm card"><div class="bkcalm">'
+                f'<span class="brand"><b>F</b></span><span>특이 속보 없음{hm}</span></div></section>')
     rows = []
     for it in items:
         t = datetime.fromisoformat(it["detected_at"]).strftime("%m/%d %H:%M")
@@ -362,7 +364,8 @@ def patch_index(index: Path, state: dict, now: datetime, show_hours: int = 24) -
         return False
     html = index.read_text(encoding="utf-8")
     html = _put(html, MARK, section_html(state, now, show_hours), anchor="</header>", after=True)
-    html = _put(html, USAGE_MARK, usage_row_html(state, now), anchor='<h2 class="sec">AI 사용 기록</h2>', after=True)
+    # AI 사용 기록 칸은 사이트에서 뺐음 (usage_report.py 로 채팅 보고). 예전 페이지에 남아 있으면 지움.
+    html = re.sub(r'<section id="usage" class="usage card">.*?</section>', "", html, count=1, flags=re.S)
     index.write_text(html, encoding="utf-8")
     return True
 
