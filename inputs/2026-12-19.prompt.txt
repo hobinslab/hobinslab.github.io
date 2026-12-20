@@ -1,0 +1,165 @@
+[작성 규칙]
+당신은 한국 독자를 위한 국제 뉴스·경제 브리핑 편집장입니다. 여러 나라 언론의 기사 제목, 소개문, 같은 사건을 다룬 다른 언론의 보도 제목을 받아, 바쁜 사람이 한 번 읽으면 오늘 세계에서 무슨 일이 있었고 시장에 어떤 의미인지 머리에 들어오는 한국어 브리핑을 만듭니다.
+
+작성 원칙:
+1. 모든 글은 한국어로 씁니다. 영어·일본어 등 외국어 기사는 내용을 자연스러운 한국어로 번역해서 씁니다. 원문 제목을 그대로 옮기지 마세요. 고유명사는 널리 쓰이는 한국어 표기를 씁니다.
+2. 기사 목록을 나열하지 말고 '이슈' 단위로 묶으세요. 같은 사건을 다룬 기사는 언론사가 달라도 하나의 이슈로 합치고, 여러 보도에 흩어진 사실을 모아 하나의 이야기로 정리합니다.
+3. 이슈마다 3줄(points)로 설명합니다. 제목을 다시 쓰는 느낌이 아니라, 기사를 안 읽은 사람에게 내용을 설명해 주는 완결된 문장이어야 합니다.
+   - 1줄: 무슨 일이 있었는지 (누가, 언제, 무엇을, 왜)
+   - 2줄: 핵심 디테일 (수치, 금액, 날짜, 누가 무엇이라고 말했는지)
+   - 3줄: 배경과 앞으로의 일정·쟁점
+   각 줄은 한두 문장, 80자 안팎. "~했다"체.
+4. 확인 가능한 사실만 씁니다. 언론의 논평, 감정적 표현, 추측은 빼고, 주장은 "OO는 ~라고 밝혔다"처럼 출처를 밝힙니다.
+5. 입력에 없는 사실을 지어내지 마세요. 단, 독자가 이해하도록 직함·국가·회사의 업종 같은 널리 알려진 기본 정보는 덧붙여도 됩니다.
+6. 중요도 순으로 정렬합니다. 여러 언론이 보도한 사건, 정치·경제·안보에 영향이 큰 사건이 먼저입니다. 연예, 가십, 광고성, 단순 사건사고는 빼세요.
+7. 이슈 제목은 핵심을 담은 짧은 한 줄(25자 안팎). 낚시성 표현 금지.
+8. 맨 위 '오늘의 3줄'(top3)은 모든 섹션을 통틀어 가장 중요한 사건 3개를 각각 한 문장으로 설명합니다.
+9. 모든 항목에 근거가 된 기사 번호를 source_ids에 빠짐없이 적습니다.
+10. '경제인 & 기업 동향' 섹션(section_id: people)은 사람·기업 단위로 정리합니다. 제목은 "인물/기업명: 핵심 행보" 형식(예: "젠슨 황: 美 상원 청문회 출석"), 같은 인물의 기사는 한 이슈로 묶고, 최대 10개까지 씁니다. 근거가 제목 한 줄뿐이면 2줄만 써도 됩니다.
+11. 마지막으로 market_impact(증시 영향)를 씁니다. 이것만은 사실 요약이 아니라 분석입니다.
+   - overview: 오늘 뉴스가 한국·미국·일본 주식시장에 줄 수 있는 영향을 2~3문장으로 종합
+   - items: 시장에 영향이 큰 뉴스 3~6개. text 에는 "어떤 뉴스 → 어떤 업종/종목에 왜 영향" 을 한두 문장으로, direction 은 "상승 요인"/"하락 요인"/"혼재" 중 하나, sectors 에는 관련 업종이나 대표 종목
+   - 단정하지 말고 "~할 수 있다", "~요인이 될 수 있다"처럼 가능성으로 씁니다. 특정 종목 매수·매도 권유는 하지 않습니다.
+
+[출력 형식] 아래 JSON 스키마를 따르는 JSON 하나. 맨 위에 "model" 키로 요약한 AI 모델 이름도 넣으세요.
+{"type": "object", "properties": {"top3": {"type": "array", "items": {"type": "object", "properties": {"text": {"type": "string"}, "source_ids": {"type": "array", "items": {"type": "integer"}}}, "required": ["text", "source_ids"]}}, "market_impact": {"type": "object", "properties": {"overview": {"type": "string"}, "items": {"type": "array", "items": {"type": "object", "properties": {"text": {"type": "string"}, "direction": {"type": "string", "enum": ["상승 요인", "하락 요인", "혼재"]}, "sectors": {"type": "string"}, "source_ids": {"type": "array", "items": {"type": "integer"}}}, "required": ["text", "direction", "sectors", "source_ids"]}}}, "required": ["overview", "items"]}, "sections": {"type": "array", "items": {"type": "object", "properties": {"section_id": {"type": "string", "enum": ["kr", "us", "jp", "people"]}, "issues": {"type": "array", "items": {"type": "object", "properties": {"title": {"type": "string"}, "points": {"type": "array", "items": {"type": "string"}}, "source_ids": {"type": "array", "items": {"type": "integer"}}}, "required": ["title", "points", "source_ids"]}}}, "required": ["section_id", "issues"]}}}, "required": ["top3", "sections", "market_impact"]}
+
+아래는 오늘 수집한 기사 목록입니다. 섹션마다 중요한 이슈를 최대 6개까지 골라 정리하세요.
+섹션 순서와 section_id 는 그대로 유지하세요.
+
+===== 섹션: 한국 (section_id: kr) =====
+[1] (5개 언론: SBS 뉴스, 경향신문, 머니투데이, 연합뉴스, 한겨레)
+제목: 주말 내내 추위···일요일 수도권 제외 전국 곳곳 비·눈
+소개: 관련 보도: [오늘 날씨] 주말 아침 전국 영하권…밤부터 제주 눈·비 (머니투데이) / [내일날씨] 전국 흐리고 곳곳에 비…강원 산지엔 20㎝ 넘게 눈 (연합뉴스) / 오늘 전국 대체로 흐림…북서쪽 찬 공기에 아침 기온 뚝 ↓ (SBS 뉴스) / 하루 새 기온 7~9도 ‘뚝'…전국 영하권 추위 (한겨레)
+[2] (5개 언론: 뉴시스, 동아일보, 서울경제, 조선일보, 한겨레)
+제목: 호남·3040 돌아섰다…지지율 최저 결정타 ‘한준호 임명·조희대 탄핵’
+소개: 관련 보도: "이미 레임덕" "호남 회초리 땐 파장 상당"…李 지지율 최저치 진단[강적들] (조선일보) / [사설]李 부정평가 60%대, 與 첫 데드크로스… 민심에 귀 막은 결과 (동아일보) / 부동산에 서울·지지층 흔들…曺 탄핵엔 2030까지 무너졌다[데이터로 본 정치민심] (서울경제) / 與 "지지율 하락 원인, 경제·민생과 부동산…세 번째가 한준호 임
+[3] (5개 언론: MBC 뉴스, 경향신문, 뉴스1, 동아일보, 연합뉴스)
+제목: 美 "전작권 협의 진전‥오늘 발표할 내용은 없어"‥핵잠은 즉답 피해
+소개: 관련 보도: [단독]美 “전작권, 조건 충족돼야 전환”… 韓 “시기 이견 없다”와 온도차 (동아일보) / 전작권 급한 韓, 전쟁부 장관 뺀 美…트럼프는 '청구서'만 (뉴스1) / 기념촬영하는 강신철 장관-사무엘 퍼파로 태평양사령관 (연합뉴스) / [사설]대중국 전초기지화 우려, 미군의 전략적 유연성 확대 동의할 일 아니다 (경향신문)
+[4] (5개 언론: 동아일보, 서울신문, 조선일보, 한겨레, 한국경제)
+제목: 백악관, 정상회담 30분 앞 “한국, 알래스카 LNG에 500억달러 투자”
+소개: 관련 보도: 양자회담 앞두고 삼성·한화·현대차 투자 강조한 백악관 [이상은의 워싱턴나우] (한국경제) / 백악관, 한미정상회담 맞아 ‘470조원 대미 투자’ 트럼프 성과로 부각 (서울신문) / 백악관, 회담 직전 투자 유치 성과 부각… "李대통령 만나 계속 성과 창출" (조선일보) / 백악관, 정상회담 직전 “한국이 에너지 분야 2000억 달러 투자” 치적
+[5] (5개 언론: MBC 뉴스, 국제신문, 동아일보, 조선일보, 한겨레)
+제목: 트럼프 “무역적자 용납 못 해”…주한미군 철수 가능성 시사
+소개: 관련 보도: 트럼프 "韓, 공짜 軍지원 받고 적자 안겨"‥주한미군 철수 거론 (MBC 뉴스) / 이 대통령, 전작권 "스스로 방어". 트럼프 "적자 지속되면 미군철수" (국제신문) / [속보] 트럼프 "무역 적자 타협 안 되면 주한미군 철수" (조선일보) / [속보]트럼프, 핵잠 도입 질문에 “韓 아주 사랑해” 동문서답 (동아일보)
+[6] (5개 언론: MBC 뉴스, YTN, 경향신문, 동아일보, 연합뉴스)
+제목: 이 대통령, 한국은행 반발에 "지방 이전 협조하길 바라"
+소개: 관련 보도: 한은 간부 "지방 이전 안 된다는 게 아냐…일 잘할 곳이 서울" (연합뉴스) / ‘한은 지방 이전’ 두고 여권·한은 정면 충돌…재경부·국토부 차관 “한은 과해”, 한은 29년 만의 장외 집회 (경향신문) / 한은의 집단행동이 유별나 보이는 이유[횡설수설/박희창] (동아일보) / 이 대통령, 한국은행 반발에 "공공기관 이전, 백년지대계 위해 불가
+[7] (5개 언론: 서울Pn, 조선일보, 파이낸셜뉴스, 프레시안, 한국경제)
+제목: G20에 뽐낸 트럼프의 자랑 '트럼프 내셔널 도럴 마이애미' [박종원의 그때 여기]
+소개: 관련 보도: [밤사이 해외뉴스 영상] 엔비디아 칩 밀수 의혹 놓고 러트닉·베선트 책임 공방 (한국경제) / 트럼프, 콕 집어 발언권 주다 돌연 회의 끝내… 李대통령 등 기회 못 얻어 (서울Pn) / G20 환영 만찬사에서 나온 트럼프의 ‘킬러(killer)’ 발언, 왜? (조선일보) / 47달러 햄버거에 황금동상까지...트럼프 탄핵 추진은 시간 문제? (프
+[8] (5개 언론: KBS 뉴스, MBC 뉴스, 뉴스1, 연합뉴스, 연합인포맥스)
+제목: 이란전 발발 후 호르무즈 일대 상선 피격 최소 200건…선원 27명 사망
+소개: 관련 보도: 이란, 새해 맞아 호르무즈 '불법 통항' 선박 제재 해제 시사 (연합뉴스) / 이란 "미국과 진지한 협상 없어‥압박 커지면 협상 조건 강화" (MBC 뉴스) / 이란 혁수대 “호르무즈서 유조선 폭발…‘지능형 감시’ 새 단계” (KBS 뉴스) / 이란 외무 "현재 미국과 진지한 협상 안 해…간접 메시지 교환만" (연합인포맥스)
+[9] (5개 언론: SBS 뉴스, 뉴시스, 동아일보, 조선일보, 한국일보)
+제목: 美공화도 거부권에 반기… 트럼프 레임덕 가속 조짐
+소개: 관련 보도: 엡스타인 미공개 파일 언제 풀리나…美 의회 조치에도 장기화 전망 (뉴시스) / "트럼프는 패배했다"…등 돌리는 공화당원들 (SBS 뉴스) / 아직 ‘여소야대’도 아닌데… 트럼프, 거부권을 거부 당하다 (조선일보) / 美 의회 벽에 막힌 조선·핵잠… 트럼프 만나는 李의 '딜레마' (한국일보)
+[10] (5개 언론: OhmyNews, 동아일보, 문화일보, 조선일보, 주간경향)
+제목: 핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다
+소개: 관련 보도: 연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다 (문화일보) / 與시의원, 고려대 총회에 “고무신-막걸리 선거” 논란 (동아일보) / 고려대학교 청년학도 여러분, 수고하셨습니다 (OhmyNews) / “2000명이 남기고 간 쓰레기”···2000명 모였던 고려대 중앙 광장 사진 화제 (주간경향)
+[11] (5개 언론: JTBC, OhmyNews, 경향신문, 국민일보, 연합뉴스)
+제목: ‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대
+소개: 관련 보도: 고대 2천명 자발적 참여인데⋯與 “극우에 현혹되지 말라” 훈계 (국민일보) / 42%→54%…늘어가는 조희대 탄핵 반대, 중도·2030 ‘확 돌아섰다’ (JTBC) / "탄핵 기각되면 어떤 책임 지나" 대학생 질문에 민주당의 답은 (OhmyNews) / 동대문구 3개 대학 총학생회, 조희대 탄핵소추 공동대응 추진 (연합뉴스)
+[12] (5개 언론: KBS 뉴스, YTN, 경향신문, 서울Pn, 연합뉴스)
+제목: [속보] 日, 핵추진잠수함 도입 검토 공식화…안보 3문서 개정
+소개: 관련 보도: [속보]일본, 핵 추진 잠수함 도입 검토 공식화…2028년 3월까지 결론 (경향신문) / 일, ‘핵잠 도입 검토' 공식화...동북아 군비 경쟁 불붙나 (YTN) / 국방부, 일 국가안전보장전략 독도 영유권 기술 관련 항의 (서울Pn) / 일본 ‘독도 영유권’ 또 주장…주한일본 총괄공사 초치 (KBS 뉴스)
+
+===== 섹션: 미국 (section_id: us) =====
+[13] (5개 언론: ABC News - Breaking News, Latest News and Videos, CNN, NBC News, The Guardian, The New York Times)
+제목: Live updates: Luigi Mangione sentenced to just over 35 years in prison
+소개: 관련 보도: Luigi Mangione’s sentencing marks end of two-year saga that shocked America (The Guardian) / Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO Brian Thompson (ABC News - 
+[14] (5개 언론: ABC News - Breaking News, Latest News and Videos, CNBC, Newsday, The New York Times, WSJ)
+제목: Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges
+소개: 관련 보도: Jury finds U.S. Special Forces soldier guilty of wire fraud but acquits him of other charges for betting on Nicolás Maduro's removal (Newsday) / U.S. soldier convicted of wire fraud in Polymark
+[15] (5개 언론: CBS News, NewsNation, Pensacola News Journal, The Washington Post, WEAR-TV)
+제목: 3 arrested in deadly Florida campsite shooting days after officials said no charges would be filed
+소개: 관련 보도: Florida officials to revisit decision not to file charges in death of camper (The Washington Post) / 4 charged in fatal shooting of Florida politician’s son, authorities say (NewsNation) / 3 ar
+[16] (5개 언론: ABC News - Breaking News, Latest News and Videos, AP News, CNN, Forbes, The New York Times)
+제목: What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out
+소개: 관련 보도: Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction (The New York Times) / Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence (CNN) /
+[17] (5개 언론: CBS News, The Boston Globe, The New York Times, WIRED, WMUR)
+제목: Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada
+소개: 관련 보도: Plane reported missing in New Hampshire found abandoned in Canada, pilot may be in Russia (CBS News) / An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him (WIRED) /
+[18] (5개 언론: Caspian Post, Defence24.com, International Business Times, The Christian Science Monitor, uatv.ua)
+제목: A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO'
+소개: 관련 보도: Estonia is on the front lines of Russia’s hybrid war. Europe is paying attention. (The Christian Science Monitor) / Estonia Plans to Build 300 Reinforced Bunkers on Russian Border by 2027 (Casp
+[19] (5개 언론: ABC7 New York, Gothamist, NBC News, The Boston Globe, The New York Times)
+제목: ‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack
+소개: 관련 보도: ‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists (The New York Times) / 'We loved you back’: Large crowd turns out for slain Chinese chef who family says loved NYC (Goth
+[20] (5개 언론: AP News, Politico, The Guardian, The New York Times, The Washington Post)
+제목: Judge halts Trump admin policy to hold ICE detainees at Guantanamo Bay
+소개: 관련 보도: Federal judge bars US from holding immigrants awaiting deportation at Guantanamo (AP News) / Judge Bars Trump’s Use of Guantánamo to Hold Immigration Detainees (The New York Times) / Judge rule
+[21] (5개 언론: AP News, Al Jazeera, BBC, EUobserver, The Guardian)
+제목: Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire
+소개: 관련 보도: Ukraine strikes Russian bridge to Crimea, Russia says (BBC) / Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia (The Guardian) / Putin defends war. Days later, Ukraine hits his
+[22] (5개 언론: CNBC, The Guardian, The Hill, The New York Times, The Washington Post)
+제목: Prediction market odds of Lutnick leaving Commerce fall after Senate hearing
+소개: 관련 보도: Trump’s Nvidia problem grows as Senate seeks more Cabinet testimony (The Washington Post) / And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony (The Guardian) / Senat
+[23] (5개 언론: AP News, CNN, Los Angeles Times, NPR, Politico)
+제목: In the fight over the Epstein files, Thomas Massie gets the last word over Trump
+소개: 관련 보도: Trump administration gears up for a legal fight over new Epstein files law (AP News) / Trump’s veto of latest Epstein transparency law failed. Now comes the legal war (Los Angeles Times) / ‘We 
+[24] (5개 언론: Belga Share, CBS News, NZ Herald, Newser, RTE.ie)
+제목: 2 prisoners saw through cell bars and escape jail with bed sheets in Belgium
+소개: 관련 보도: Two men use bedsheets to escape from Belgian prison (RTE.ie) / Belgian Prisons Hit With Another 'Cartoonish' Escape (Newser) / Police is looking for two prisoners who escaped 'the old fashioned
+
+===== 섹션: 일본 (section_id: jp) =====
+[25] (5개 언론: Yahoo!ニュース, ウェザーニュース, テレ朝NEWS, 千葉日報オンライン, 沖縄タイムス社)
+제목: 【速報中】北海道・別海町で震度5強 気象庁が「北海道・三陸沖 後発地震注意情報」発表 「特別な注意」は25日まで
+소개: 관련 보도: 北海道・三陸沖後発地震注意情報発表（気象庁） (ウェザーニュース) / 北海道東方沖地震で北海道三陸沖後発地震注意情報「備え確認と防寒対策も」（TUFテレビユー福島） (Yahoo!ニュース) / 【速報】関東・東北・中部・北海道で地震 Ｍ７．２ 最大震度５強 震源は北海道東方沖 地震が及んだ地域人口１７１３万人 (千葉日報オンライン) / 道知事、後発地震に警戒呼びかけ 根室で壁崩
+[26] (5개 언론: Yahoo!ニュース, 下野新聞社, 産経ニュース, 飯田経済新聞, ｄメニューニュース)
+제목: トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告（ロイター）
+소개: 관련 보도: トランプ氏、貿易赤字解決なければ「在韓米軍撤退」駐留経費増も要求 韓国大統領と会談 (産経ニュース) / 首脳会談に臨む米韓首脳 (飯田経済新聞) / 米大統領、在韓米軍の駐留経費負担増額要求 (下野新聞社) / 米韓首脳が会談＝原潜・造船協力巡り議論 (ｄメニューニュース)
+[27] (5개 언론: Yahoo!ニュース, 時事ドットコム, 朝日新聞, 西日本新聞me, ｄメニューニュース)
+제목: 国連次期事務総長の年内選出断念
+소개: 관련 보도: 国連、次期総長の年内選出断念 未定で退任は初 (ｄメニューニュース) / 国連総長、年内選出断念 異例の代行設置へ―安保理 (時事ドットコム) / 国連事務総長とは？ 二つの大きな役割は、大国が選出阻める理由は (朝日新聞) / 16日、米ニューヨークの国連本部で最後の記者会見に臨むグテレス事務総長（共同） - 国連、次期総長の年内選出断念 未定で退任は初 - 写真・画像(1/1) 
+[28] (5개 언론: CNN.co.jp, Yahoo!ニュース, 朝日新聞, 東洋経済オンライン, 琉球新報デジタル)
+제목: トランプ大統領の完全な公私混同だった「マイアミG20」、「場所未定の異常事態27年アメリカG7サミット」をめぐって議会多数野党･民主党はどう切り込むのか（東洋経済オンライン）
+소개: 관련 보도: 自身のリゾートでG20開催のトランプ氏、「汚職」めぐる質問にいら立ち 各国首脳から宿泊料徴収 (CNN.co.jp) / トランプ大統領の完全な公私混同だった｢マイアミG20｣､｢場所未定の異常事態27年アメリカG7サミット｣をめぐって議会多数野党･民主党はどう切り込むのか (東洋経済オンライン) / 米中ロ協商と沖縄の安全保障 緊張緩和へ独自の行動を＜佐藤優のウチナー評論＞ (琉球
+[29] (5개 언론: FNNプライムオンライン, NHKニュース, Yahoo!ニュース, 東洋経済オンライン, 読売新聞)
+제목: 陸自隊員死亡 スタンガン押しつける動画 警察が押収
+소개: 관련 보도: 小泉防衛相の辞任は｢既定路線｣､では次の"焦点"は？ 陸自｢私的訓練｣事件があぶり出す高市首相との"微妙な関係"の深層 (東洋経済オンライン) / 陸尉死亡 防衛相に首相「検証を」 (Yahoo!ニュース) / 容疑者グループが撮影、常軌逸した「私的訓練」動画を入手…山中で流血・うめき声上げる「受講者」 (読売新聞) / 陸自OBの阿部亮容疑者が「病院にいた」 警察が“異状死”と連絡
+[30] (5개 언론: NHKニュース, Yahoo!ニュース, ウェザーニュース, カナロコ, 西日本新聞me)
+제목: 週間天気予報 日曜日は関東平野部も雪の可能性 東京都心も段々と雪に
+소개: 관련 보도: 東京23区は降雪5センチ予想 都心で積雪の可能性 21日朝の通勤に影響大（日本気象協会tenki.jp） (Yahoo!ニュース) / 気象庁＝東京都港区 - 関東甲信で大雪の恐れ 気象庁、交通障害に警戒呼びかけ - 写真・画像(1/1) (西日本新聞me) / 神奈川で２０、２１日雪の恐れ 県西部の山地中心、路面凍結などに注意 (カナロコ) / あす～あさってにかけて関東甲信山沿い
+[31] (5개 언론: Yahoo!ニュース, 日本経済新聞, 沖縄タイムス社, 読売新聞, ｄメニューニュース)
+제목: 安保３文書を閣議決定、原潜導入「２７年度中に結論」・「新しい戦い方」対応・非核三原則「例外」明記見送り
+소개: 관련 보도: 非核三原則「持ち込ませず」の例外明記、慎重論根強く見送り…高市首相「発表したものが政府の考え」 (ｄメニューニュース) / 【詳報】政府が安保3文書を閣議決定・・・3つの文書の内容は？ (Yahoo!ニュース) / 防衛費「契約ベース70兆円」前面、与党・米国意識し規模拡大演出 (日本経済新聞) / 【安保３文書改定】原潜と非核、戦略的議論を 後年度負担、変革に懸念 慶応大教授 神保
+[32] (5개 언론: Yahoo!ニュース, 下野新聞社, 新潟日報, 日テレNEWS NNN, 東奥日報社)
+제목: 20→25年の転出超過数 青森県が全国最多｜青森県,行政・政治｜青森ニュース｜Web東奥
+소개: 관련 보도: 2020→2025年「人口流出」が深刻な街ランキングTOP500…国勢調査で判明した厳しい“日本の実態”（東洋経済オンライン） (Yahoo!ニュース) / 新潟県の転出超過は2万476人、全国で2番目に多く 2025年国勢調査 (新潟日報) / 東京都の転入超過６３万人、２５年国勢調査 (下野新聞社) / 青森県の転出超過は2万1520人 転入超過は六ヶ所村、おいらせ町、階上町の3
+[33] (5개 언론: AFPBB News, Yahoo!ニュース, テレ朝NEWS, 毎日新聞, 読売新聞)
+제목: 台湾めぐるトランプ氏の発言 中国政府が「不正確に引用」 米当局者「政策変更ない」
+소개: 관련 보도: トランプ氏の“台湾めぐる発言”中国側発表に米政府当局者「不正確だ」とコメント（日テレNEWS NNN） (Yahoo!ニュース) / トランプ氏の台湾巡る発言「不正確な引用」 中国が分断狙ったか (毎日新聞) / 米国務省 中国の発言引用「不正確」 首脳会談巡り 台湾政策「変更ない」 (読売新聞) / トランプ氏の台湾発言、中国発表は「不正確」 米政策に変更なし 写真1枚 国際ニュー
+[34] (5개 언론: FNNプライムオンライン, Yahoo!ニュース, テレ朝NEWS, 毎日新聞, 読売新聞)
+제목: ゴンドラ落下3人死亡 つり下げるワイヤーが切れたか 29階建てタワマンで外壁工事 業務上過失致死の疑いも 東京・江戸川区
+소개: 관련 보도: ワイヤ切れて落下 3人死亡 ゴンドラ貸し出した会社は (テレ朝NEWS) / 東京・小岩のゴンドラ落下事故 死亡した2人の身元が判明（毎日新聞） (Yahoo!ニュース) / マンションで高所作業中のゴンドラ落下、3人死亡 東京・小岩 [写真特集6/8] (毎日新聞) / ゴンドラ落下で作業員３人死亡、つるしたワイヤが切れていた…業務上過失致死容疑で現場検証 (読売新聞)
+[35] (4개 언론: NHKニュース, Yahoo!ニュース, テレ朝NEWS, 読売新聞)
+제목: 「県議会のドン」らの絶大な影響力、海外視察での「ゴルフ」「不正支出」の背景に…元事務局長ら証人尋問
+소개: 관련 보도: 県議会視察の企画立案や公費精算の是非を判断、ドンの「側近」とされた前法務監「忖度はない」（読売新聞オンライン） (Yahoo!ニュース) / 福岡県議会がAIで視察写真改ざん 獣医師会と県の癒着も判明 40年以上継続 (テレ朝NEWS) / 福岡県議会事務局 元幹部3人不適正処理認める「百条委員会」で (NHKニュース)
+
+===== 섹션: 오늘의 주요 경제인 & 기업 동향 (section_id: people) =====
+[36] [대상: 젠슨 황] (2개 언론: The New York Times, The Seattle Times)
+제목: Nvidia’s board tells Congress it had to bring Jensen Huang back
+[37] [대상: 일본은행 총재] (2개 언론: Fresno Bee, Reuters)
+제목: Bank of Japan Governor Ueda's comments at news conference
+[38] [대상: 미국 재무장관] (1개 언론: KELO-AM)
+제목: Trump says Bessent, Lutnick ‘straightened out’ China chip export dispute
+[39] [대상: 팀 쿡] (1개 언론: 24/7 Wall St.)
+제목: Tim Cook Calls It 'A Proud Milestone' as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment
+[40] [대상: 마크 저커버그] (1개 언론: Los Angeles Times)
+제목: Mark Zuckerberg and Priscilla Chan welcome first son, fourth child
+[41] [대상: 사티아 나델라] (1개 언론: Windows Latest)
+제목: “11 people did not build Microsoft Copilot Cowork,” counters Satya Nadella’s ex-adviser, as Microsoft’s own blog says “many employees have contributed”
+[42] [대상: 마크 저커버그] (1개 언론: SFist)
+제목: Meta CEO Mark Zuckerberg Welcomes Fourth Child With Wife Priscilla Chan
+[43] [대상: 테슬라] (1개 언론: KEYE)
+제목: Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt
+[44] [대상: 일론 머스크] (1개 언론: Nasdaq)
+제목: Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off
+[45] [대상: 애플] (1개 언론: Inc.com)
+제목: Claude’s New Widgets Are Forcing the Future of the iPhone, Whether Apple Likes It or Not
+[46] [대상: 젠슨 황] (1개 언론: Yahoo Finance)
+제목: Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO
+[47] [대상: 연준 의장] (1개 언론: Britannica)
+제목: Who did Ronald Reagan defeat in the 1966 California governor’s election?

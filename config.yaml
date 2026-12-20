@@ -304,15 +304,15 @@ people_companies:
     - { name: "일본은행 총재", query: "\"BOJ Governor\" OR \"Bank of Japan Governor\"" }
     - { name: "한국은행 총재", query: "한국은행 총재" }
     # --- 경제인 ---
-    - { name: "일론 머스크", query: "\"Elon Musk\"" }
-    - { name: "젠슨 황", query: "\"Jensen Huang\"" }
+    - { name: "일론 머스크", query: "\"Elon Musk\"", group: "테슬라" }
+    - { name: "젠슨 황", query: "\"Jensen Huang\"", group: "엔비디아" }
     - { name: "샘 올트먼", query: "\"Sam Altman\"" }
-    - { name: "팀 쿡", query: "\"Tim Cook\"" }
-    - { name: "사티아 나델라", query: "\"Satya Nadella\"" }
+    - { name: "팀 쿡", query: "\"Tim Cook\"", group: "애플" }
+    - { name: "사티아 나델라", query: "\"Satya Nadella\"", group: "마이크로소프트" }
     - { name: "마크 저커버그", query: "\"Mark Zuckerberg\"" }
     - { name: "제이미 다이먼", query: "\"Jamie Dimon\"" }
     - { name: "래리 핑크", query: "\"Larry Fink\"" }
-    - { name: "이재용", query: "이재용 삼성" }
+    - { name: "이재용", query: "이재용 삼성", group: "삼성전자" }
     - { name: "손정의", query: "\"Masayoshi Son\"" }
     # --- 기업 ---
     - { name: "애플", query: "Apple Inc" }
