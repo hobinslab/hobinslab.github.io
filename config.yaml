@@ -54,6 +54,67 @@ llm:
   price_output_per_million: 0.50
 
 # =====================================================================
+#  대형 이슈 추적 (이어지는 이슈에 '진행 중 · N일차' + '전날 대비 변동' 한 줄)
+#  - 매일 이슈 제목만 docs/data/issues.json 에 쌓고, 다음 날 AI 에게 짧은 목록으로 같이 줍니다.
+#  - 토큰을 아끼려고 직전 며칠, 섹션별 몇 개, 최대 줄 수로 제한합니다. (끄려면 enabled: false)
+# =====================================================================
+issue_tracking:
+  enabled: true
+  days: 3                       # 직전 며칠치 이슈를 보여 줄지
+  per_section: 3                # 하루·섹션마다 상위 몇 개까지
+  max_lines: 40                 # 전체 최대 줄 수 (한 줄 = 제목 한 줄, 약 15토큰)
+
+# =====================================================================
+#  주식시장 탭 (docs/market.html) - 시장 전체 흐름
+#  - 아침 브리핑 때 지수·환율·금리·원자재·업종 ETF 시세를 무료로 가져옵니다 (AI 안 씀).
+#  - AI 에게는 숫자 요약 몇 줄만 같이 줘서 '전체 흐름' 해석을 받습니다.
+#  - symbol 은 Yahoo Finance 코드 (한국 종목은 숫자.KS, 코스닥은 숫자.KQ). 줄을 지우거나 추가해도 됩니다.
+#  - 끄려면 enabled: false
+# =====================================================================
+market:
+  enabled: true
+  groups:
+    - id: index
+      name: "주요 지수"
+      items:
+        - { name: "코스피", symbol: "^KS11" }
+        - { name: "코스닥", symbol: "^KQ11" }
+        - { name: "S&P500", symbol: "^GSPC" }
+        - { name: "나스닥", symbol: "^IXIC" }
+        - { name: "다우", symbol: "^DJI" }
+        - { name: "필라델피아 반도체", symbol: "^SOX" }
+        - { name: "닛케이225", symbol: "^N225" }
+    - id: macro
+      name: "환율·금리·원자재"
+      items:
+        - { name: "원/달러", symbol: "KRW=X", unit: "원" }
+        - { name: "엔/달러", symbol: "JPY=X", unit: "엔" }
+        - { name: "미 10년 금리", symbol: "^TNX", unit: "%" }
+        - { name: "WTI 유가", symbol: "CL=F", unit: "$" }
+        - { name: "금", symbol: "GC=F", unit: "$" }
+        - { name: "비트코인", symbol: "BTC-USD", unit: "$" }
+        - { name: "VIX 공포지수", symbol: "^VIX" }
+    - id: kr_sector
+      name: "한국 업종 흐름"
+      items:
+        - { name: "반도체", symbol: "091160.KS" }
+        - { name: "2차전지", symbol: "305720.KS" }
+        - { name: "자동차", symbol: "091180.KS" }
+        - { name: "은행", symbol: "091170.KS" }
+        - { name: "헬스케어", symbol: "266420.KS" }
+        - { name: "에너지화학", symbol: "117460.KS" }
+    - id: us_sector
+      name: "미국 업종 흐름"
+      items:
+        - { name: "기술", symbol: "XLK" }
+        - { name: "반도체", symbol: "SMH" }
+        - { name: "금융", symbol: "XLF" }
+        - { name: "에너지", symbol: "XLE" }
+        - { name: "헬스케어", symbol: "XLV" }
+        - { name: "경기소비재", symbol: "XLY" }
+        - { name: "산업재", symbol: "XLI" }
+
+# =====================================================================
 #  지금 뉴스 (사이트의 [⚡ 지금 최신 뉴스 요약하기] 버튼, .github/workflows/now.yml)
 #  - 누를 때마다 최근 몇 시간 뉴스를 새로 모아 docs/now.html 화면을 갱신합니다.
 #  - 요약은 Gemini 무료 API만 씁니다. Claude 는 절대 안 씀. 실패하면 제목+링크만.
@@ -243,15 +304,15 @@ people_companies:
     - { name: "일본은행 총재", query: "\"BOJ Governor\" OR \"Bank of Japan Governor\"" }
     - { name: "한국은행 총재", query: "한국은행 총재" }
     # --- 경제인 ---
-    - { name: "일론 머스크", query: "\"Elon Musk\"" }
-    - { name: "젠슨 황", query: "\"Jensen Huang\"" }
+    - { name: "일론 머스크", query: "\"Elon Musk\"", group: "테슬라" }
+    - { name: "젠슨 황", query: "\"Jensen Huang\"", group: "엔비디아" }
     - { name: "샘 올트먼", query: "\"Sam Altman\"" }
-    - { name: "팀 쿡", query: "\"Tim Cook\"" }
-    - { name: "사티아 나델라", query: "\"Satya Nadella\"" }
+    - { name: "팀 쿡", query: "\"Tim Cook\"", group: "애플" }
+    - { name: "사티아 나델라", query: "\"Satya Nadella\"", group: "마이크로소프트" }
     - { name: "마크 저커버그", query: "\"Mark Zuckerberg\"" }
     - { name: "제이미 다이먼", query: "\"Jamie Dimon\"" }
     - { name: "래리 핑크", query: "\"Larry Fink\"" }
-    - { name: "이재용", query: "이재용 삼성" }
+    - { name: "이재용", query: "이재용 삼성", group: "삼성전자" }
     - { name: "손정의", query: "\"Masayoshi Son\"" }
     # --- 기업 ---
     - { name: "애플", query: "Apple Inc" }
