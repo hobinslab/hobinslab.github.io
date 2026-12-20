@@ -230,7 +230,7 @@ def links_for(source_ids, numbered: list[Article], max_links: int = 6) -> tuple[
 def split_mixed_issues(data: dict, numbered: list[Article], log=print) -> dict:
     """서로 관련 없는 기사들이 한 카드에 섞였는지 프로그램으로 점검합니다 (AI 호출 없음, 토큰 0).
     섞였으면 그 카드의 AI 요약은 버리고, 이야기별로 나눠 원문 제목·소개문 카드로 바꿉니다."""
-    from .mixcheck import story_groups
+    from .mixcheck import is_korean, story_groups, translate_ko
     for sec in data.get("sections") or []:
         new_issues = []
         for iss in sec.get("issues") or []:
@@ -247,8 +247,18 @@ def split_mixed_issues(data: dict, numbered: list[Article], log=print) -> dict:
             for g in groups:
                 a = numbered[ids[g[0]] - 1]
                 new_issues.append({"title": a.title, "points": [a.snippet] if a.snippet else [],
-                                   "source_ids": [ids[k] for k in g]})
+                                   "source_ids": [ids[k] for k in g], "_raw": True})
         sec["issues"] = new_issues
+    # 나뉜 카드가 외국어 원문이면 한국어로 번역 (Gemini 가벼운 모델 1회, 나뉜 카드가 있을 때만)
+    raw = [iss for sec in data.get("sections") or [] for iss in sec.get("issues") or []
+           if iss.pop("_raw", False) and not is_korean(iss["title"])]
+    tr = translate_ko([{"i": n, "title": iss["title"], "snippet": (iss["points"] or [""])[0]}
+                       for n, iss in enumerate(raw)], log)
+    for n, iss in enumerate(raw):
+        if n in tr:
+            iss["title"] = str(tr[n]["title"]).strip()
+            point = str(tr[n].get("point") or "").strip()
+            iss["points"] = [point] if point else []
     return data
 
 
