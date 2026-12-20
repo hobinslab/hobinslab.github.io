@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-21",
+  "ai_used": true,
+  "model": "gemini-3.8-flash",
+  "summarized_at": "12월 21일 07:49",
+  "tokens": {
+    "in": 2687,
+    "out": 2758,
+    "estimated": false
+  },
+  "market_impact": {
+    "overview": "미국 국방수권법(NDAA)의 65년 만의 연내 처리 무산은 글로벌 방산 정책 및 예산 집행에 대한 단기 불확실성을 키울 수 있습니다. 국내외 증시가 AI 전환 수요와 구조개혁 이슈를 주시하는 가운데, 지정학적 리스크 완화 여부가 시장 심리에 영향을 줄 전망입니다.",
+    "flow": "코스피와 나스닥 등 주요 지수가 주간 강세를 이어가고 있으나, 원/달러 환율이 1,345원으로 오르고 미 10년물 국채금리가 4.98%에 근접해 고금리 부담에 따른 관망세가 나타나고 있습니다.",
+    "items": [
+      {
+        "text": "미국 국방수권법 연내 처리 무산으로 국방 예산 공백 우려 → 국내외 방산 업종에 단기 정책 불확실성 요인으로 작용",
+        "direction": "혼재",
+        "sectors": "방위산업, 항공우주",
+        "links": [
+          {
+            "name": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261221008300011"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+          }
+        ],
+        "tickers": "한화에어로스페이스(012450), LIG넥스원(079550), LMT",
+        "horizon": "단기",
+        "risk": "미 의회의 차기 회기 초 법안 신속 합의 및 통과 가능성"
+      },
+      {
+        "text": "중소·중견기업의 실무형 AI 전환 가속화 논의 → B2B 솔루션 및 기업용 소프트웨어 기업 수주 기대감 확대",
+        "direction": "상승 요인",
+        "sectors": "소프트웨어, IT서비스",
+        "links": [
+          {
+            "name": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261220036600003"
+          }
+        ],
+        "tickers": "더존비즈온(012510), 삼성SDS(018260)",
+        "horizon": "중기",
+        "risk": "실제 도입 비용 부담에 따른 중소기업의 투자 집행 지연"
+      },
+      {
+        "text": "정부의 공공기관 통폐합 인센티브 지급 등 구조조정 본격화 → 공공 차세대 전산망 통합 및 SI 용역 수요 창출 가능성",
+        "direction": "상승 요인",
+        "sectors": "IT서비스, SI",
+        "links": [
+          {
+            "name": "연합뉴스",
+            "url": "https://www.yna.co.kr/view/AKR20261221009800002"
+          }
+        ],
+        "tickers": "포스코DX(022100), 현대오토에버(307950)",
+        "horizon": "중기",
+        "risk": "노조 반발 및 기관 통합 일정 지연에 따른 예산 집행 차질"
+      }
+    ]
+  },
+  "top3": [
+    {
+      "headline": "미국 상원이 회기 마감까지 국방수권법을 처리하지 못하면서 65년 만에 연내 통과가 무산돼 주한미군 견제 조항 등 안보 불확실성이 커졌다.",
+      "summary": "",
+      "points": [],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221008300011"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+        }
+      ],
+      "tag": "",
+      "published": "2026-12-21T00:23",
+      "prev": "",
+      "change": "",
+      "ongoing_day": 0,
+      "chain": ""
+    },
+    {
+      "headline": "정부가 공공기관 통폐합을 속도감 있게 추진하기 위해 협조 대상 기관 직원에게 2년간 총 480만 원의 특별수당을 지급하기로 했다.",
+      "summary": "",
+      "points": [],
+      "links": [
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221009800002"
+        }
+      ],
+      "tag": "",
+      "published": "2026-12-21T07:25",
+      "prev": "",
+      "change": "",
+      "ongoing_day": 0,
+      "chain": ""
+    },
+    {
+      "headline": "교황이 성탄절을 앞두고 우크라이나 휴전 논의와 쿠바의 수감자 석방 조치 등 평화 이니셔티브에 대한 지지와 환영 입장을 밝혔다.",
+      "summary": "",
+      "points": [],
+      "links": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+        }
+      ],
+      "tag": "",
+      "published": "2026-12-20T23:12",
+      "prev": "",
+      "change": "",
+      "ongoing_day": 0,
+      "chain": ""
+    }
+  ],
+  "sections": [
+    {
+      "id": "kr",
+      "name": "한국",
+      "items": [
+        {
+          "headline": "공공기관 통폐합 직원에 2년간 특별수당 지급",
+          "summary": "",
+          "points": [
+            "정부는 공공기관 통폐합 작업에 속도를 내기 위해 통폐합 대상 기관 직원에게 매달 특별수당을 지급하기로 결정했다.",
+            "통폐합에 협조하는 대상 기관 직원은 매달 20만 원씩 2년간 총 480만 원 상당의 특별수당을 받게 된다.",
+            "공공부문 효율화와 구조조정에 대한 내부 반발을 줄이고 통합 과정을 신속히 매듭짓기 위한 유인책으로 풀이된다."
+          ],
+          "links": [
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221009800002"
+            }
+          ],
+          "tag": "",
+          "published": "2026-12-21T07:25",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2026-12-21#1"
+        },
+        {
+          "headline": "대한상의, 중견·중소기업 실무 중심 AI 전환 강조",
+          "summary": "",
+          "points": [
+            "대한상공회의소는 21일 중견·중소기업의 실질적인 인공지능(AI) 전환 방향을 모색하는 세미나를 개최했다.",
+            "이날 회의에서는 IT 부서 주도가 아니라 현업 부서가 직접 참여해 현장 업무 방식을 바꿔야 한다는 제언이 나왔다.",
+            "대기업에 비해 AI 도입 속도가 더딘 중견·중소기업의 생산성 격차를 줄이기 위한 지원과 실무 모델 마련이 과제다."
+          ],
+          "links": [
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220036600003"
+            }
+          ],
+          "tag": "",
+          "published": "2026-12-21T07:30",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2026-12-21#2"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국",
+      "items": [
+        {
+          "headline": "美 국방수권법, 65년 만에 연내 처리 무산",
+          "summary": "",
+          "points": [
+            "미국 상원이 회기 종료 전 대학 스포츠 개혁안 등은 통과시켰으나 국방수권법(NDAA) 처리는 끝내 불발됐다.",
+            "국방수권법의 연내 처리가 무산된 것은 65년 만으로, 주한미군 감축을 견제하는 조항의 법제화도 일시 공백 상태에 놓였다.",
+            "의회 일정이 종료됨에 따라 국방 예산 승인 지연과 동맹국 관련 안보 법안의 향후 재협의 일정이 핵심 쟁점으로 떠올랐다."
+          ],
+          "links": [
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221008300011"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+            }
+          ],
+          "tag": "",
+          "published": "2026-12-21T00:23",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2026-12-21#3"
+        },
+        {
+          "headline": "교황, 우크라이나 휴전 및 쿠바 수감자 석방 환영",
+          "summary": "",
+          "points": [
+            "교황이 성탄절을 앞두고 바티칸 주일 삼종기도 말미에 우크라이나 휴전 시도와 쿠바 수감자 석방 조치에 환영의 뜻을 밝혔다.",
+            "교황은 분쟁 지역의 평화 정착과 인도주의적 조치를 적극 지지하며 관련 당사국들의 화해 노력을 거듭 촉구했다.",
+            "연말 성탄 주간을 맞아 국제사회의 평화 외교 움직임과 실제 적대행위 중단 여부가 주목받고 있다."
+          ],
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+            }
+          ],
+          "tag": "",
+          "published": "2026-12-20T23:12",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2026-12-21#4"
+        }
+      ]
+    },
+    {
+      "id": "jp",
+      "name": "일본",
+      "items": []
+    },
+    {
+      "id": "people",
+      "name": "오늘의 주요 경제인 & 기업 동향",
+      "items": []
+    }
+  ]
+}

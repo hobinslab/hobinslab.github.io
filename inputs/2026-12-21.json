@@ -1,0 +1,100 @@
+{
+ "date_key": "2026-12-21",
+ "date_label": "2026년 12월 21일 (월)",
+ "sections": [
+  {
+   "id": "kr",
+   "name": "한국",
+   "articles": [
+    {
+     "title": "중소·중견기업 AI전환 방향은…\"현업이 직접 업무 바꿔야\"",
+     "snippet": "(서울=연합뉴스) 조성흠 기자 = 대한상공회의소는 21일 서울 중구 상의회관에서 중견·중소기업들의 인공지능(AI) 전환 방향을 모색하고자 '대한...",
+     "tag": "",
+     "published": "2026-12-20T22:30:00+00:00",
+     "sources": [
+      {
+       "name": "연합뉴스",
+       "url": "https://www.yna.co.kr/view/AKR20261220036600003"
+      }
+     ]
+    },
+    {
+     "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+     "snippet": "■ 美국방수권법 65년만에 연내처리 사실상 무산…주한미군감축 견제 공백",
+     "tag": "",
+     "published": "2026-12-20T22:30:00+00:00",
+     "sources": [
+      {
+       "name": "연합뉴스",
+       "url": "https://www.yna.co.kr/view/AKR20261221008300011"
+      }
+     ]
+    },
+    {
+     "title": "정부 \"통폐합 공공기관 직원에 2년간 480만원 특별수당\"",
+     "snippet": "(세종=연합뉴스) 이대희 기자 = 정부가 공공기관 통폐합에 속도를 내기 위해 협조하는 대상 기관 직원에게 매달 20만원의 특별수당을 주기로 했다...",
+     "tag": "",
+     "published": "2026-12-20T22:25:03+00:00",
+     "sources": [
+      {
+       "name": "연합뉴스",
+       "url": "https://www.yna.co.kr/view/AKR20261221009800002"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "name": "미국",
+   "articles": [
+    {
+     "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+     "snippet": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+     "tag": "",
+     "published": "2026-12-20T17:02:00+00:00",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again"
+      }
+     ]
+    },
+    {
+     "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+     "snippet": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+     "tag": "",
+     "published": "2026-12-20T15:23:20+00:00",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+      }
+     ]
+    },
+    {
+     "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+     "snippet": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+     "tag": "",
+     "published": "2026-12-20T14:12:40+00:00",
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jp",
+   "name": "일본",
+   "articles": []
+  },
+  {
+   "id": "people",
+   "name": "오늘의 주요 경제인 & 기업 동향",
+   "articles": []
+  }
+ ]
+}
