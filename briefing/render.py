@@ -109,6 +109,24 @@ SPY = """<script>(function(){var t=[].slice.call(document.querySelectorAll('nav.
 function f(){var y=window.scrollY+90,c=t[0];t.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s&&s.offsetTop<=y)c=a});
 t.forEach(function(a){a.classList.toggle('on',a===c)});}window.addEventListener('scroll',f,{passive:true});f();})();</script>"""
 
+# 쿠팡 파트너스: 맨 아래 footer 끝에 작은 글씨로만 붙음 (뉴스·속보 화면은 그대로).
+# COUPANG_URL 은 파트너스 가입 후 받은 내 링크 (비어 있으면 고지 문구만 표시).
+COUPANG_URL = ""
+COUPANG_NOTE = "이 사이트는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+
+
+def _coupang_js() -> str:
+    link = ""
+    if COUPANG_URL.startswith("https://"):
+        link = (f'<a href="{escape(COUPANG_URL)}" target="_blank" rel="sponsored noopener" '
+                'style="color:inherit">쿠팡 둘러보기</a> · ')
+    html = f'<div class="ad-note" style="margin-top:6px;font-size:11px;opacity:.7">{link}{escape(COUPANG_NOTE)}</div>'
+    return ("<script>(function(){var f=document.querySelector('footer');if(f)f.insertAdjacentHTML('beforeend',"
+            + json.dumps(html).replace("</", "<\\/") + ")})();</script>")
+
+
+SPY += _coupang_js()
+
 
 def _links_html(item, limit: int = 4) -> str:
     links = [l for l in item.links if l["url"].startswith(("http://", "https://"))]
