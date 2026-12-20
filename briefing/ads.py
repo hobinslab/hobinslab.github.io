@@ -4,7 +4,7 @@ from __future__ import annotations
 from html import escape
 
 # 파트너스 가입 후 받은 내 링크. 비어 있으면 고지 문구만 표시.
-COUPANG_URL = ""
+COUPANG_URL = "https://link.coupang.com/a/jCImQ8303w"  # 골드박스(오늘의 특가), 파트너스 ID AF2541866
 COUPANG_NOTE = "이 사이트는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 
 
