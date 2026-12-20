@@ -28,7 +28,8 @@ SYSTEM_PROMPT = """당신은 한국 독자를 위한 국제 뉴스·경제 브�
 작성 원칙:
 1. 모든 글은 한국어로 씁니다. 영어·일본어 등 외국어 기사는 내용을 자연스러운 한국어로 번역해서 씁니다. 원문 제목을 그대로 옮기지 마세요. 고유명사는 널리 쓰이는 한국어 표기를 씁니다.
 2. 기사 목록을 나열하지 말고 '이슈' 단위로 묶으세요. 같은 사건을 다룬 기사는 언론사가 달라도 하나의 이슈로 합치고, 여러 보도에 흩어진 사실을 모아 하나의 이야기로 정리합니다.
-   단, 한 이슈에는 하나의 사건(또는 직접 이어진 후속 사건)만 담습니다. 같은 인물·기업이 나오더라도 서로 관련 없는 별개의 사건이면 한 이슈에 섞지 말고 따로 쓰거나, 덜 중요한 쪽은 뺍니다. "한편"으로 다른 사건을 이어 붙이지 마세요. 같은 사건을 다룬 비슷한 기사는 반드시 하나로 묶습니다. (10번의 '같은 인물의 기사는 한 이슈로 묶고'도 같은 사건일 때만 해당합니다.)
+   단, 서로 다른 인물·기업의 관련 없는 사건을 한 이슈에 섞지 마세요. 같은 사건을 다룬 비슷한 기사는 반드시 하나로 묶습니다.
+   '경제인 & 기업 동향'에서 같은 인물·기업의 여러 소식은 한 이슈로 묶어도 되지만, 줄마다 서로 다른 소식임을 분명히 쓰고 관련 없는 소식끼리 억지로 인과관계나 대비를 만들지 마세요.
 3. 이슈마다 3줄(points)로 설명합니다. 제목을 다시 쓰는 느낌이 아니라, 기사를 안 읽은 사람에게 내용을 설명해 주는 완결된 문장이어야 합니다.
    - 1줄: 무슨 일이 있었는지 (누가, 언제, 무엇을, 왜)
    - 2줄: 핵심 디테일 (수치, 금액, 날짜, 누가 무엇이라고 말했는지)
@@ -238,7 +239,8 @@ def split_mixed_issues(data: dict, numbered: list[Article], log=print) -> dict:
             for sid in iss.get("source_ids") or []:
                 if isinstance(sid, int) and 1 <= sid <= len(numbered) and sid not in ids:
                     ids.append(sid)
-            groups = story_groups([f"{numbered[i - 1].title} {numbered[i - 1].snippet or ''}" for i in ids]) \
+            groups = story_groups([f"{numbered[i - 1].title} {numbered[i - 1].snippet or ''}" for i in ids],
+                                  [numbered[i - 1].tag for i in ids]) \
                 if len(ids) >= 2 else [ids]
             if len(groups) < 2:
                 new_issues.append(iss)
