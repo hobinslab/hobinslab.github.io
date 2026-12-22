@@ -1,0 +1,41 @@
+name: tmp thinking test
+on:
+  push:
+    branches: ["claude/project-thread-bs9zj2"]
+    paths: [".github/workflows/tmp-thinking.yml"]
+permissions:
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q feedparser google-genai pyyaml tzdata
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          cat > t.py <<'P'
+          import time, yaml
+          from concurrent.futures import ThreadPoolExecutor
+          from briefing.summarize import load_inputs, build_prompt, output_schema, parse_result
+          from briefing.llm import call_gemini
+          from briefing.models import Usage
+          cfg = yaml.safe_load(open("config.yaml"))["llm"]
+          _, _, secs = load_inputs("inputs/2026-12-22.json")
+          prompt, num = build_prompt(secs, cfg, "")
+          def one(m, lv):
+              for i in range(2):
+                  u = Usage(); t = time.time()
+                  try:
+                      d = call_gemini(m, prompt, output_schema([s["id"] for s in secs]), dict(cfg, gemini_thinking=lv), u)
+                      b = parse_result(d, secs, num)
+                      print(f"RESULT {m} {lv}: in {u.input_tokens} out {u.output_tokens} {time.time()-t:.0f}s issues {[len(s['items']) for s in b.sections]} {[x.headline for x in b.top3]}", flush=True); return
+                  except Exception as e:
+                      print(f"RESULT {m} {lv}: {time.time()-t:.0f}s {type(e).__name__} {str(e)[:120]}", flush=True); time.sleep(10)
+          with ThreadPoolExecutor(3) as ex:
+              fs = [ex.submit(one, *a) for a in [("gemini-3.8-flash","low"),("gemini-3.8-flash","default"),("gemini-3.6-flash","low")]]
+          P
+          python t.py
