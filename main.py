@@ -57,14 +57,19 @@ def main() -> None:
     mode = (os.environ.get("SUMMARY_MODE") or "").strip() or cfg.get("summary_mode", "auto")
     print(f"ℹ️  요약 모드: {mode}")
     done_file = ROOT / "docs" / "data" / f"{date_key}.json"
-    if os.environ.get("SKIP_IF_DONE") and done_file.exists():
+    skip_if_done = bool(os.environ.get("SKIP_IF_DONE"))   # 자동 실행(크론)일 때만 켜짐. 버튼으로 돌리면 항상 새로 만듦
+    if skip_if_done and local_now.hour < 6:
+        # GitHub 크론이 밤 12시를 넘겨 늦게 돌면 '내일' 브리핑이 새벽에 만들어져 아침 실행을 막아 버림
+        print("ℹ️  어제 예약이 새벽에 늦게 실행된 거라 건너뜁니다. 오늘 브리핑은 아침에 만듭니다.")
+        return
+    if skip_if_done and done_file.exists():
         try:
             if json.loads(done_file.read_text(encoding="utf-8")).get("ai_used"):
                 print("✅ 오늘 요약본이 이미 있어서 다시 만들지 않습니다.")
                 return
         except (ValueError, OSError):
             pass
-    if os.environ.get("SKIP_IF_DONE") and mode not in ("auto", "gemini"):
+    if skip_if_done and done_file.exists() and mode not in ("auto", "gemini"):
         print("ℹ️  재시도는 제미나이 모드에서만 합니다.")
         return
     if mode == "claude_api":
@@ -156,10 +161,15 @@ def main() -> None:
     elif not email_configured():
         print("✉️  이메일 설정(SMTP_USER / SMTP_PASSWORD / EMAIL_TO)이 없어서 건너뜁니다.")
     else:
-        send_email(f"[글로벌 팩트 브리핑] {date_label}",
-                   build_html(date_label, briefing, notice),
-                   build_text(date_label, briefing))
-        print("✉️  이메일 발송 완료!")
+        try:
+            send_email(f"[글로벌 팩트 브리핑] {date_label}",
+                       build_html(date_label, briefing, notice),
+                       build_text(date_label, briefing))
+            print("✉️  이메일 발송 완료!")
+        except Exception as e:  # 이메일이 실패해도 사이트는 그대로 저장돼야 함
+            # 오류 내용에는 받는 사람 주소가 들어 있을 수 있어서 종류와 코드만 남깁니다 (로그는 공개).
+            code = getattr(e, "smtp_code", "")
+            print(f"::warning::이메일 발송 실패, 사이트 저장은 계속합니다: {type(e).__name__} {code}".rstrip())
 
     print("\n✅ 끝!")
 
