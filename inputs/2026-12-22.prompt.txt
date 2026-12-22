@@ -34,149 +34,149 @@
 섹션 순서와 section_id 는 그대로 유지하세요.
 
 ===== 섹션: 한국 (section_id: kr) =====
-[1] (5개 언론: IT조선, KBS 뉴스, 경향신문, 네이버페이 머니스토리, 마켓인)
-제목: 뉴욕증시, 기술주 강세에 나흘 연속 상승…S&P 0.7%↑
-소개: 관련 보도: 미중 정상회담 마무리에 뉴욕증시 사흘 연속 상승 (네이버페이 머니스토리) / '4일새 6%↑' S&P500, 12월 낙폭 만회…앤트로픽은 4%대↓ (마켓인) / 빅테크 반등에 나스닥 0.5% 상승… AI 불안감은 여전 (IT조선) / 뉴욕증시, 기술주 반등에 나흘 연속 상승···국제유가도 소폭 올라 (경향신문)
-[2] (5개 언론: JTBC, KBS 뉴스, MBC 뉴스, 뉴스핌, 연합뉴스)
-제목: 김정은 "핵 무력 강화노선 견지…현상변경 시도 용납 않을 것"
-소개: 관련 보도: [속보] 김정은 "핵무력 강화노선 견지…일방적 현상변경시도 용납 안해" (연합뉴스) / [AI로 읽는 노동신문] 12월 22일(화) (뉴스핌) / 북한 전원회의 3일차 분과별 협의…“오늘 결정서 초안 최종 심의” (KBS 뉴스) / [속보] 김정은 "새 부대 신형무기체계 장비‥최신 위협에 준비태세" (MBC 뉴스)
-[3] (5개 언론: KBS 뉴스, 뉴시스, 연합뉴스, 연합뉴스TV, 파이낸셜뉴스)
-제목: 이란 혁명수비대 "미국 해상봉쇄 곧 돌파…항모 배치는 낭비"
-소개: 관련 보도: 호르무즈해협 선박 공격 급증에 인도까지 가서 환적 (연합뉴스) / 이란 혁명수비대 “미국 해상봉쇄 곧 돌파…항모 배치는 낭비” (KBS 뉴스) / "호르무즈 선박 피격, 전부 미사일·드론 추정…기뢰접촉 없었을 수도" (뉴시스) / ″이란, 서아시아 외 미국 이익들 공격 가능″ .... 이란군 대변인 (파이낸셜뉴스)
-[4] (5개 언론: Chosunbiz, VOA 한국어 홈페이지, 뉴스1, 뉴시스, 연합뉴스)
-제목: 이스라엘 총리실 "트럼프-아이젠코트 회담, 이란 핵 대응 집중"
-소개: 관련 보도: 미·이스라엘 정상, 22일 플로리다서 회담… 하마스 무장 해제·가자 철수 의제 (VOA 한국어 홈페이지) / 이 총리실 "美정상회담, 이란 핵 문제 집중…공습으로 이란 전복 못해" (뉴시스) / 아이젠코트 "트럼프와 회담 의제는 이란…핵무기 저지에 타협 없다" (뉴스1) / 아이젠코트, 22일 트럼프와 첫 회담… 사우디 수교 논의할 듯 (Cho
-[5] (5개 언론: Chosunbiz, 경향신문, 동아일보, 매일경제, 한겨레)
-제목: 연세대 학생총회도 개의…조희대 탄핵 입장 논의
-소개: 관련 보도: “대통령 동문께 묻습니다, 후배에 이정표가 될수 있겠습니까” (동아일보) / 자정 직전 정족수 넘겨…부산대 학생총회 개회 ‘지역 대학 첫 테이프’ (경향신문) / 曺탄핵소추 규탄 줄이어… 오늘 서울대·서강대·이화여대 등도 학생총회 소집 (Chosunbiz) / 표결방해 논란속 밤샌 연세대 학생총회…6시간만에 ‘탄핵반대’ 가결 (매일경제)
-[6] (5개 언론: JTBC, KBS 뉴스, 뉴스1, 동아일보, 조선일보)
-제목: "우리도 거리로" "진영 대결 땐 해볼만"… 탄핵 반전 노리는 여권
-소개: 관련 보도: 조희대측 "헌법수호 아닌 정치 목적의 탄핵소추…일부 헌법재판관 기피 검토" (JTBC) / ‘탄핵 소추’ 국회 대리인단에 한동수·서상범 (KBS 뉴스) / 조희대측 “직무정지 목적 정치 탄핵 효력정지를” 132쪽 답변 제출 (동아일보) / 출근길에 취재진 만나는 이종석 전 헌재소장 (뉴스1)
-[7] (5개 언론: MBC 뉴스, 뉴시스, 연합뉴스, 이투데이, 한겨레)
-제목: 이 대통령, 김규하 합참의장 임명안 재가
-소개: 관련 보도: 李대통령, 김규하 합참의장 임명안 재가…내정 3주만 (연합뉴스) / 국방위원회 전체회의 (뉴시스) / 이 대통령, 김규하 합동참모의장 임명안 재가 (MBC 뉴스) / 국방위, 김규하 합참의장 후보자 청문보고서 與 주도 채택 (이투데이)
-[8] (5개 언론: MBC 뉴스, 대한민국 정책브리핑, 연합뉴스, 조선일보, 한겨레)
-제목: “트럼프 ‘주한미군 철수’ 카드, 대중 견제 전략과 모순”
-소개: 관련 보도: 트럼프 ‘미군 철수’ 말에… 자주파 “전작권 놓고 나가라 하자” (조선일보) / 한·미 정상회담 - 사진 | 멀티미디어 (대한민국 정책브리핑) / 美전문가 "美, 韓핵잠에 의지 없어…한미 전략적 신뢰 부족" (연합뉴스) / 국방부 "한미 국방당국 간 주한미군 철수·감축 논의된 바 없어" (MBC 뉴스)
-[9] (5개 언론: KBS 뉴스, 뉴스1, 뉴시스, 매일신문, 조선일보)
-제목: 이스라엘 대통령, 아이젠코트·네타냐후 면담…"국가 분열 막아야"
-소개: 관련 보도: 이스라엘 폭력 시위 배후는 네타냐후 "정부 무너뜨려라" (조선일보) / “후티 드론, LPG 회사 공격”…이스라엘은 반정부 시위 (KBS 뉴스) / 아이젠코트, 첫 최대 시위에 "폭력선동 좌시 않겠다" (뉴시스) / 중동 흔드는 또다른 불씨, 이스라엘과 레바논 정국 안갯속 (매일신문)
-[10] (5개 언론: KBS 뉴스, 경향신문, 뉴스1, 세계일보, 조선일보)
-제목: 최민희 ‘당원권 정지 2년’ 확정···정청래 “나도 표적, 대비하고 있다”
-소개: 관련 보도: 민주당 윤리심판원 “최민희 최고위원 징계 재심 기각”…‘당원권 정지 2년’ 확정 (KBS 뉴스) / 울먹인 정청래 "최민희가 징계 2년이면 김민석은 20년" (조선일보) / 최민희 ‘당원자격정지 2년’ 확정…친청계 “정치적 사형선고” 법적 대응 예고 (세계일보) / 기자회견장으로 향하는 최민희 최고위원 (뉴스1)
-[11] (5개 언론: 네이버페이 머니스토리, 매일경제 마켓, 머니투데이, 연합뉴스, 이투데이)
-제목: 삼전 4% 뛰고 현대차 15% 급등…코스피 5300 코앞, 산타랠리 시작됐나
-소개: 관련 보도: 현대차 15% 급등에 코스피 5290 회복, AI 바이오 강세 (네이버페이 머니스토리) / 외인 12거래일째 올해 세 번째 장기 '팔자'… 반도체 매도 행진 끝 보이나 (이투데이) / 코스피, 기관 1.4조 순매수에 2.72% 상승…현대차 15%대 급등 (매일경제 마켓) / 산타랠리 기대 키우나…코스피 2.7% 오른 5,290 마감(종합) (연
-[12] (5개 언론: 국제신문, 매일경제 마켓, 연합뉴스TV, 조선일보, 파이낸셜뉴스)
-제목: ’검은 정장·넥타이’ 법관대표 “대법원장 탄핵소추, 깊은 우려·유감“
-소개: 관련 보도: [연합뉴스 이 시각 헤드라인] - 18:00 (매일경제 마켓) / 35번째 판사회의…울산지법도 사법부 독립 문제 논의[초유의 대법원장 탄핵] (파이낸셜뉴스) / 법관 대표들 "침묵하지 않겠다" (조선일보) / 부산회생법원, 曺탄핵에 “깊은 우려와 유감”…지역 판사 첫 의견 표명 (국제신문)
+[1] (5개 언론: KBS 뉴스, MBC 뉴스, 동아일보, 매일경제, 연합뉴스)
+제목: 김무성, 장동혁 '흙탕물' 발언에 "철없다"‥보수 통합 촉구
+소개: 관련 보도: 김무성, 장동혁 ‘통합=흙탕물’ 비유에 “철없는 발언” (동아일보) / [단독] “대법원장 탄핵에도 못 뭉치나”...국힘 전직 당대표들 한자리 모인다 (매일경제) / 국힘 원로들 작심 쓴소리…"법적다툼·계파갈등 해소해야" (연합뉴스) / 국민의힘 전직 의원들 “내부 갈등 봉합해야 이재명 정권과 싸워 이겨” (KBS 뉴스)
+[2] (5개 언론: JTBC, KBS 뉴스, MBC 뉴스, 연합뉴스, 조선일보)
+제목: 학생총회에 여당 내 의견 분분‥"조희대 비판 없어"·"정치개혁 필요"
+소개: 관련 보도: 법학교수회도 탄핵 반대 성명 "젊은 세대 용기가 우리를 부끄럽게 해" (JTBC) / 대법원장 탄핵소추안 가결에 강원대 학생총회 소집 요건 충족 (연합뉴스) / “마! 함 해봅시다”… 밤샘 추위 녹인 부산대 학생총회 ‘말말말’ (조선일보) / 민주당 “조희대 탄핵, 개인의 헌법적 책임 묻는 것…헌재 심판서 가려질 것” (KBS 뉴스)
+[3] (5개 언론: 경향신문, 동아일보, 문화일보, 연합뉴스TV, 한겨레)
+제목: 국힘 한-미 정상회담 ‘성적표’ 비판…이 대통령 “국익 부합 못 해”
+소개: 관련 보도: 이 대통령 “’왜 부당요구 당했나’ 공격, 국익 부합 안해“ (연합뉴스TV) / 이 대통령, ‘빈손 외교’ 비판에 불만 표출… “공격 말아야” (문화일보) / [속보]李 국무회의서 ‘대학가 탄핵 규탄’ 언급 안 해…“모두의 AI, 안보자산” (동아일보) / [속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야” (경향신문)
+[4] (5개 언론: KB Think, KBS 뉴스, 서울Pn, 조선일보, 한국경제)
+제목: [2027 경제] 20조+α 국부펀드 하반기 투자 착수…서비스산업 육성
+소개: 관련 보도: 3.9% 고성장, 국민은 못 느낀다… 새해 경제 키워드는 "양극화 극복" (조선일보) / 「2027년 경제정책방향」 발표 (서울Pn) / 정부, 민생회복에 50조 투입…일자리 50만개 늘린다 (한국경제) / 정부, 내년 성장률 3.9%로 전망…“수출 호조세 내수로 파급” (KBS 뉴스)
+[5] (5개 언론: MBC 뉴스, SBS 뉴스, 뉴시스, 머니투데이, 연합뉴스)
+제목: 유엔 사무총장 선출 불발‥65년 만에 임시 수장 체제
+소개: 관련 보도: 유엔, 65년 만에 사무총장 대행 체제…사상 첫 여성 수장 탄생 (SBS 뉴스) / 유엔, 65년 만에 임시 수장 체제…안보리, 폴라드 만장일치 추천 (연합뉴스) / [속보] 유엔 안보리, 캐서린 폴라드를 유엔사무총장 대행에 21일 공식추천 (뉴시스) / 유엔, 65년만에 임시 수장 체제로…차기 총장 못 찾아 (머니투데이)
+[6] (5개 언론: KBS 뉴스, MBC 뉴스, 경향신문, 연합뉴스TV, 한겨레)
+제목: 김민석 ‘성장통’ 발언 해명 “우리가 새로 경험하는 문제라는 의미”
+소개: 관련 보도: 김민석, 대학 총회에 "무겁게 보고 있어‥행진 대학생에게 듣겠다" (MBC 뉴스) / “학생들 의견 듣겠다”는 김민석…‘탄핵 입장 달라지나?’ 물었더니 [지금뉴스] (KBS 뉴스) / 대학가 ‘조희대 탄핵소추’ 규탄에···민주당 내 “이해 안 가” vs “반성” 갑론을박 (경향신문) / 김민석, 대학총학 공동행동에 "학생들 원하는 방식으로 소통
+[7] (5개 언론: 뉴시스, 동아일보, 시선뉴스, 연합뉴스, 한겨레)
+제목: 밤이 가장 긴 ‘동지’, 추위 누그러진다…낮 최고 10도
+소개: 관련 보도: [내일날씨] 아침 최저 영하 4도 추위…당분간 출근길 영하권 (연합뉴스) / 서울·수도권 '화이트 크리스마스' 없을 듯…성탄절 오후부터 추워져 (뉴시스) / 12월 22일 화요일, 오늘의 날씨와 미세먼지 농도 [인포그래픽] (시선뉴스) / 동짓날 최저 영하 7도…출근길 안개·도로 살얼음 주의 (동아일보)
+[8] (5개 언론: JTBC, 경향신문, 세계일보, 이데일리, 주간경향)
+제목: 주간 국정 지지율 첫 20%대···여 원로들 “한준호 정리 필요, 오기로 가면 안돼”
+소개: 관련 보도: 불통 인사·탄핵 역풍·트럼프 청구서… 민심 반등 기미 안 보여 (세계일보) / 박지원 “지지율 10%대 내려가면 해결 못해···대통령 너무 멀리 나가” (주간경향) / ‘호남마저 급락’ 이 대통령 지지율 20%대…"비상한 각오" (JTBC) / [전문가 진단]내부서 흔들리는 李지지 기반…"쇄신 없인 레임덕" (이데일리)
+[9] (5개 언론: KBS 뉴스, 뉴시스, 문화일보, 연합뉴스, 조선일보)
+제목: 네타냐후 "美 없이도 이란 공습 준비…아이젠코트 총리가 취소"
+소개: 관련 보도: 네타냐후, 미국·이스라엘 정상회담 재뿌리기 나섰다 (문화일보) / “후티 드론, LPG 회사 공격”…이스라엘은 반정부 시위 (KBS 뉴스) / 이스라엘 폭력 시위 배후는 네타냐후 "정부 무너뜨려라" (조선일보) / 이 국방장관, 네타냐후가 권력위해 '불법 군사명령' 내렸다 비난 (뉴시스)
+[10] (5개 언론: KBS 뉴스, VOA 한국어 홈페이지, 뉴스1, 뉴시스, 연합뉴스)
+제목: 우크라이나 공격으로 크림대교 철도 운행 전면 중단
+소개: 관련 보도: 성탄 휴전 앞둔 러·우크라 공방 격화…크림대교 철도 운행 중단 (연합뉴스) / 우크라, 크림반도 러군 보급줄 반년째 조였다…다리·유조선·전력망 모두 때렸다 (뉴시스) / 방공망 취약 우크라, 러 미사일공장 원점타격…"장거리공격 승인" (뉴스1) / 성탄 휴전 앞둔 러·우 공방 격화…크림대교 철도 운행 중단 (KBS 뉴스)
+[11] (5개 언론: 경향신문, 국제신문, 대한민국 정책브리핑, 연합뉴스, 조선일보)
+제목: 트럼프 ‘미군 철수’ 말에… 자주파 “전작권 놓고 나가라 하자”
+소개: 관련 보도: 靑, 트럼프 주한미군 철수 언급 “돈 문제 얘기 과정서 나온 것” (국제신문) / 한·미 정상회담 - 사진 | 멀티미디어 (대한민국 정책브리핑) / 美전문가 "美, 韓핵잠에 의지 없어…한미 전략적 신뢰 부족" (연합뉴스) / ‘트럼프 너머’를 보라 (경향신문)
+[12] (5개 언론: MBC 뉴스, 경향신문, 아시아투데이, 연합뉴스, 조선일보)
+제목: ‘조희대 132쪽 답변서’ 받은 헌재, 탄핵심판 본격 돌입
+소개: 관련 보도: "우리도 거리로" "진영 대결 땐 해볼만"… 탄핵 반전 노리는 여권 (조선일보) / 조희대 대법원장 측 "재판관 기피·직무정지 가처분, 29일 전 결론" (MBC 뉴스) / [속보] 헌재, 내일 재판소원 사건 첫 선고…제도 시행 9개월만 (연합뉴스) / [포토] 국민의힘 원로 만난 장동혁 (아시아투데이)
 
 ===== 섹션: 미국 (section_id: us) =====
-[13] (5개 언론: ABC News - Breaking News, Latest News and Videos, The Guardian, The Hill, The Washington Post, WUSA9)
+[13] (5개 언론: ABC News - Breaking News, Latest News and Videos, Reuters, The Hill, The Washington Post, WUSA9)
 제목: Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration
-소개: 관련 보도: Ex-Olympian moves to sue Trump administration over reflecting pool ‘smear campaign’ (The Guardian) / Ex-Olympian charged in Reflecting Pool case takes step toward suing federal government for '
-[14] (5개 언론: Axios, CNBC, NBC News, The Guardian, The New York Times)
-제목: House passes AI chip export restrictions, sending bill to Trump’s desk
-소개: 관련 보도: Congress Passes New Export Restrictions on A.I. Chips (The New York Times) / House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout (CNBC) / US House unanimousl
-[15] (5개 언론: ABC7 Los Angeles, Al Jazeera, CNN, The Guardian, The Washington Post)
-제목: Escalating US threats against Cuba raise fears of surprise attack
-소개: 관련 보도: As Trump floats invading Cuba, caution flags go up — including from Rubio (CNN) / Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign against Cuba (ABC7 Los An
-[16] (5개 언론: NBC News, NPR, The Hill, The Washington Post, USA Today)
-제목: Trump boosts child investment accounts as parental sign-ups lag
-소개: 관련 보도: What to know about Trump Accounts — and their $1,000 gift (NPR) / Most child savings accounts go unclaimed as Trump tries to boost sign-ups (The Washington Post) / Trump makes new push for chil
-[17] (5개 언론: Al Jazeera, Haaretz, The New York Times, WSJ, i24NEWS)
-제목: Amid Right-Wing Protests, Israel Boosts Security Around Minister
-소개: 관련 보도: Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel (WSJ) / Netanyahu’s strategy: Turn violent protests into a path back to power (Al Jazeera) / Opinion | I've seen th
-[18] (5개 언론: NPR, NewsNation, Politico, Rolling Stone, The Hill)
+소개: 관련 보도: Judge expunges criminal case of woman who removed litter from Reflecting Pool (WUSA9) / Olympian seeks more than $3M from Trump administration after failed Reflecting Pool case (The Hill) / Ex-
+[14] (5개 언론: CBC, Politico, Reuters, The Guardian, The New York Times)
+제목: US House approves broad chips export-control legislation, sends bill to Trump
+소개: 관련 보도: House Unanimously Votes to Tighten Chip Export Restrictions (The New York Times) / U.S. House approves legislation to tighten AI export controls (CBC) / US House unanimously passes export-contr
+[15] (5개 언론: Financial Times, The American Prospect, The Atlantic, The New York Times, The Washington Post)
+제목: Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs
+소개: 관련 보도: Nearly Everything Trump Touched This Year Failed (The Atlantic) / The Trump presidency could implode (Financial Times) / Trump’s political grip wanes as GOP defies him, foreign leaders look pas
+[16] (5개 언론: CNN, Colorado Public Radio, Forbes, Fox News, The Guardian)
+제목: Maga supporter and former Trump ally Lauren Boebert resigns early from Congress
+소개: 관련 보도: Lauren Boebert resigns early from House after losing reelection (CNN) / Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts (Fox News) / Lauren Boe
+[17] (5개 언론: CBS News, FOX 9 Minneapolis-St. Paul, FOX Weather, NBC News, The New York Times)
+제목: Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.
+소개: 관련 보도: Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans (FOX Weather) / Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Wee
+[18] (5개 언론: Fox News, Hoodline, KTLA, NewsBreak: Local News & Alerts, Rolling Out)
+제목: Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast
+소개: 관련 보도: 31 people caught trying to enter U.S. illegally off the California coast, feds say (KTLA) / Migrant Boat Lands at Pipes Beach in Cardiff-by-the-Sea (Hoodline) / Boat Lands at Pipes Beach in Enc
+[19] (5개 언론: AP News, BBC, CNN, The Guardian, The New York Times)
+제목: UK man gets life sentence for drugging, raping wife and advertising her for sex with others
+소개: 관련 보도: Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men (The New York Times) / Ex-husband jailed for life for Joanne Young rape and abuse (BBC) / UK judge gives lif
+[20] (5개 언론: DW.com, NBC News, POLITICO.eu, The New York Times, WSJ)
+제목: Germany's far-right AfD has seized power in Saxony-Anhalt, but civil society is already fighting back
+소개: 관련 보도: Germany’s Firewall Against the Far Right Is Beginning to Crumble (WSJ) / German carolers won’t sing for new far-right leader (POLITICO.eu) / Germany’s first far-right state premier since Nazi e
+[21] (5개 언론: CNBC, Forbes, The Guardian, The New York Times, WSJ)
+제목: Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children
+소개: 관련 보도: Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children (The New York Times) / SpaceX Shares Donated by Elon Musk Land in Trump Accounts (WSJ) / Trump Announces New Trump Account
+[22] (5개 언론: BBC, Buffalo News, CNN, WIVB News 4, WKBW)
+제목: Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes
+소개: 관련 보도: Guilty verdict in hate crime killing of Black people at a Buffalo supermarket may lead to execution (CNN) / Live updates: Tops mass shooter guilty on all 27 federal counts (WIVB News 4) / Tops 
+[23] (5개 언론: Al Jazeera, Haaretz, The Forward, The Guardian, WSJ)
+제목: Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’
+소개: 관련 보도: Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel (WSJ) / Netanyahu’s strategy: Turn violent protests into a path back to power (Al Jazeera) / Israel’s right is burn
+[24] (5개 언론: NPR, NewsNation, PBS, Politico, Slate)
 제목: The lawsuits are starting. When could we see more Epstein files?
-소개: 관련 보도: Nancy Mace Is Burning It Down On Her Way Out: ‘F–k You, People Need to Go to Jail’ (Rolling Stone) / Massie has ‘other information regarding guilt’ of men in Epstein files (NewsNation) / Johnso
-[19] (5개 언론: CBS News, CNN, East Idaho News, USA Today, WIVB News 4)
-제목: Buffalo supermarket shooter convicted of federal hate crimes and could get death sentence
-소개: 관련 보도: Man found guilty of hate crimes in killing 10 Black people in New York, may receive a death sentence (East Idaho News) / Guilty verdict in hate crime killing of Black people at a Buffalo superm
-[20] (5개 언론: CNN, MPR News, The Guardian, The New York Times, The Washington Post)
-제목: Minnesota Gov.-elect Klobuchar picks Rep. Kelly Morrison for Senate successor
-소개: 관련 보도: Klobuchar names Kelly Morrison to replace her in US Senate (CNN) / Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Replacement in Minnesota (The New York Times) / Amy Klobuchar appoints 
-[21] (5개 언론: BBC, CBS News, Euronews.com, USA Today, upi)
-제목: 2 polar bears wandered into Iceland. They were then shot and killed
-소개: 관련 보도: Two polar bears killed in Iceland after rare sighting in country (BBC) / Iceland residents told to stay indoors with polar bear on the loose (upi) / 2 polar bears, likely a mother and her cub, 
-[22] (5개 언론: Al Jazeera, BBC, NBC News, Reuters, UNITED24 Media)
-제목: NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount
-소개: 관련 보도: NATO Allies Deploy Anti-Drone Systems to Romania Amid Russian Drone Strikes on Black Sea Ships (UNITED24 Media) / Romanian president blames Russia for drone attacks on 3 ships in Black Sea (NBC
-[23] (5개 언론: CNN, Politico, The Bulwark, The New York Times, WSJ)
-제목: JD Vance Gets Brutally Mogged
-소개: 관련 보도: John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming (The New York Times) / Vance held closed-door meeting with young GOPers after being jeered onstage (Politico) / Vance faces
-[24] (5개 언론: AP News, KRON4, The Hill, The New York Times, Yahoo)
-제목: Trump administration wants to pay some parents to stay at home with their children
-소개: 관련 보도: Trump Administration Proposes Paying Married Stay-at-Home Parents (The New York Times) / Trump administration proposal would pay some parents to stay at home (KRON4) / Trump admin proposes payi
+소개: 관련 보도: Johnson defends Epstein veto override vote (Politico) / Trump Is Putting the Epstein Transparency Act on a Collision Course With John Roberts (Slate) / Brooks and Capehart the political consequ
 
 ===== 섹션: 일본 (section_id: jp) =====
-[25] (5개 언론: Reuters, SBI証券, Yahoo!ニュース, 日本経済新聞, 日経クロステック Active)
-제목: アンソロピック一時11％超安、ナスダック100採用初日に利益確定売り
-소개: 관련 보도: 9000億ドル「支払い確約」のアンソロピック、巨大IPOの今後は (日本経済新聞) / アンソロピック株急落、IPO後最大の下げへ-ナスダック100採用初日（TBS CROSS DIG with Bloomberg） (Yahoo!ニュース) / 【アメリカNOW！】 アンソロピックとアマゾン、アルファベットなどアンソロピック関連銘柄 (SBI証券) / Anthropicの磁力、4
-[26] (5개 언론: CNN.co.jp, Yahoo!ニュース, 四国新聞, 時事ドットコム, 沖縄タイムス社)
-제목: 〔焦点〕バンス氏、若い保守派の支持獲得に苦闘 イラン戦争などで不信感（ロイター）
-소개: 관련 보도: バンス氏に激しいやじ 米保守派集会 割れる支持 (沖縄タイムス社) / バンス氏に激しいやじ 米保守派集会｜四国新聞WEB朝刊 (四国新聞) / バンス氏、右派団体の集会でやじ浴びる 極右支持者が妨害か (時事ドットコム) / 保守団体の集会でバンス氏にやじ、極右配信者の支持者たちが組織的に実行 米フェニックス (CNN.co.jp)
-[27] (5개 언론: NHKニュース, Yahoo!ニュース, ケータイ Watch, 日経クロステック, 神戸新聞)
-제목: 三井住友銀預金抜き取り、新たに被害訴え「知らない間に不正送金」「勝手にカードローン」 |経済ニュース
-소개: 관련 보도: 三井住友銀 古いiOSのアプリ停止 (Yahoo!ニュース) / 三井住友銀行 古いスマホOSの場合サービス停止 銀行アプリで (NHKニュース) / 不正送金発生の三井住友銀行、iOS 18未満のiPhoneはアプリのサポート外に (日経クロステック) / 「三井住友銀行アプリ」、「iOS 18」未満のサポートを23日から順次終了 アップデート呼びかけ (ケータイ Watch)
-[28] (5개 언론: Yahoo!ニュース, テレ朝NEWS, 時事ドットコム, 毎日新聞, 読売新聞)
-제목: 小泉防衛相に「重大事案」報告 「人為的行為」情報も、陸幕が説明―３尉死亡、異常事態早期認識か
-소개: 관련 보도: 小泉防衛相へのメールに「全身に無数のあざ」 陸幕「特別速報」 (毎日新聞) / 「私的な訓練」か「リンチ死事件」か…《陸自隊員死亡事件》小泉防衛相も揺れた“事件をめぐる呼称”にひそむ恐ろしさ (Yahoo!ニュース) / 「私的訓練」主催した陸自ＯＢのミリタリーグッズ会社、過去に自衛隊と取引…契約の経緯調査へ (読売新聞) / 【画像まとめ】山口トンネル火災39人搬送 「助けて」女性
-[29] (5개 언론: NHKニュース, Yahoo!ニュース, 朝日新聞, 琉球新報デジタル, 産経ニュース)
-제목: 教員の性暴力、遠い解決 なり手不足で質低下も影響か 小学校で習う漢字書けず採用合格も
-소개: 관련 보도: 公立学校の教職員 性犯罪や性暴力などの処分321人で過去最多（毎日新聞） (Yahoo!ニュース) / 精神疾患で休む教員、過去最多 ５年連続 ２０代、他の年代より高い割合 (朝日新聞) / 教員の性暴力などの処分321人 過去最多 (NHKニュース) / 背景分析、対策が急務 (琉球新報デジタル)
-[30] (5개 언론: NHKニュース, Yahoo!ニュース, 日本経済新聞, 朝日新聞, 読売新聞)
-제목: 外国の代理人届け出制度創設へ 有識者会議が提言骨子まとめる
-소개: 관련 보도: 外国勢力の影響工作可視化へ、活動受託者の国家公安委への届け出義務化…政府の法案概要 (読売新聞) / スパイ防止に届け出制度 身分偽装や威迫行為に罰則導入 有識者会議の骨子案（日テレNEWS NNN） (Yahoo!ニュース) / 影響工作の指示「証明容易でない」 適用除外は？提言骨子でどう結論 (朝日新聞) / 外国の政治介入に歯止め、ロビー活動に届け出義務 有識者会議が提言 (日
-[31] (5개 언론: Yahoo!ニュース, 時事ドットコム, 毎日新聞, 産経ニュース, 読売新聞)
-제목: 高市首相、牛乳一気飲み 「足は肩幅、手を腰に」：時事ドットコム
-소개: 관련 보도: 高市首相「牛乳を飲もー」 自民党役員会で消費拡大呼びかけ（毎日新聞） (Yahoo!ニュース) / 高市日誌21日（月） (産経ニュース) / 首相日々：首相日々 21日 (毎日新聞) / 高市首相の一日（２１日） (読売新聞)
-[32] (5개 언론: Yahoo!ニュース, テレ朝NEWS, 朝日新聞, 東京新聞, 産経ニュース)
-제목: 横浜市長、借り上げ住宅を退去へ 家賃・共益費の9割弱、月額約37万円の公費負担に批判
-소개: 관련 보도: 横浜市長、現在の住宅を退去へ 市の負担が多く市民などから疑問の声も (テレ朝NEWS) / 横浜市の原沢市長、借り上げ公舎解約へ 住居を探し家賃も全額負担 [神奈川県] (朝日新聞) / 原沢敦美・横浜市長が9割公費負担の公舎を解約へ…「徒歩30分圏内」の方針再検討の結果 (東京新聞) / 横浜市長の〝家賃月37万6000円問題〟では市議の報酬はいくら？AIで調べると意外な結果に..
-[33] (5개 언론: AFPBB News, BBC, carview!, 産経ニュース, 読売新聞)
-제목: ウクライナがクリミア橋をさらに攻撃、鉄道輸送が停止と
-소개: 관련 보도: ロシアの重要インフラに「20発以上の命中弾」か 「巨大ミサイルが迫る瞬間」捉えた映像が公開 “弱点”直撃も (carview!) / 「クリミア大橋」鉄道橋、ウクライナ軍が攻撃成功と発表…輸送が完全に停止していると強調 (読売新聞) / ウクライナ南部クリミア半島とロシア本土を結ぶクリミア橋＝2023年7月（AP＝共同） (産経ニュース) / クリミア橋に再攻撃、ウクライナ軍「黒海の
-[34] (5개 언론: Yahoo!ニュース, ニューズウィーク日本版, 日本経済新聞, 毎日新聞, 読売新聞)
-제목: 国連の地位低下…事務総長を選出できず、81年の歴史で初めて（中央日報日本語版）
-소개: 관련 보도: 国連安保理、暫定事務総長にガイアナ出身のキャサリン・ポラード氏を推薦…任命なら史上初の女性総長に (読売新聞) / 国連事務総長、異例の年明け不在に 大国の思惑衝突で後任決まらず (日本経済新聞) / 【国連事務総長】後任が決まらない最大の理由は「現実にそぐわない不合理」な構造 (ニューズウィーク日本版) / 国連暫定トップに財政の専門家 南米ガイアナ出身 国連安保理 (毎日新聞)
-[35] (4개 언론: TBS NEWS DIG, Yahoo!ニュース, 中国新聞デジタル, 西日本新聞me)
-제목: トンネル火災で39人搬送 叫び声も
-소개: 관련 보도: 【事故】防府の国道2号トンネルでトラックから火 60人が体調不良、39人搬送 (中国新聞デジタル) / 62人が体調不良訴え39人を搬送…国道２号トンネル内の車両火災で煙が充満 富海公民館先交差点～塚原交差点が全面通行止めに 山口・防府 (TBS NEWS DIG) / 警察車両の赤色灯 - トンネルで車両火災、34人搬送 山口・防府の国道2号 - 写真・画像(2/2) (西日本新聞
-[36] (4개 언론: NHKニュース, テレ朝NEWS, 毎日新聞, 読売新聞)
-제목: 衆院選挙制度見直し法案が今国会で成立の公算、自民・維新・国民の幹事長会談で確認…３１議席減が柱
-소개: 관련 보도: 自維国3党幹事長で定数法案の成立確認 榛葉氏、関大臣めぐる密約に言及 (テレ朝NEWS) / 読む政治：衆院定数削減、審議入りでも見通しは…与野党ともに「弱さ」抱え (毎日新聞) / 国会あす会期末 定数削減法案などで最終盤の論戦へ (NHKニュース)
+[25] (5개 언론: Yahoo!ニュース, カナロコ, テレ朝NEWS, 東京新聞, 読売新聞)
+제목: 横浜市長、家賃４２万８０００円の９割を市が負担する「借り上げ公舎」解約へ…今後は自己負担で市内物件に
+소개: 관련 보도: 横浜市長、現在の住宅を退去へ 市の負担が多く市民などから疑問の声も (テレ朝NEWS) / 横浜・原沢市長、借り上げ公舎を解約へ 自身で市内の住居確保し賃料も負担 (カナロコ) / 横浜市長 現在の住宅を退去へ 市の負担が多く市民などから疑問の声も (Yahoo!ニュース) / 原沢敦美・横浜市長が9割公費負担の公舎を解約へ…「徒歩30分圏内」の方針再検討の結果 (東京新聞)
+[26] (5개 언론: Yahoo!ニュース, ニューズウィーク日本版, 時事ドットコム, 産経ニュース, 西日本新聞me)
+제목: ラムセス２世妻子のひつぎ発見 エジプト首都近郊の遺跡群
+소개: 관련 보도: 約3200年前のラムセス2世の王妃と王子の棺を発見…古代エジプトの謎に迫る貴重な発掘現場を公開（ニューズウィーク日本版） (Yahoo!ニュース) / 発見された石棺を視察するエジプトのマドブリ首相（中央）＝21日、カイロ近郊サッカラ（エジプト首相府のフェイスブックから・共同） - ラムセス2世妻子の石棺を発見 エジプト「長年の研究の集大成」 - 写真・画像(1/2) (西日本新聞m
+[27] (5개 언론: TBS NEWS DIG, Yahoo!ニュース, 時事ドットコム, 産経ニュース, 読売新聞)
+제목: 日中経済交流の維持確認、関西財界訪中団が何立峰副首相と会談…「政治と経済は無縁でない」とけん制も
+소개: 관련 보도: 「台湾答弁」「安保文書」に懸念 関西財界に役割期待―中国副首相 (時事ドットコム) / 「経済協力には良好な政治的基礎が必要」 中国副首相、関西財界に政府への働きかけ要求 (産経ニュース) / 関西経済界訪中団 中国副首相と会談 「航空路線の回復」など申し入れ（日テレNEWS NNN） (Yahoo!ニュース) / 中国・何立峰副首相 関西経済界代表団と面会 日中の経済交流に前向きな
+[28] (5개 언론: Yahoo!ニュース, 日本経済新聞, 毎日新聞, 西日本新聞me, ｄメニューニュース)
+제목: ゼレンスキー大統領に政治的脅威
+소개: 관련 보도: ウクライナ元軍総司令官、大統領選出馬を準備 ゼレンスキー氏と決別 (日本経済新聞) / ザルジニー氏 - 元軍総司令官が出馬準備へ、報道 ゼレンスキー氏の有力な対抗馬に - 写真・画像(1/1) (西日本新聞me) / 大統領選出馬へ 元総司令官準備 ウクライナ (毎日新聞) / 焦点：ゼレンスキー氏に政治的脅威、ザルジニー元軍総司令官が政界進出か (ｄメニューニュース)
+[29] (5개 언론: ITmedia, Impress Watch, Yahoo!ニュース, 中日BIZナビ, 東洋経済オンライン)
+제목: Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に
+소개: 관련 보도: Claude新モデルに利用制限 批判 (Yahoo!ニュース) / Claude Opus 5.6/Sonnet 5.6公開 視覚・空間認識能力を大幅向上、Duetでモデル選択 (Impress Watch) / 米アンソロピック、「クロード憲法」改定 AIが不正発見したら人に報告：ニュース (中日BIZナビ) / アンソロピックが｢オーパス｣｢ソネット｣新モデルを発表､コーディング
+[30] (5개 언론: AFPBB News, NHKニュース, Yahoo!ニュース, 朝日新聞, 読売新聞)
+제목: 国連安保理、暫定事務総長にガイアナ出身のキャサリン・ポラード氏を推薦…任命なら史上初の女性総長に
+소개: 관련 보도: 安保理 暫定総長に事務次長推薦 (Yahoo!ニュース) / 国連トップ、異例の不在でどうなる? 国連の専門家が語る「今後」 (朝日新聞) / 国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか (NHKニュース) / 国連安保理、暫定事務総長にポラード事務次長を推薦 後任選び難航 (AFPBB News)
+[31] (5개 언론: TBS NEWS DIG, Yahoo!ニュース, ウェザーニュース, テレ朝NEWS, 信濃毎日新聞デジタル)
+제목: 今日12月22日(火)の天気予報 関東以西は青空広がる 冬至は寒さ和らぐ所が多い
+소개: 관련 보도: 今週末は本格的な寒さに注意 (Yahoo!ニュース) / 冬至の朝は今季一番の冷え込みも 御殿場マイナス1.5℃、静岡市清水区は1.7℃を観測＝静岡 (TBS NEWS DIG) / 朝 この冬一番の冷え込み 日中は寒さ緩み寒暖差大 (テレ朝NEWS) / 斜面（12月22日）備える節気 (信濃毎日新聞デジタル)
+[32] (5개 언론: BBC, Yahoo!ニュース, 日本経済新聞, 時事通信ニュース, 読売新聞)
+제목: イスラエル、新政権への抗議デモ相次ぐ 暴力に「屈しない」とアイゼンコット首相
+소개: 관련 보도: トランプ氏、アブラハム合意でレガシー狙う イスラエル新首相と再始動 (日本経済新聞) / イスラエルのアイゼンコット首相「主要議題はイラン」…トランプ氏との初会談へ、核武装阻止へ協議 (読売新聞) / イスラエル新政権への抗議デモ激化、混乱続く ネタニヤフ氏が参加呼びかけ（産経新聞） (Yahoo!ニュース) / ◎ガザ、戦後外交、司法改革＝イスラエル総選挙の主な争点 (時事通信ニュ
+[33] (4개 언론: JBpress, NHKニュース, Yahoo!ニュース, 日本経済新聞)
+제목: 【独自】3尉、松本駐屯地で意識ない状態 死亡当日朝に「休暇」届け（時事通信）
+소개: 관련 보도: 小泉防衛相 “集団的な暴行想起させる内容はなく想像至らず” (NHKニュース) / 陸自3尉死亡、小泉防衛相「深刻さ類推できず」 報告メールで (日本経済新聞) / 陸自「私的訓練」に潜む「私兵化」リスク…「別班」スクープ記者が報じた「私的戦闘訓練」と三島由紀夫の“思想” (JBpress)
+[34] (4개 언론: NHKニュース, Yahoo!ニュース, テレ朝NEWS, 朝日新聞)
+제목: 神奈川県で路面凍結の影響とみられる事故相次ぐ（TBS NEWS DIG Powered by JNN）
+소개: 관련 보도: 千葉などでスリップ事故相次ぐ 路面凍結が原因か (NHKニュース) / 路面凍結の影響で第三京浜など通行止め 首都圏でスリップ事故相次ぐ [神奈川県] (朝日新聞) / 雪の影響 10人けが 転倒やスリップ相次ぐ (テレ朝NEWS)
+[35] (4개 언론: Bloomberg.com, Yahoo!ファイナンス, 日本経済新聞, 毎日新聞)
+제목: 米のAI半導体輸出規制が成立の公算、下院可決 東京エレクやニコンに影
+소개: 관련 보도: 東京エレク---大幅続落、米国でAI半導体輸出規制が成立の公算と(フィスコ) (Yahoo!ファイナンス) / 米議会、AI半導体の輸出規制強化法案を可決－トランプ氏に送付へ (Bloomberg.com) / WSJ日本版：米議会、半導体輸出規制法案を可決 エヌビディア不祥事受け (毎日新聞)
+[36] (4개 언론: TBS NEWS DIG, Yahoo!ニュース, ウェザーニュース, 新潟日報)
+제목: 週間天気予報 クリスマスは広範囲で雨 週末は日本海側で大雪に注意
+소개: 관련 보도: 関東でまた雪か…クリスマス25日(金)夜は広く雨、26日(土)は内陸中心に雪の予想 上空約1500mに強い寒気が南下の見込み (TBS NEWS DIG) / 北陸地方 年末年始は大雪のおそれ 年末年始の帰省やレジャーに影響も（日本気象協会tenki.jp） (Yahoo!ニュース) / ［新潟県の天気・気象情報］27日ごろから降雪量多くなる見込み、平年の2倍以上の恐れも (新潟日報
 
 ===== 섹션: 오늘의 주요 경제인 & 기업 동향 (section_id: people) =====
-[37] [대상: 마크 저커버그] (1개 언론: Bloomberg Law News)
-제목: Zuckerberg Stonewalling in Meta Restructuring Case, Funds Allege
-[38] [대상: 애플] (1개 언론: 24/7 Wall St.)
-제목: From $1,000 to More Than $12,000 in a Decade: Apple's Run Continues, With Shares Up More Than 20% in 2026
-[39] [대상: 삼성전자] (1개 언론: Lifehacker)
-제목: Samsung’s 34-Inch Ultrawide Monitor Is 42% Off Right Now, and It Arrives Before Christmas
-[40] [대상: 일론 머스크] (1개 언론: The Guardian)
+[37] [대상: 일론 머스크] (2개 언론: The Guardian, The New York Times)
 제목: Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children
-[41] [대상: 일론 머스크] (1개 언론: Fortune)
-제목: Your baby could be eligible for a gift from Elon Musk of $308 in SpaceX stock. Have you claimed it?
-[42] [대상: 애플] (1개 언론: IPWatchdog)
-제목: From $110.7 Million to $2: Judge Slashes Patent Infringement Damages Against Apple
-[43] [대상: 엔비디아] (1개 언론: The Motley Fool)
-제목: Prediction: Nvidia Stock Will Be Here 1 Year From Now
-[44] [대상: 미국 재무장관] (1개 언론: Axios)
-제목: SpaceX shares hit Trump Accounts today
-[45] [대상: 일본은행 총재] (1개 언론: Japan Today)
-제목: BOJ seen continuing rate hikes, possibly lifting rate to 2% or more
-[46] [대상: ECB 총재] (1개 언론: EU Perspectives)
-제목: Higher prices, dearer loans: ECB raises key rate to 2.75 per cent
-[47] [대상: 연준 의장] (1개 언론: Reuters)
-제목: Fate of Fed's rate-projection chart uncertain as Warsh retools public communications
-[48] [대상: 샘 올트먼] (1개 언론: The Hill)
-제목: Sam Altman builds $30M compound with possible doomsday bunker
+[38] [대상: 삼성전자] (1개 언론: marketscreener.com)
+제목: Samsung Electronics to Beat SK Hynix as Top HBM Shipper in 2027, Counterpoint Research Says
+[39] [대상: 미국 재무장관] (1개 언론: Palo Alto Daily Post)
+제목: Palo Alto mayor sends letter to Treasury Secretary
+[40] [대상: 삼성전자] (1개 언론: 조선일보)
+제목: Samsung to Apply Agentic AI Across TVs, Appliances, and Smartphones Next Year
+[41] [대상: 한국은행 총재] (1개 언론: Korea JoongAng Daily)
+제목: Korea's Future Fund is losing its way (KOR)
+[42] [대상: 일론 머스크] (1개 언론: CBS News)
+제목: SpaceX shares donated by company and Elon Musk land in kids' Trump Accounts
+[43] [대상: 사티아 나델라] (1개 언론: Reuters)
+제목: Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences
+[44] [대상: 마크 저커버그] (1개 언론: Celebplanes)
+제목: Mark Zuckerberg's Private Jets N68885 — Live Jet Tracker
+[45] [대상: 손정의] (1개 언론: WPTF)
+제목: What to know about an AI model that veered from directions to create an agent ‘wedding’
+[46] [대상: 삼성전자] (1개 언론: The Motley Fool)
+제목: Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock
+[47] [대상: 젠슨 황] (1개 언론: ABC News - Breaking News, Latest News and Videos)
+제목: Jensen Huang sends holiday letter to Nvidia staffers: 'I'm all in'
+[48] [대상: 손정의] (1개 언론: finance.biggo.com)
+제목: Aravind Srinivas AI brief
 
 ===== 참고: 시장 전체 흐름 (전 거래일 종가 기준, 하루/1주 등락) =====
-[주요 지수] 코스피 5,290 (+2.7%/+4.5%) · 코스닥 759.19 (+1.6%/+7.2%) · S&P500 7,349 (-0.0%/+5.2%) · 나스닥 25,017 (-0.0%/+7.3%) · 다우 49,800 (+0.0%/+2.7%) · 필라델피아 반도체 10,126 (-0.0%/+13.9%) · 닛케이225 61,439 (+1.6%/+6.7%)
-[환율·금리·원자재] 원/달러 1,332 (+0.0%/+0.7%) · 엔/달러 161.57 (+0.0%/+0.1%) · 미 10년 금리 5.01 (+0.0%/+3.1%) · WTI 유가 81.81 (+0.0%/+5.5%) · 금 3,635 (-0.0%/-1.5%) · 비트코인 45,057 (+0.0%/+2.4%) · VIX 공포지수 17.00 (-2.2%/-30.9%)
-[한국 업종 흐름] 반도체 94,800 (+3.3%/+8.9%) · 2차전지 13,185 (-0.1%/-0.9%) · 자동차 25,410 (+6.6%/+7.3%) · 은행 13,535 (+1.5%/-3.0%) · 헬스케어 15,690 (-0.3%/-3.2%) · 에너지화학 11,185 (+1.4%/-0.4%)
+[주요 지수] 코스피 5,200 (+0.0%/+3.8%) · 코스닥 748.07 (-0.0%/+1.0%) · S&P500 7,349 (-0.0%/+5.2%) · 나스닥 25,017 (-0.0%/+7.3%) · 다우 49,800 (+0.0%/+2.7%) · 필라델피아 반도체 10,126 (-0.0%/+13.9%) · 닛케이225 61,489 (-0.0%/+5.7%)
+[환율·금리·원자재] 원/달러 1,338 (-0.0%/+1.1%) · 엔/달러 161.72 (+0.0%/-0.0%) · 미 10년 금리 5.01 (+0.0%/+3.1%) · WTI 유가 81.49 (+0.0%/+7.1%) · 금 3,629 (-0.2%/-2.9%) · 비트코인 45,670 (-0.0%/+3.8%) · VIX 공포지수 17.00 (-2.2%/-30.9%)
+[한국 업종 흐름] 반도체 90,840 (-4.2%/+5.1%) · 2차전지 12,920 (-2.0%/-1.8%) · 자동차 25,525 (+0.5%/+8.5%) · 은행 13,555 (+0.1%/+4.3%) · 헬스케어 15,820 (+0.8%/-0.3%) · 에너지화학 11,055 (-1.2%/-0.4%)
 [미국 업종 흐름] 기술 168.59 (+0.0%/+10.1%) · 반도체 465.93 (+0.0%/+12.3%) · 금융 54.95 (-0.0%/+2.4%) · 에너지 60.55 (+0.0%/+3.9%) · 헬스케어 178.06 (+0.0%/-0.2%) · 경기소비재 117.54 (-0.0%/+1.8%) · 산업재 166.75 (+0.5%/+2.8%)
 ===== 참고: 최근 며칠 이슈 목록 (오늘 이슈가 이 중 하나와 같은 사건이 이어지는 것이면 prev 에 번호를 적으세요) =====
 P1 12/21 조희대 탄핵심판 본격화와 여권 자성·대학가 집회 후폭풍
