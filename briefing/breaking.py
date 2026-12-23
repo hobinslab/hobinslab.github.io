@@ -66,15 +66,16 @@ def _jaccard(a: set, b: set) -> float:
     return len(a & b) / len(a | b) if a and b else 0.0
 
 
-def fetch_items(feed: dict, now: datetime, hours: float, log=print) -> list[dict]:
-    """피드 하나에서 최근 기사들을 [{title, url, outlet, published, related:[...]}] 로 읽습니다."""
+def fetch_items(feed: dict, now: datetime, hours: float, log=print) -> list[dict] | None:
+    """피드 하나에서 최근 기사들을 [{title, url, outlet, published, related:[...]}] 로 읽습니다.
+    피드를 아예 못 읽었으면 None (최근 기사가 없는 것과 구분)."""
     parsed = feedparser.parse(feed["url"], agent=USER_AGENT)
-    if parsed.bozo and not parsed.entries:
+    if not parsed.entries:
         time.sleep(2)
         parsed = feedparser.parse(feed["url"], agent=USER_AGENT)
-    if parsed.bozo and not parsed.entries:
-        log(f"   ⚠️  '{feed['name']}' 읽기 실패: {parsed.bozo_exception}")
-        return []
+    if not parsed.entries:
+        log(f"   ⚠️  '{feed['name']}' 읽기 실패: {parsed.get('bozo_exception', '기사가 하나도 없음')}")
+        return None
     cutoff = now - timedelta(hours=hours)
     out = []
     for e in parsed.entries[: feed.get("max_items", 40)]:
@@ -347,6 +348,9 @@ def section_html(state: dict, now: datetime, show_hours: int = 24) -> str:
                    key=lambda x: x["detected_at"], reverse=True)
     last = state.get("last_checked", "")
     checked = f"마지막 확인 {datetime.fromisoformat(last).strftime('%H:%M')} · 1시간마다 확인" if last else "1시간마다 확인"
+    failed = bool(state.get("check_failed_at"))   # 가장 최근 확인 때 뉴스를 못 읽었음
+    if failed:
+        checked = "방금 확인 실패 · " + checked
     style = ("<style>.breaking{border:1.5px solid rgba(209,53,43,.35)}.breaking h2.sec{color:#d1352b}"
              ".breaking.calm{border-color:rgba(255,255,255,.55);padding:14px 20px}.breaking.calm h2.sec{font-size:16px;margin:0}"
              ".bkmeta{font-size:12.5px;font-weight:700;color:#d1352b;margin-bottom:6px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}"
@@ -361,7 +365,7 @@ def section_html(state: dict, now: datetime, show_hours: int = 24) -> str:
     if not items:  # 속보 없을 때: 로고 + 한 줄만
         hm = f" · 마지막 확인 {datetime.fromisoformat(last).strftime('%H:%M')}" if last else ""
         return (f'{style}<section id="breaking" class="breaking calm card"><div class="bkcalm">'
-                f'<span class="brand"><b>F</b></span><span>특이 속보 없음{hm}</span></div></section>')
+                f'<span class="brand"><b>F</b></span><span>{"속보 확인 실패 · 다음에 다시 확인" if failed else "특이 속보 없음"}{hm}</span></div></section>')
     rows = []
     for it in items:
         t = datetime.fromisoformat(it["detected_at"]).strftime("%m/%d %H:%M")
@@ -428,14 +432,18 @@ def run(root: Path, cfg: dict, render_only: bool = False, log=print) -> None:
     path = root / "docs" / "data" / "breaking.json"
     state = load_state(path)
     if not render_only:
-        stories = []
+        stories, failed = [], False
         for kind, rule in cfg["rules"].items():
             if not rule.get("enabled", True):
                 continue
             log(f"\n📡 [{kind}] 헤드라인 확인 중...")
             items = []
-            for feed in rule["feeds"]:
-                items.extend(fetch_items(feed, now, rule.get("window_hours", 6), log))
+            results = [fetch_items(feed, now, rule.get("window_hours", 6), log) for feed in rule["feeds"]]
+            if all(r is None for r in results):
+                failed = True
+                log(f"   ⚠️  [{kind}] 피드를 하나도 못 읽어서 이번에는 확인하지 못했습니다.")
+            for r in results:
+                items.extend(r or [])
             if rule.get("title_must_contain"):
                 keys = rule["title_must_contain"]
                 items = [it for it in items if any(k in it["title"] for k in keys)]
@@ -448,7 +456,12 @@ def run(root: Path, cfg: dict, render_only: bool = False, log=print) -> None:
         new = detect(state, stories, cfg, now, log)
         log(f"\n🚨 새 속보: {len(new)}건")
         summarize_pending(state, cfg, now, log)
-        state["last_checked"] = now.astimezone(KST).isoformat(timespec="minutes")
+        checked_at = now.astimezone(KST).isoformat(timespec="minutes")
+        if failed:  # 못 읽었는데 '특이 속보 없음'으로 보이지 않게, 마지막 확인 시각은 그대로 둠
+            state["check_failed_at"] = checked_at
+        else:
+            state["last_checked"] = checked_at
+            state.pop("check_failed_at", None)
         _trim_usage(state, now)
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(state, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

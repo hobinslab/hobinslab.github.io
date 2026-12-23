@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 from dataclasses import asdict
+from datetime import date, timedelta
 from html import escape
 from pathlib import Path
 
@@ -68,7 +69,8 @@ def _days_html(item: SummaryItem, tag: str, today_inner: str) -> str:
         chg = f'<p class="chg">전날 대비 변동: {escape(h["change"])}</p>' if h.get("change") else ""
         slides.append(f'<div class="dslide past"><div class="dlabel">{h["day"]}일차 · {md}</div>'
                       f'<h3>{escape(h["headline"])}</h3>{chg}{"<ul>" + pts + "</ul>" if pts else ""}</div>')
-    md = f'{item.published[5:7]}/{item.published[8:10]}' if len(item.published or "") >= 10 else "최신"
+    # 기사 시각이 아니라 브리핑 날짜 (밤사이 기사는 전날 시각이라 앞 일차와 날짜가 겹쳤음)
+    md = (date.fromisoformat(item.chain[:10]) + timedelta(days=item.ongoing_day - 1)).strftime("%m/%d")
     tabs.append(f'<button type="button" class="on">{item.ongoing_day}일차<small>{md}</small></button>')
     slides.append(f'<div class="dslide now"><div class="dlabel">{item.ongoing_day}일차 · 최신</div>{today_inner}</div>')
     return (f'<article class="item days">{tag}<span class="dhint">옆으로 밀면 1일차부터 ↔</span>'

@@ -146,7 +146,7 @@ breaking:
       min_editions: 7           # 아래 8개 나라판 중 최소 몇 곳에 떠야 하는지
       min_outlets: 12           # 서로 다른 언론사 최소 몇 곳
       fresh_hours: 3            # 가장 최근 기사가 몇 시간 안에 나왔어야 하는지
-      max_age_hours: 6          # 처음 보인 지 몇 시간 안에 커진 사건만 (오래 끈 이슈 제외)
+      max_age_hours: 12         # 처음 보인 지 몇 시간 안에 커진 사건만 (오래 끈 이슈 제외). 확인이 4~6시간씩 늦게 돌 때가 많아 넉넉히
       window_hours: 24          # 몇 시간 안의 기사만 볼지
       match: words
       similarity: 0.4
