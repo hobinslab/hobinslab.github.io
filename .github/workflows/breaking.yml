@@ -1,4 +1,4 @@
-# 1시간마다 '큰 사건(속보)'이 터졌는지 확인해서 사이트 맨 위 '속보' 칸을 갱신합니다.
+# 하루에 여러 번 '큰 사건(속보)'이 터졌는지 확인해서 사이트 맨 위 '속보' 칸을 갱신합니다.
 # - 판정: AI 없이 여러 나라·언론이 동시에 보도했는지 숫자만 셈 (무료)
 # - 요약: Gemini 무료 API만 사용. Claude 는 절대 안 씀 (Claude 키를 아예 넘기지 않습니다)
 # - 아침 브리핑(daily.yml) 요약은 건드리지 않습니다.
@@ -6,11 +6,9 @@ name: Breaking news check
 
 on:
   schedule:
-    - cron: "17 0-21,23 * * *"   # 매시 17분 (아침 브리핑이 도는 한국 07시대만 쉼)
-  workflow_dispatch:
-  push:                           # (테스트용) 작업 브랜치에 올리면 저장 없이 한 번 돌려 봄
-    branches: ["claude/**"]
-    paths: ["briefing/breaking.py", ".github/workflows/breaking.yml"]
+    # 매시 17분·47분 (아침 브리핑이 도는 한국 07시대만 쉼). GitHub 이 예약을 자주 건너뛰어서 기회를 두 번 줌
+    - cron: "17,47 0-21,23 * * *"
+  workflow_dispatch:   # 작업 브랜치를 골라 실행하면 저장 없이 시험만 함
 
 permissions:
   contents: write
@@ -24,9 +22,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09   # v5 (버전을 고정해 두면 액션이 몰래 바뀌어도 영향 없음)
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065   # v5
         with:
           python-version: "3.12"
           cache: pip
@@ -37,7 +35,7 @@ jobs:
       - name: Check headlines
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # Gemini 키만 넘김 (Claude 키 없음)
-          BREAKING_DEBUG: ${{ github.event_name == 'push' && '1' || '' }}
+          BREAKING_DEBUG: ${{ github.ref != 'refs/heads/main' && '1' || '' }}
         run: python breaking.py
 
       - name: Save website

@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from briefing import collect
+from briefing import collect, seo
 from briefing.render import CSS, FONTS, FOOTER, _item_html, _links_html, _market_html, _model_label, app_head
 from briefing.summarize import Usage, make_briefing
 
@@ -70,8 +70,11 @@ def fragment(briefing, hours: int) -> tuple[str, str]:
     return nav, "".join(body)
 
 
-def write_page(docs: Path) -> None:
-    (docs / "now.html").write_text(PAGE.replace("%%CSS%%", CSS).replace("%%HEAD%%", FONTS + app_head(""))
+def write_page(docs: Path, cooldown_min: int) -> None:
+    head = seo.head_tags("지금 뉴스 · 글로벌 팩트 브리핑", "now.html",
+                         "최근 몇 시간 세계 뉴스를 그때그때 모아 정리합니다.") + FONTS + app_head("")
+    (docs / "now.html").write_text(PAGE.replace("%%CSS%%", CSS).replace("%%HEAD%%", head)
+                                   .replace("%%COOLDOWN%%", str(cooldown_min))
                                    .replace("%%FOOTER%%", escape(FOOTER))
                                    .replace("%%REPO%%", REPO), encoding="utf-8")
 
@@ -86,14 +89,14 @@ def main() -> None:
     ncfg = cfg.get("now", {}) or {}
     docs = ROOT / "docs"
     (docs / "data").mkdir(parents=True, exist_ok=True)
-    write_page(docs)
+    cooldown = int(ncfg.get("cooldown_min", 2))
+    write_page(docs, cooldown)
     if "--page-only" in sys.argv:
         print("✅ docs/now.html 만 다시 만들었습니다.")
         return
 
     now = datetime.now(timezone.utc)
     out = docs / "data" / "now.json"
-    cooldown = int(ncfg.get("cooldown_min", 2))
     if out.exists() and "--force" not in sys.argv:
         try:
             last = datetime.fromisoformat(json.loads(out.read_text(encoding="utf-8"))["generated_at"])
@@ -197,7 +200,7 @@ PAGE = r"""<!DOCTYPE html>
 </div>
 <script>
 (function(){
-var REPO="%%REPO%%", WF="now.yml", KEY="now_gh_token", PEND="now_pending_at";
+var REPO="%%REPO%%", WF="now.yml", KEY="now_gh_token", PEND="now_pending_at", COOL=%%COOLDOWN%%*60000;
 var $=function(id){return document.getElementById(id)};
 var lastGen=0, timer=null;
 $("patlink").href="https://github.com/settings/personal-access-tokens/new?name="+encodeURIComponent("news-now-button")+
@@ -227,13 +230,15 @@ function status(h){$("status").innerHTML=h}
 function setBusy(b){$("run").disabled=b;$("run").textContent=b?"⏳ 모으고 요약하는 중…":"⚡ 지금 최신 뉴스 요약하기"}
 function wait(since){
   setBusy(true); clearInterval(timer);
+  var next=0;
   var tick=function(){
     var s=Math.round((Date.now()-since)/1000);
     status("<b>새 뉴스를 모으고 요약하는 중이에요</b> ("+Math.floor(s/60)+"분 "+(s%60)+"초). 보통 1~3분 걸려요. 이 화면을 닫아도 계속 진행돼요.");
-    if(s%15===0) load().then(function(d){
-      if(d&&Date.parse(d.generated_at)>=since-5000){clearInterval(timer);localStorage.removeItem(PEND);setBusy(false);
+    if(s>=next){next=s+15; load().then(function(d){
+      // 방금 전에 만든 게 있으면 서버가 새로 안 만들고 넘어가므로, 그 결과도 '끝남'으로 봄 (안 그러면 10분을 헛기다림)
+      if(d&&Date.parse(d.generated_at)>=since-COOL){clearInterval(timer);localStorage.removeItem(PEND);setBusy(false);
         status("✅ <b>방금 새로 정리했어요.</b> 아래로 내려 보세요.");}
-    });
+    });}
     if(s>600){clearInterval(timer);localStorage.removeItem(PEND);setBusy(false);
       status('⚠️ 10분이 지나도 안 끝났어요. <a href="https://github.com/'+REPO+'/actions/workflows/'+WF+'" target="_blank" rel="noopener">진행 상황 보기</a>');}
   };
@@ -243,6 +248,14 @@ function run(){
   var tok=localStorage.getItem(KEY);
   if(!tok){$("setup").style.display="block";status("버튼을 쓰려면 처음 한 번만 아래 열쇠를 넣어 주세요.");return}
   setBusy(true); status("실행 요청 보내는 중…");
+  load().then(function(d){
+    var gen=d?Date.parse(d.generated_at):0;
+    if(gen&&Date.now()-gen<COOL){setBusy(false);
+      status("✅ <b>"+(ago(gen)==="방금"?"방금":ago(gen)+"에")+" 정리한 최신 뉴스예요.</b> 정리한 지 %%COOLDOWN%%분이 지나면 다시 누를 수 있어요.");return}
+    request(tok);
+  });
+}
+function request(tok){
   var since=Date.now();
   fetch("https://api.github.com/repos/"+REPO+"/actions/workflows/"+WF+"/dispatches",{method:"POST",
     headers:{"Authorization":"Bearer "+tok,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"},

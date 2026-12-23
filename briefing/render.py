@@ -22,6 +22,7 @@ from . import market as mk
 from . import tracking
 from .hangul import outlet
 from .models import Briefing, SummaryItem
+from . import seo
 from .ads import ad_card_html, ad_note_html
 from .styles import CSS, DAYS_JS, FONTS, SPY  # noqa: F401  (now.py 등 예전 import 경로 유지)
 
@@ -63,13 +64,22 @@ def _days_html(item: SummaryItem, tag: str, today_inner: str) -> str:
     """대형 이슈 추적: 1일차 → 오늘까지 카드를 옆으로 넘겨 보기 (폰은 스와이프, 위 일차 버튼 눌러 이동).
     처음엔 맨 오른쪽(오늘)이 보이고, 오른쪽으로 밀면 지난 일차가 나옵니다."""
     tabs, slides = [], []
+    prev_day = 0
+
+    def gap(day: int) -> None:
+        """그날 브리핑에 안 실린 일차는 자리만 표시 (예: 1일차 → 3일차 사이의 2일차)."""
+        tabs.extend(f'<span class="dgap">{n}일차 안 실림</span>' for n in range(prev_day + 1, day))
+
     for h in item.history:
+        gap(h["day"])
+        prev_day = h["day"]
         md = f'{h["date"][5:7]}/{h["date"][8:10]}'
         tabs.append(f'<button type="button">{h["day"]}일차<small>{md}</small></button>')
         pts = "".join(f"<li>{escape(p)}</li>" for p in h.get("points") or [])
         chg = f'<p class="chg">전날 대비 변동: {escape(h["change"])}</p>' if h.get("change") else ""
         slides.append(f'<div class="dslide past"><div class="dlabel">{h["day"]}일차 · {md}</div>'
                       f'<h3>{escape(h["headline"])}</h3>{chg}{"<ul>" + pts + "</ul>" if pts else ""}</div>')
+    gap(item.ongoing_day)
     # 기사 시각이 아니라 브리핑 날짜 (밤사이 기사는 전날 시각이라 앞 일차와 날짜가 겹쳤음)
     md = (date.fromisoformat(item.chain[:10]) + timedelta(days=item.ongoing_day - 1)).strftime("%m/%d")
     tabs.append(f'<button type="button" class="on">{item.ongoing_day}일차<small>{md}</small></button>')
@@ -206,7 +216,7 @@ def app_head(base: str) -> str:
 
 
 def build_html(date_label: str, briefing: Briefing, notice: str = "", nav: str = "",
-               app_base: str | None = None, market_href: str = "") -> str:
+               app_base: str | None = None, market_href: str = "", path: str = "", day: str = "") -> str:
     tabs = ['<a href="#top">핵심</a>'] if briefing.top3 else []
     body = [_top3_html(briefing.top3)]
     for sec in briefing.sections:
@@ -226,12 +236,15 @@ def build_html(date_label: str, briefing: Briefing, notice: str = "", nav: str =
     n_outlets = len({l["name"] for it in all_items for l in it.links})
     n_secs = len(briefing.sections)
     notice_html = f'<p class="notice">{escape(notice)}</p>' if notice else ""
-    head_extra = (FONTS + app_head(app_base)) if app_base is not None else ""
+    title = f"글로벌 팩트 브리핑 · {date_label}"
+    head_extra = ""
+    if app_base is not None:  # 웹사이트용 (이메일에는 안 넣음)
+        desc = seo.briefing_description([i.headline for i in briefing.top3])
+        head_extra = seo.head_tags(title, path, desc, day) + FONTS + app_head(app_base)
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>글로벌 팩트 브리핑 · {escape(date_label)}</title>
-<meta name="description" content="세계 주요 뉴스와 경제인 동향, 증시 영향을 매일 아침 정리합니다.">
+<title>{escape(title)}</title>
 <style>{CSS}</style>{head_extra}</head>
 <body><div class="wrap">
 <header class="hero card">
@@ -318,7 +331,7 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing
     (docs_dir / "index.html").write_text(
         build_html(date_label, briefing, notice, nav='<span style="display:flex;gap:6px;white-space:nowrap"><a class="pillbtn" href="now.html" style="padding:8px 13px">⚡ 지금 뉴스</a><a class="pillbtn" href="archive/" style="background:var(--chip);color:var(--ink);padding:8px 13px">지난 브리핑</a></span>', app_base="", market_href="market.html"),
         encoding="utf-8")
-    # 속보 칸(1시간마다 따로 갱신됨)도 첫 화면 맨 위에 다시 붙여 줍니다.
+    # 속보 칸(하루에 여러 번 따로 갱신됨)도 첫 화면 맨 위에 다시 붙여 줍니다.
     try:
         from datetime import datetime, timezone
         from .breaking import load_state, patch_index
@@ -326,7 +339,8 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing
     except Exception as e:  # 속보 칸 때문에 아침 브리핑이 실패하면 안 됨
         print(f"   (속보 칸 붙이기 건너뜀: {e})")
     (archive / f"{date_key}.html").write_text(
-        build_html(date_label, briefing, notice, nav='<a class="pillbtn" href="../">오늘 브리핑</a>', app_base="../"),
+        build_html(date_label, briefing, notice, nav='<a class="pillbtn" href="../">오늘 브리핑</a>', app_base="../",
+                   path=f"archive/{date_key}.html", day=date_key),
         encoding="utf-8")
 
     # 2.5) 주식시장 탭 (시세 숫자 + 오늘 AI 증시 분석)
@@ -343,9 +357,12 @@ def save_site(docs_dir: Path, date_key: str, date_label: str, briefing: Briefing
     (archive / "index.html").write_text(
         f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">'
         f'<meta name="viewport" content="width=device-width, initial-scale=1">'
-        f'<title>지난 브리핑</title><style>{CSS}</style>{FONTS}{app_head("../")}</head><body><div class="wrap">'
+        f'<title>지난 브리핑</title>{seo.head_tags("지난 브리핑 · 글로벌 팩트 브리핑", "archive/")}<style>{CSS}</style>{FONTS}{app_head("../")}</head><body><div class="wrap">'
         f'<header class="hero card"><div class="topline"><span class="brand"><b>F</b>팩트브리핑</span>'
         f'<a class="pillbtn" href="../">오늘 브리핑</a></div><h1>지난 브리핑</h1></header>'
         f'<div class="archive card"><ul>{links}</ul></div></div></body></html>',
         encoding="utf-8")
+
+    # 4) 검색엔진용 robots.txt · sitemap.xml
+    seo.write_site_files(docs_dir)
     return docs_dir / "index.html"

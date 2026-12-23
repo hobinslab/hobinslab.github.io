@@ -80,6 +80,7 @@ h2.sec+.item{border-top:none}
 .dtabs::-webkit-scrollbar,.dtrack::-webkit-scrollbar{display:none}
 .dtabs button{flex:none;border:0;font:inherit;font-size:12.5px;font-weight:800;padding:6px 12px;border-radius:999px;background:var(--chip);color:var(--sub);cursor:pointer}
 .dtabs button small{font-size:11px;font-weight:600;margin-left:5px;opacity:.75}
+.dtabs .dgap{flex:none;align-self:center;font-size:11.5px;font-weight:600;color:var(--muted);padding:0 4px}
 .dtabs button.on{background:var(--ink);color:var(--card-solid)}
 .dtrack{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
 .dslide{flex:0 0 88%;scroll-snap-align:start;box-sizing:border-box;border-radius:18px;padding:14px 16px;background:var(--chip)}

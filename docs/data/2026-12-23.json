@@ -689,28 +689,24 @@
           ],
           "links": [
             {
-              "name": "KBS 뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TWmQtaGtrejViYW4zRzRtQWYyVDdHcENzcGo5QjY1alNEYV9NdURhZVQydkJzOFNEX2RDaE42RjNNVHRoejh5aVZnQ1pwTHpyNk9Ed2xsS1p2YWs?oc=5"
-            },
-            {
-              "name": "연합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zZ1RlbWxkcFlSMFhjbFgxQ3p3WXdicE8tVTl0UDNuaEl5b2Y2bDNKSUNnd3lKdjd3UTRkOEJDTUE2bFd4R2NRSUJuV0tKVTBZajRYQnZKU0JERVnSAWBBVV95cUxObGFJdEYydnVPTlhNdVBXLW02Nmw5QXFabWtDZEl1bE42YjRGTmVtcl9LT3JvQjBCYi1HY3VHWXk4VXFpZ2t0N3JtYUl6Q01sMFZfb3FSNmM1WGxrV0VyTHU?oc=5"
-            },
-            {
-              "name": "매일경제",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHUGdZbE9KTDhWaDlSOHF4RTBmbXRxZ0o5R3JZUmhsQ0pTcnhoRGRjcnhzNmxFRkdZVUlSaDZLN2lsc0tGT2ZqTkhtZmpzb2xpYUE?oc=5"
-            },
-            {
-              "name": "뉴스핌",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyRUN6SEYxSDdNd3pLRC1ORVp2ak1pNExtT01pVjJvcGZScTFBV3RjaVc2bFNaWkprS3lUWkowckVmcnp4YXZiaWVjTVIzWW1mb1RLN2pvWldkZw?oc=5"
-            },
-            {
-              "name": "경향신문",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1M1pFeVBxY0pybV9YaHBLdUNwMVZkSGhwMjMtT211eUVaWXAxY0J5SXBRVWVLQnFuR1lOd0JmWUlLcUVWdXVkdS1veEpCNVhqdXNOZWV4TjE0d9IBX0FVX3lxTE5EN3RoMWRZWmZfWWJGa2lKaDZONEJfN25RX3FnZ2ZsaUtGSVRBQXhSQmxieXJGM1JBbktzWVRBOWYycTVTaGxzMXBwRHhRQnFibUowaWZYbGlWdWpVRkcw?oc=5"
-            },
-            {
               "name": "NHKニュース",
               "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zd0hqSjFuSXMybjRkdUhqN0ZZdHpjZnhMampCTGs1d0kyYko1dTU1ZHZEV1RKTkNKeTBGNjhpYURXM0NWa1duWjR3QjlfLWdMbTRsYWZKV3J0Z1o5WWZz?oc=5"
+            },
+            {
+              "name": "Yahoo!ニュース",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ock5lZHYyWV9qNV9sTEFNZ091d3hlZERHbUhHcDBkTjBLdk1nRXFiVmpldENselNTTFVGUWZabFdkWjllSzFORTM0aTVoZFRUNGFKVmppLXZqd3cyekpGcDF0T2p4VVpXbFM2VXgwU05vSUF1bzhqMlozUDhtQW8?oc=5"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NcThGQ3NsRGhPX2o4eGxPY2dzZUxMVVh1VFpVY1E4dlR0Y3VSa0hPSjNOOG5NcjNBdUdpeGFSNDlIbnF3Q3RzeGxHMFdjM2g5OVJ6WFNPYjlLYmRlbU9iSWdXNk8zZk5Ma09xODhEUGdMN0FOVDlra2oyLTkwUQ?oc=5"
+            },
+            {
+              "name": "株探",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oUURxcVhjb0oxUzhraDRPSGtDYzdJT1lRazJUNjJoTjFPcXhmc0o1bVo2a29yTzFlaHNmSURMNU1UN2VHZlVSRTZuTEJ0ZnctLS0xLVFkTzVoaFd1WFJZLQ?oc=5"
+            },
+            {
+              "name": "ニューズウィーク日本版",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Fa2ctcUNUTWdrc3BJdFBhQ3d2aUpRZkE1OS1xOFZFRXB0d1RmcmdRTGtvc3FnZzgtcWNja1E3VnVuX1NmaFh5MHhGUEdqSmNMYWw1UU1vVDBSdw?oc=5"
             }
           ],
           "tag": "",

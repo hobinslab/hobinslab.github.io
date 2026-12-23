@@ -1,4 +1,4 @@
-"""속보 감지: 아침 브리핑과 따로, 1시간마다 '큰 사건'이 터졌는지 확인합니다.
+"""속보 감지: 아침 브리핑과 따로, 하루에 여러 번 '큰 사건'이 터졌는지 확인합니다.
 
 규칙 (돈 안 드는 단순 계산, AI 안 씀)
 - 여러 나라의 Google News 첫 화면(영어판들)에 '같은 사건'이 한꺼번에 올라오면 큰 사건으로 봅니다.
@@ -344,12 +344,21 @@ def summarize_pending(state: dict, cfg: dict, now: datetime, log=print) -> None:
 # 화면 (사이트 맨 위 '속보' 칸 + 'AI 사용 기록' 줄)
 # ---------------------------------------------------------------------------
 
+STALE_HOURS = 6   # 마지막 확인이 이보다 오래되면 '오래된 확인'이라고 표시 (GitHub 예약은 보통 3~6시간 간격으로 돎)
+STALE_JS = """<script>(function(){var e=document.getElementById("bkchk");if(!e)return;
+var h=(Date.now()-Date.parse(e.getAttribute("data-at")))/36e5;
+if(h>=%d){var b=document.createElement("b");b.style.color="#b4570b";b.textContent=" · ⚠️ 오래된 확인 ("+Math.floor(h)+"시간 전)";e.appendChild(b)}})();</script>""" % STALE_HOURS
+
+
 def section_html(state: dict, now: datetime, show_hours: int = 24) -> str:
     since = (now - timedelta(hours=show_hours)).astimezone(KST).isoformat()[:16]
     items = sorted((it for it in state.get("items", []) if it["detected_at"] >= since),
                    key=lambda x: x["detected_at"], reverse=True)
     last = state.get("last_checked", "")
-    checked = f"마지막 확인 {datetime.fromisoformat(last).strftime('%H:%M')} · 1시간마다 확인" if last else "1시간마다 확인"
+    # 페이지는 미리 만들어 둔 파일이라, 얼마나 지났는지는 보는 사람 화면에서 계산 (STALE_JS)
+    hm = (f'<span id="bkchk" data-at="{escape(last, quote=True)}">{datetime.fromisoformat(last).strftime("%m/%d %H:%M")}</span>'
+          if last else "")
+    checked = f"마지막 확인 {hm}" if last else "곧 확인"
     failed = bool(state.get("check_failed_at"))   # 가장 최근 확인 때 뉴스를 못 읽었음
     if failed:
         checked = "방금 확인 실패 · " + checked
@@ -365,9 +374,9 @@ def section_html(state: dict, now: datetime, show_hours: int = 24) -> str:
     #     return (f'{style}<section id="breaking" class="breaking calm card"><h2 class="sec">속보 <small>{checked}</small></h2>'
     #             f'<p class="bknone"><span class="bkdot"></span> 지금은 큰 속보 없음. 큰일이 터지면 여기에 바로 떠요.</p></section>')
     if not items:  # 속보 없을 때: 로고 + 한 줄만
-        hm = f" · 마지막 확인 {datetime.fromisoformat(last).strftime('%H:%M')}" if last else ""
+        hm = f" · 마지막 확인 {hm}" if last else ""
         return (f'{style}<section id="breaking" class="breaking calm card"><div class="bkcalm">'
-                f'<span class="brand"><b>F</b></span><span>{"속보 확인 실패 · 다음에 다시 확인" if failed else "특이 속보 없음"}{hm}</span></div></section>')
+                f'<span class="brand"><b>F</b></span><span>{"속보 확인 실패 · 다음에 다시 확인" if failed else "특이 속보 없음"}{hm}</span></div></section>{STALE_JS}')
     rows = []
     for it in items:
         t = datetime.fromisoformat(it["detected_at"]).strftime("%m/%d %H:%M")
@@ -387,7 +396,7 @@ def section_html(state: dict, now: datetime, show_hours: int = 24) -> str:
                     f'{it["outlets"]}개 언론 {by}</div><h3>{escape(head)}</h3>{body}'
                     f'<div class="src"><span>{links}</span></div></article>')
     return (f'{style}<section id="breaking" class="breaking card"><h2 class="sec">속보 <small>최근 {show_hours}시간 · {checked}</small></h2>'
-            f'{"".join(rows)}</section>')
+            f'{"".join(rows)}</section>{STALE_JS}')
 
 
 def usage_row_html(state: dict, now: datetime) -> str:

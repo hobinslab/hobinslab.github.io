@@ -82,6 +82,7 @@ h2.sec+.item{border-top:none}
 .dtabs::-webkit-scrollbar,.dtrack::-webkit-scrollbar{display:none}
 .dtabs button{flex:none;border:0;font:inherit;font-size:12.5px;font-weight:800;padding:6px 12px;border-radius:999px;background:var(--chip);color:var(--sub);cursor:pointer}
 .dtabs button small{font-size:11px;font-weight:600;margin-left:5px;opacity:.75}
+.dtabs .dgap{flex:none;align-self:center;font-size:11.5px;font-weight:600;color:var(--muted);padding:0 4px}
 .dtabs button.on{background:var(--ink);color:var(--card-solid)}
 .dtrack{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
 .dslide{flex:0 0 88%;scroll-snap-align:start;box-sizing:border-box;border-radius:18px;padding:14px 16px;background:var(--chip)}
@@ -129,7 +130,7 @@ footer{padding:8px 8px 0;font-size:12px;color:var(--muted);line-height:1.7}
 .setup .pillbtn{border:0;cursor:pointer;font:inherit;font-size:13px;font-weight:600}
 .small{font-size:12px;color:var(--muted)}
 .small a{color:var(--muted)}
-</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#dfe8ff"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="팩트브리핑"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");</script></head>
+</style><meta name="description" content="최근 몇 시간 세계 뉴스를 그때그때 모아 정리합니다."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="지금 뉴스 · 글로벌 팩트 브리핑"><meta name="twitter:description" content="최근 몇 시간 세계 뉴스를 그때그때 모아 정리합니다."><meta name="twitter:image" content="https://hobinslab.github.io/og-image.png"><meta property="og:type" content="website"><meta property="og:site_name" content="팩트브리핑"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="지금 뉴스 · 글로벌 팩트 브리핑"><meta property="og:description" content="최근 몇 시간 세계 뉴스를 그때그때 모아 정리합니다."><meta property="og:url" content="https://hobinslab.github.io/now.html"><meta property="og:image" content="https://hobinslab.github.io/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><link rel="canonical" href="https://hobinslab.github.io/now.html"><link rel="icon" href="https://hobinslab.github.io/favicon.ico" sizes="any"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "지금 뉴스 · 글로벌 팩트 브리핑", "description": "최근 몇 시간 세계 뉴스를 그때그때 모아 정리합니다.", "url": "https://hobinslab.github.io/now.html", "image": "https://hobinslab.github.io/og-image.png", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "팩트브리핑", "url": "https://hobinslab.github.io/", "logo": "https://hobinslab.github.io/icon-512.png"}, "isPartOf": {"@type": "WebSite", "name": "팩트브리핑", "url": "https://hobinslab.github.io/"}}</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#dfe8ff"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="팩트브리핑"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");</script></head>
 <body><div class="wrap">
 <header class="hero card">
 <div class="topline"><span class="brand"><b>F</b>팩트브리핑</span><a class="pillbtn" href="./">오늘 브리핑</a></div>
@@ -164,7 +165,7 @@ footer{padding:8px 8px 0;font-size:12px;color:var(--muted);line-height:1.7}
 </div>
 <script>
 (function(){
-var REPO="hobinslab/hobinslab.github.io", WF="now.yml", KEY="now_gh_token", PEND="now_pending_at";
+var REPO="hobinslab/hobinslab.github.io", WF="now.yml", KEY="now_gh_token", PEND="now_pending_at", COOL=2*60000;
 var $=function(id){return document.getElementById(id)};
 var lastGen=0, timer=null;
 $("patlink").href="https://github.com/settings/personal-access-tokens/new?name="+encodeURIComponent("news-now-button")+
@@ -194,13 +195,15 @@ function status(h){$("status").innerHTML=h}
 function setBusy(b){$("run").disabled=b;$("run").textContent=b?"⏳ 모으고 요약하는 중…":"⚡ 지금 최신 뉴스 요약하기"}
 function wait(since){
   setBusy(true); clearInterval(timer);
+  var next=0;
   var tick=function(){
     var s=Math.round((Date.now()-since)/1000);
     status("<b>새 뉴스를 모으고 요약하는 중이에요</b> ("+Math.floor(s/60)+"분 "+(s%60)+"초). 보통 1~3분 걸려요. 이 화면을 닫아도 계속 진행돼요.");
-    if(s%15===0) load().then(function(d){
-      if(d&&Date.parse(d.generated_at)>=since-5000){clearInterval(timer);localStorage.removeItem(PEND);setBusy(false);
+    if(s>=next){next=s+15; load().then(function(d){
+      // 방금 전에 만든 게 있으면 서버가 새로 안 만들고 넘어가므로, 그 결과도 '끝남'으로 봄 (안 그러면 10분을 헛기다림)
+      if(d&&Date.parse(d.generated_at)>=since-COOL){clearInterval(timer);localStorage.removeItem(PEND);setBusy(false);
         status("✅ <b>방금 새로 정리했어요.</b> 아래로 내려 보세요.");}
-    });
+    });}
     if(s>600){clearInterval(timer);localStorage.removeItem(PEND);setBusy(false);
       status('⚠️ 10분이 지나도 안 끝났어요. <a href="https://github.com/'+REPO+'/actions/workflows/'+WF+'" target="_blank" rel="noopener">진행 상황 보기</a>');}
   };
@@ -210,6 +213,14 @@ function run(){
   var tok=localStorage.getItem(KEY);
   if(!tok){$("setup").style.display="block";status("버튼을 쓰려면 처음 한 번만 아래 열쇠를 넣어 주세요.");return}
   setBusy(true); status("실행 요청 보내는 중…");
+  load().then(function(d){
+    var gen=d?Date.parse(d.generated_at):0;
+    if(gen&&Date.now()-gen<COOL){setBusy(false);
+      status("✅ <b>"+(ago(gen)==="방금"?"방금":ago(gen)+"에")+" 정리한 최신 뉴스예요.</b> 정리한 지 2분이 지나면 다시 누를 수 있어요.");return}
+    request(tok);
+  });
+}
+function request(tok){
   var since=Date.now();
   fetch("https://api.github.com/repos/"+REPO+"/actions/workflows/"+WF+"/dispatches",{method:"POST",
     headers:{"Authorization":"Bearer "+tok,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"},

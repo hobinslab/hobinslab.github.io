@@ -5,6 +5,7 @@ from __future__ import annotations
 from html import escape
 
 from . import market as mk
+from . import seo
 from .models import Briefing
 from .render import _byline, _market_html, app_head
 from .styles import CSS, FONTS
@@ -88,6 +89,8 @@ def build_market_page(date_label: str, briefing: Briefing, snap: dict | None) ->
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>주식시장 · 글로벌 팩트 브리핑</title>
+{seo.head_tags("주식시장 한눈에 · 글로벌 팩트 브리핑", "market.html",
+               "지수·환율·금리·업종 흐름과 오늘 뉴스가 증시에 줄 영향을 매일 아침 정리합니다.")}
 <style>{CSS}</style>{FONTS}{app_head("")}</head>
 <body><div class="wrap">
 <header class="hero card">
