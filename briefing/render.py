@@ -20,6 +20,7 @@ from pathlib import Path
 
 from . import market as mk
 from . import tracking
+from .hangul import outlet
 from .models import Briefing, SummaryItem
 from .ads import ad_card_html, ad_note_html
 from .styles import CSS, DAYS_JS, FONTS, SPY  # noqa: F401  (now.py 등 예전 import 경로 유지)
@@ -27,7 +28,7 @@ from .styles import CSS, DAYS_JS, FONTS, SPY  # noqa: F401  (now.py 등 예전 i
 def _links_html(item, limit: int = 4) -> str:
     links = [l for l in item.links if l["url"].startswith(("http://", "https://"))]
     shown = " ".join(
-        f'<a href="{escape(l["url"], quote=True)}" target="_blank" rel="noopener">{escape(l["name"])}</a>'
+        f'<a href="{escape(l["url"], quote=True)}" target="_blank" rel="noopener">{escape(outlet(l["name"]))}</a>'
         for l in links[:limit])
     more = f' 외 {len(links) - limit}곳' if len(links) > limit else ""
     return shown + more
@@ -263,7 +264,7 @@ def build_text(date_label: str, briefing: Briefing) -> str:
             for p in it.points or ([it.summary] if it.summary else []):
                 out.append(f"  · {p}")
             for l in it.links[:3]:
-                out.append(f"  · {l['name']}: {l['url']}")
+                out.append(f"  · {outlet(l['name'])}: {l['url']}")
             out.append("")
     if briefing.market_overview:
         out += ["📈 오늘 뉴스가 증시에 줄 영향", briefing.market_overview]

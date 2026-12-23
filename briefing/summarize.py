@@ -23,6 +23,7 @@ from __future__ import annotations
 import json
 
 from .collect import Article
+from .hangul import clean, to_hangul
 from .llm import api_key_present, call_claude, call_gemini  # noqa: F401  (예전 import 경로 유지)
 from .models import Briefing, MarketItem, SummaryItem, Usage  # noqa: F401
 from .prompts import SYSTEM_PROMPT, output_schema, strict_schema  # noqa: F401
@@ -120,7 +121,7 @@ def split_mixed_issues(data: dict, numbered: list[Article], log=print) -> dict:
 
 
 def parse_result(data: dict, sections: list[dict], numbered: list[Article]) -> Briefing:
-    data = split_mixed_issues(data, numbered)
+    data = clean(split_mixed_issues(data, numbered))   # 남은 한자를 한글로
     top3 = []
     for t in data.get("top3", [])[:3]:
         links, _ = links_for(t.get("source_ids"), numbered, 3)
@@ -168,7 +169,7 @@ def headlines_only(sections: list[dict], per_section: int) -> Briefing:
     out = []
     for sec in sections:
         items = [
-            SummaryItem(headline=a.title, summary=a.snippet,
+            SummaryItem(headline=to_hangul(a.title), summary=to_hangul(a.snippet),
                         links=[{"name": s.name, "url": s.url} for s in a.sources][:6], tag=a.tag,
                         published=kst_iso(a.published))
             for a in sec["articles"][:per_section]

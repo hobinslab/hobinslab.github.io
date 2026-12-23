@@ -1,9 +1,10 @@
 """사이트 디자인 (색·글꼴·카드 모양). 모든 화면이 같이 씁니다."""
 
+# --up / --down: 한국 증권 앱처럼 상승 = 빨강, 하락 = 파랑
 CSS = """
 html{color-scheme:light}
 :root{--ink:#111214;--sub:#4b4f58;--muted:#8b909a;--line:rgba(17,18,20,.07);--card:rgba(255,255,255,.62);
-      --card-solid:#fff;--chip:rgba(255,255,255,.7);--up:#0e8a55;--upbg:#dcf3e6;--down:#d1352b;--downbg:#fde3e0;
+      --card-solid:#fff;--chip:rgba(255,255,255,.7);--up:#d1352b;--upbg:#fde3e0;--down:#1f5fd0;--downbg:#dfeafd;
       --mixbg:#eef0f4;--bg1:#cfe0ff;--bg2:#fff1b8;--bg3:#e6ecff;--shadow:0 10px 30px rgba(40,60,110,.08)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
