@@ -31,6 +31,7 @@ import feedparser
 
 from .collect import USER_AGENT, clean_text, entry_time, normalize_url, parse_google_cluster, split_google_title
 from .gemini_opts import thinking_options
+from .hangul import outlet, to_hangul
 
 KST = ZoneInfo("Asia/Seoul")
 MAX_SEEN = 1500       # 기억해 둘 사건 수 (이미 띄운 속보는 이 숫자와 상관없이 48시간 보관)
@@ -256,6 +257,7 @@ GEMINI_PROMPT = """당신은 한국 독자를 위한 국제 뉴스 속보 편집
 - 한 속보에는 하나의 사건만 씁니다. 제목들 중 다른 사건을 다룬 것이 섞여 있으면 가장 많은 제목이 다룬 사건만 정리하고 나머지는 무시하세요.
 - 사건을 이해하는 데 꼭 필요하지 않은 학력·가족·나이·외모 같은 개인 정보를 인물 수식어로 붙이지 마세요.
 - 주어진 제목들에 있는 사실만 쓰고, 지어내지 마세요. 확실하지 않으면 "~라고 보도됐다"처럼 씁니다. 외국어는 자연스러운 한국어로 번역합니다.
+- 한자와 일본 글자는 쓰지 말고 한글로만 씁니다(미국, 북한, 여당처럼 풀어 쓰기).
 반드시 {"items": [{"id": "...", "title_ko": "...", "points": ["..."]}]} 형식의 JSON 하나만 출력하세요."""
 
 SCHEMA = {
@@ -327,9 +329,9 @@ def summarize_pending(state: dict, cfg: dict, now: datetime, log=print) -> None:
             done = 0
             for it in pending:
                 d = by_id.get(it["id"])
-                pts = [p.strip() for p in (d or {}).get("points", []) if isinstance(p, str) and p.strip()][:4]
+                pts = [to_hangul(p.strip()) for p in (d or {}).get("points", []) if isinstance(p, str) and p.strip()][:4]
                 if pts:
-                    it.update(points=pts, title_ko=(d.get("title_ko") or "").strip(), model=model)
+                    it.update(points=pts, title_ko=to_hangul((d.get("title_ko") or "").strip()), model=model)
                     done += 1
             state["usage"].append({"at": now.astimezone(KST).isoformat(timespec="minutes"), "model": model,
                                    "in": tin, "out": tout, "items": done})
@@ -371,14 +373,14 @@ def section_html(state: dict, now: datetime, show_hours: int = 24) -> str:
         t = datetime.fromisoformat(it["detected_at"]).strftime("%m/%d %H:%M")
         pub = it.get("published_at")
         when = f'{datetime.fromisoformat(pub).strftime("%m/%d %H:%M")} 첫 보도 · ' if pub else ""
-        head = it["title_ko"] or it["title"]
+        head = to_hangul(it["title_ko"] or it["title"])
         if it["points"]:
             body = "<ul>" + "".join(f"<li>{escape(p)}</li>" for p in it["points"]) + "</ul>"
             by = f'<span class="bkby">Gemini 요약</span>'
         else:
-            body = f'<p class="lead">원문 제목: {escape(it["title"])}</p>' if it["title_ko"] else ""
+            body = f'<p class="lead">원문 제목: {escape(to_hangul(it["title"]))}</p>' if it["title_ko"] else ""
             by = '<span class="bkby">요약 준비 중</span>'
-        links = " ".join(f'<a href="{escape(l["url"], quote=True)}" target="_blank" rel="noopener">{escape(l["name"])}</a>'
+        links = " ".join(f'<a href="{escape(l["url"], quote=True)}" target="_blank" rel="noopener">{escape(outlet(l["name"]))}</a>'
                          for l in it["links"][:5] if l["url"].startswith("http"))
         scope = f'{it["editions"]}개 나라판 · ' if it.get("kind") == "global" else ""
         rows.append(f'<article class="item"><div class="bkmeta"><span class="bkdot"></span>{when}{t} 감지 · {scope}'
