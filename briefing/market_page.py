@@ -66,7 +66,7 @@ def build_market_page(date_label: str, briefing: Briefing, snap: dict | None) ->
         if idx and idx["items"]:
             n_up = sum(1 for x in idx["items"] if (x.get("d1") or 0) > 0.05)
             n_dn = sum(1 for x in idx["items"] if (x.get("d1") or 0) < -0.05)
-            n_fl = len(idx["items"]) - n_up - n_dn
+            n_fl = sum(1 for x in idx["items"] if x.get("d1") is not None) - n_up - n_dn   # 등락률을 모르는 지수는 안 셈
             mood = "오르는 쪽" if n_up > n_dn else "내리는 쪽" if n_dn > n_up else "엇갈림"
             flow = f'<p class="flow">📈 {escape(briefing.market_flow)}</p>' if briefing.market_flow else ""
             cards.append(f'<section id="flow" class="market card"><h2 class="sec">시장 전체 흐름 <small>{mood}</small></h2>'

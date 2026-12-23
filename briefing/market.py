@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-URL = "https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=3mo&interval=1d"
+URL = "https://query1.finance.yahoo.com/v8/finance/chart/{sym}?{query}"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; news-briefing/1.0)"}
 
 
@@ -24,28 +24,70 @@ def _pct(a: float, b: float) -> float | None:
     return round((a / b - 1) * 100, 2) if a and b else None
 
 
-def fetch_one(sym: str, timeout: int = 15) -> dict | None:
-    url = URL.format(sym=urllib.parse.quote(sym, safe=""))
+def _chart(sym: str, query: str, timeout: int) -> dict | None:
+    url = URL.format(sym=urllib.parse.quote(sym, safe=""), query=query)
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         data = json.loads(r.read().decode("utf-8"))
     res = (data.get("chart") or {}).get("result") or []
+    return res[0] if res else None
+
+
+def _day(ts: int, offset: int):
+    """그 시장 현지 날짜."""
+    return datetime.fromtimestamp(ts + offset, timezone.utc).date()
+
+
+def _missing_prev_close(sym: str, known: list[float], timeout: int) -> float | None:
+    """직전 거래일 종가가 비어 있을 때(야후가 하루쯤 늦게 채움) 하루짜리 차트에 적힌 '전일 종가'로 대신합니다.
+    가끔 더 오래된 날의 종가가 적혀 있어서, 이미 아는 종가와 같으면 믿지 않습니다 (등락률 '-' 표시)."""
+    try:
+        v = ((_chart(sym, "range=1d&interval=1d", timeout) or {}).get("meta") or {}).get("chartPreviousClose")
+    except Exception:
+        return None
+    if not v or any(abs(v - c) <= abs(c) * 1e-6 for c in known):
+        return None
+    return v
+
+
+def fetch_one(sym: str, timeout: int = 15) -> dict | None:
+    res = _chart(sym, "range=3mo&interval=1d", timeout)
     if not res:
         return None
-    res = res[0]
-    closes = [c for c in ((res.get("indicators") or {}).get("quote") or [{}])[0].get("close") or [] if c]
-    if len(closes) < 2:
-        return None
     meta = res.get("meta") or {}
-    last = meta.get("regularMarketPrice") or closes[-1]
-    prev = closes[-2] if abs(closes[-1] - last) < 1e-9 else closes[-1]
+    offset = meta.get("gmtoffset") or 0
+    closes = ((res.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+    bars = [(_day(ts, offset), c or None) for ts, c in zip(res.get("timestamp") or [], closes)]
+    if not bars:
+        return None
     t = meta.get("regularMarketTime")
+    last = meta.get("regularMarketPrice")
+    if not last:  # 현재가가 없으면 마지막 종가를 현재가로
+        while bars and not bars[-1][1]:
+            bars.pop()
+        if not bars:
+            return None
+        last, t = bars[-1][1], None
+    # 맨 끝 칸이 현재가와 같은 날이면 '오늘' 칸이라 비교 대상에서 뺍니다.
+    # (값이 같은지로 판단하면 소수점 오차 때문에 오늘을 오늘과 비교해 0.00% 가 나옴)
+    if t is None or bars[-1][0] >= _day(t, offset):
+        bars.pop()
+    past = [c for _, c in bars]   # 지난 거래일 종가들. 빠진 날은 None 으로 자리를 남겨 날짜가 밀리지 않게 함
+    known = [c for c in past if c]
+    if not known:
+        return None
+    if past[-1] is None:
+        past[-1] = _missing_prev_close(sym, known, timeout)
+
+    def change(days: int) -> float | None:
+        return _pct(last, past[-days]) if len(past) >= days else None
+
     return {
         "price": round(last, 4),
-        "d1": _pct(last, prev),                                   # 하루 등락률 %
-        "d5": _pct(last, closes[-6]) if len(closes) >= 6 else None,   # 1주(5거래일)
-        "m1": _pct(last, closes[-22]) if len(closes) >= 22 else None,  # 1달(21거래일)
-        "spark": [round(c, 4) for c in closes[-22:]],             # 작은 선 그래프용
+        "d1": change(1),       # 하루 등락률 % (직전 거래일 종가를 모르면 None)
+        "d5": change(5),       # 1주(5거래일)
+        "m1": change(21),      # 1달(21거래일)
+        "spark": [round(c, 4) for c in [c for c in past if c][-21:] + [last]],   # 작은 선 그래프용
         "at": datetime.fromtimestamp(t, timezone.utc).astimezone(ZoneInfo("Asia/Seoul")).isoformat(timespec="minutes") if t else "",
     }
 
