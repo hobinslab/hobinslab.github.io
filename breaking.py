@@ -1,4 +1,4 @@
-"""속보 감지 실행 파일 (1시간마다 GitHub Actions 가 실행)
+"""속보 감지 실행 파일 (하루에 여러 번 GitHub Actions 가 실행)
 
   python breaking.py                # 헤드라인 확인 → 속보 판정 → (Gemini 로만) 요약 → 사이트 맨 위 갱신
   python breaking.py --render-only  # 저장된 속보로 사이트 첫 화면만 다시 그리기

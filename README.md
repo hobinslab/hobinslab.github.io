@@ -155,9 +155,9 @@ world-news-briefing/
 
 ---
 
-## 속보 감지 (1시간마다, 아침 브리핑과 별개)
+## 속보 감지 (하루에 여러 번, 아침 브리핑과 별개)
 
-- `.github/workflows/breaking.yml` 이 매시 17분에 `python breaking.py` 를 실행합니다 (한국 07시대는 아침 브리핑 때문에 쉼).
+- `.github/workflows/breaking.yml` 이 `python breaking.py` 를 실행합니다. 매시 17분·47분으로 예약해 두지만 GitHub 이 자주 건너뛰어서 실제로는 몇 시간에 한 번 돕니다 (한국 07시대는 아침 브리핑 때문에 쉼).
 - **판정은 AI 없이** 숫자만 셉니다: 8개 영어권 나라의 Google News 첫 화면 중 7곳 이상 + 언론사 12곳 이상에 같은 사건이 새로 뜨거나,
   한국 언론 30곳 이상이 같은 사건에 [속보]를 달면 속보로 봅니다. 하루 최대 5개. 기준은 `config.yaml` 의 `breaking:` 에서 바꿉니다.
 - **요약은 Gemini 무료 API만** 씁니다. Claude 는 절대 쓰지 않습니다 (코드에 Claude 부분이 없고, 워크플로에 Claude 키도 안 넘김).

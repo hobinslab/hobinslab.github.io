@@ -36,7 +36,8 @@ def build_prompt(sections: list[dict], llm_cfg: dict, extra: str = "") -> tuple[
     """모든 섹션의 기사에 전체 일련번호 [1], [2]... 를 붙여 하나의 입력으로 만듭니다."""
     numbered: list[Article] = []
     lines = [
-        f"아래는 오늘 수집한 기사 목록입니다. 섹션마다 중요한 이슈를 최대 {llm_cfg['max_issues_per_section']}개까지 골라 정리하세요.",
+        f"아래는 오늘 수집한 기사 목록입니다. 섹션마다 중요한 이슈를 최대 {llm_cfg['max_issues_per_section']}개까지 "
+        f"(section_id 가 people 인 섹션만 최대 {llm_cfg.get('max_issues_people', 10)}개까지) 골라 정리하세요.",
         "섹션 순서와 section_id 는 그대로 유지하세요.",
         "",
     ]
@@ -84,6 +85,37 @@ def links_for(source_ids, numbered: list[Article], max_links: int = 6) -> tuple[
     return links[:max_links], ", ".join(tags)
 
 
+def drop_shared_sources(data: dict, sections: list[dict], numbered: list[Article], log=print) -> dict:
+    """같은 기사가 여러 나라 섹션 카드의 출처로 겹쳐 붙는 것을 막습니다 (AI 호출 없음).
+    겹친 기사는 그 기사가 원래 속한 섹션의 카드(없으면 먼저 나온 카드)에만 남기고 나머지에서는 뺍니다.
+    - 뺐을 때 출처가 하나도 안 남는 카드는 그대로 둡니다 (근거 없는 카드가 되면 안 됨).
+    - 경제인·기업(people)은 나라 섹션과 같은 사건을 사람 중심으로 다시 다루는 칸이라 겹쳐도 됩니다."""
+    home, n = {}, 0
+    for sec in sections:
+        for _ in sec["articles"]:
+            n += 1
+            home[n] = sec["id"]
+
+    def valid(iss) -> list[int]:
+        return [i for i in iss.get("source_ids") or [] if isinstance(i, int) and i in home]
+
+    cards = [(sec.get("section_id"), iss) for sec in data.get("sections") or [] if sec.get("section_id") != "people"
+             for iss in sec.get("issues") or []]
+    owner: dict[str, tuple[bool, str]] = {}   # 기사 주소 → (원래 섹션인지, 맡은 섹션)
+    for sid, iss in cards:
+        for i in valid(iss):
+            url, at_home = numbered[i - 1].sources[0].url, home[i] == sid
+            if url not in owner or (at_home and not owner[url][0]):
+                owner[url] = (at_home, sid)
+    for sid, iss in cards:
+        ids = valid(iss)
+        kept = [i for i in ids if owner[numbered[i - 1].sources[0].url][1] == sid]
+        if kept and len(kept) < len(ids):
+            log(f"   🔗 다른 섹션 카드와 겹친 출처 {len(ids) - len(kept)}건 뺌: {str(iss.get('title', ''))[:40]}")
+            iss["source_ids"] = kept
+    return data
+
+
 def split_mixed_issues(data: dict, numbered: list[Article], log=print) -> dict:
     """서로 관련 없는 기사들이 한 카드에 섞였는지 프로그램으로 점검합니다 (AI 호출 없음, 토큰 0).
     섞였으면 그 카드의 AI 요약은 버리고, 이야기별로 나눠 원문 제목·소개문 카드로 바꿉니다."""
@@ -121,7 +153,8 @@ def split_mixed_issues(data: dict, numbered: list[Article], log=print) -> dict:
 
 
 def parse_result(data: dict, sections: list[dict], numbered: list[Article]) -> Briefing:
-    data = clean(split_mixed_issues(data, numbered))   # 남은 한자를 한글로
+    data = split_mixed_issues(data, numbered)
+    data = clean(drop_shared_sources(data, sections, numbered))   # 남은 한자를 한글로
     top3 = []
     for t in data.get("top3", [])[:3]:
         links, _ = links_for(t.get("source_ids"), numbered, 3)

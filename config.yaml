@@ -48,7 +48,8 @@ llm:
   claude_model: "claude-haiku-5-5"    # claude_api 모드에서 쓸 모델 (가볍고 저렴)
   effort: "low"                 # (클로드 전용) 생각 깊이
   max_tokens: 16000             # 답변 최대 길이 (안전장치)
-  max_issues_per_section: 6     # 섹션당 이슈(묶음) 최대 개수
+  max_issues_per_section: 6     # 나라 섹션당 이슈(묶음) 최대 개수
+  max_issues_people: 10         # 경제인·기업 섹션의 이슈 최대 개수
   fallback_items_per_section: 8 # AI가 실패했을 때 섹션당 보여 줄 제목 수
   # 클로드 비용 계산용 단가 (달러 / 100만 토큰)
   price_input_per_million: 0.10
@@ -130,7 +131,7 @@ now:
                   "gemini-2.5-flash-lite", "gemini-3.6-flash", "gemini-2.5-flash"]
 
 # =====================================================================
-#  속보 감지 (아침 브리핑과 별개로 1시간마다 실행, .github/workflows/breaking.yml)
+#  속보 감지 (아침 브리핑과 별개로 하루에 여러 번 실행, .github/workflows/breaking.yml)
 #  - 판정은 AI 없이 '여러 곳에서 동시에 보도됐는지' 숫자만 셉니다 (무료).
 #  - 요약은 Gemini 무료 API만 씁니다. Claude 는 절대 안 씀. 실패하면 제목+링크만.
 #  - 속보가 너무 많이 뜨면 min_editions / min_outlets 숫자를 올리세요. 너무 안 뜨면 내리세요.
