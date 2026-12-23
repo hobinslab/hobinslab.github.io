@@ -13,6 +13,7 @@ import html
 import re
 import socket
 import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
@@ -248,21 +249,32 @@ def fetch_article_summary(url: str, max_chars: int) -> str:
 
 
 def enrich(articles: list[Article], settings: dict) -> int:
-    if not settings.get("fetch_article_summary"):
+    if not settings.get("fetch_article_summary") or not articles:
         return 0
+    max_chars = settings.get("article_summary_max_chars", 400)
+    with ThreadPoolExecutor(max_workers=16) as ex:   # 기사 페이지를 동시에 여러 개 읽어서 빨리 끝냄
+        descs = list(ex.map(lambda a: fetch_article_summary(a.sources[0].url, max_chars), articles))
     n = 0
-    for a in articles:
-        desc = fetch_article_summary(a.sources[0].url, settings.get("article_summary_max_chars", 400))
+    for a, desc in zip(articles, descs):
         if desc and desc not in a.snippet and len(desc) > 40:
-            a.snippet = clean_text(f"{desc} {a.snippet}".strip(), settings.get("article_summary_max_chars", 400) + 200)
+            a.snippet = clean_text(f"{desc} {a.snippet}".strip(), max_chars + 200)
             n += 1
     return n
 
 
+def fetch_feeds(feeds: list[dict], settings: dict, now: datetime, log=print) -> list[list[Article]]:
+    """피드 여러 개를 동시에 읽습니다. 결과 순서는 feeds 순서 그대로.
+    (구글이 막지 않도록 한 번에 5개까지만)"""
+    if not feeds:
+        return []
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        return list(ex.map(lambda f: fetch_feed(f, settings, now, log), feeds))
+
+
 def collect_section(feeds: list[dict], settings: dict, now: datetime, log=print) -> list[Article]:
     all_articles: list[Article] = []
-    for feed in feeds:
-        all_articles.extend(fetch_feed(feed, settings, now, log))
+    for arts in fetch_feeds(feeds, settings, now, log):
+        all_articles.extend(arts)
     unique = deduplicate(all_articles, settings["title_similarity"])
     picked = rank_and_cut(unique, settings["max_items_per_section"], settings.get("max_per_outlet", 99))
     n = enrich(picked, settings)
@@ -279,9 +291,10 @@ def google_news_search_url(query: str) -> str:
 def collect_people_companies(cfg: dict, settings: dict, now: datetime, log=print) -> list[Article]:
     per_entity = dict(settings, max_items_per_feed=cfg.get("max_items_per_entity", 4))
     all_articles: list[Article] = []
-    for ent in cfg["entities"]:
-        feed = {"name": f"Google News: {ent['name']}", "url": ent.get("url") or google_news_search_url(ent["query"])}
-        for art in fetch_feed(feed, per_entity, now, log):
+    feeds = [{"name": f"Google News: {ent['name']}", "url": ent.get("url") or google_news_search_url(ent["query"])}
+             for ent in cfg["entities"]]
+    for ent, arts in zip(cfg["entities"], fetch_feeds(feeds, per_entity, now, log)):
+        for art in arts:
             art.tag = ent["name"]
             all_articles.append(art)
     unique = deduplicate(all_articles, settings["title_similarity"])

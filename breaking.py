@@ -24,4 +24,5 @@ if __name__ == "__main__":
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
     bcfg = dict(cfg["breaking"])
     bcfg.setdefault("gemini_models", cfg["llm"]["gemini_models"])
+    bcfg.setdefault("gemini_thinking", cfg["llm"].get("gemini_thinking", "low"))
     run(ROOT, bcfg, render_only="--render-only" in sys.argv)

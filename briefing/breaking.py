@@ -30,8 +30,11 @@ from zoneinfo import ZoneInfo
 import feedparser
 
 from .collect import USER_AGENT, clean_text, entry_time, normalize_url, parse_google_cluster, split_google_title
+from .gemini_opts import thinking_options
 
 KST = ZoneInfo("Asia/Seoul")
+MAX_SEEN = 1500       # 기억해 둘 사건 수 (이미 띄운 속보는 이 숫자와 상관없이 48시간 보관)
+MAX_SEEN_URLS = 200   # 사건 하나당 기억해 둘 기사 주소 수
 MARK = ("<!--BREAKING-->", "<!--/BREAKING-->")
 USAGE_MARK = ("<!--BKUSAGE-->", "<!--/BKUSAGE-->")
 
@@ -52,6 +55,11 @@ def _words(title: str) -> set[str]:
 def _bigrams(title: str) -> set[str]:
     t = re.sub(r"\[[^\]]*\]|[^\w]", "", title)
     return {t[i:i + 2] for i in range(len(t) - 1)}
+
+
+def _url_key(url: str) -> str:
+    """기사 주소를 짧은 지문으로 바꿉니다. (Google News 주소는 300자가 넘어서 그대로 두면 파일이 1MB가 됨)"""
+    return hashlib.sha1(normalize_url(url).encode()).hexdigest()[:12]
 
 
 def _jaccard(a: set, b: set) -> float:
@@ -149,7 +157,7 @@ def summarize_group(group: list[dict], kind: str, sim) -> dict:
         "oldest": min(it["published"] for it in group),
         "links": links[:8],
         "titles": titles[:12],
-        "urls": sorted({normalize_url(l["url"]) for l in links} | {normalize_url(it["url"]) for it in group}),
+        "urls": sorted({_url_key(l["url"]) for l in links} | {_url_key(it["url"]) for it in group}),
         "words": sorted(words),
     }
 
@@ -166,6 +174,8 @@ def load_state(path: Path) -> dict:
     d.setdefault("seen", [])
     d.setdefault("items", [])
     d.setdefault("usage", [])
+    for s in d["seen"]:  # 예전 파일에 통째로 저장된 긴 주소는 지문으로 바꿈
+        s["urls"] = [_url_key(u) if u.startswith("http") else u for u in s.get("urls", [])]
     return d
 
 
@@ -183,9 +193,12 @@ def detect(state: dict, groups: list[dict], cfg: dict, now: datetime, log=print)
     flagged_today = sum(1 for it in state["items"] if it["detected_at"][:10] == today)
     for story in sorted(groups, key=lambda s: (len(s["editions"]), s["outlets"]), reverse=True):
         rule = cfg["rules"][story["kind"]]
-        old = next((s for s in state["seen"] if s.get("kind") == story["kind"] and _same_story(story, s)), None)
+        matches = [s for s in state["seen"] if s.get("kind") == story["kind"] and _same_story(story, s)]
+        # 비슷한 사건이 여러 개면 '이미 띄운 것'을 먼저 봄 (같은 속보가 또 뜨지 않게)
+        old = next((s for s in matches if s["flagged"]), matches[0] if matches else None)
         if old:
-            old["urls"] = sorted(set(old["urls"]) | set(story["urls"]))[-80:]
+            known = set(old["urls"])
+            old["urls"] = (old["urls"] + [u for u in story["urls"] if u not in known])[-MAX_SEEN_URLS:]
             old["last_seen"] = now.isoformat()
         else:
             first = (now - timedelta(days=1)) if bootstrap else now
@@ -220,7 +233,9 @@ def detect(state: dict, groups: list[dict], cfg: dict, now: datetime, log=print)
             "title_ko": "", "points": [], "model": "", "tries": 0,
         })
     keep_after = now - timedelta(hours=48)
-    state["seen"] = [s for s in state["seen"] if datetime.fromisoformat(s["last_seen"]) >= keep_after][-600:]
+    seen = [s for s in state["seen"] if datetime.fromisoformat(s["last_seen"]) >= keep_after]
+    seen.sort(key=lambda s: (s["flagged"], s["last_seen"]))   # 넘치면 오래전에 마지막으로 본, 안 띄운 사건부터 지움
+    state["seen"] = seen[-MAX_SEEN:]
     state["items"].extend(new_items)
     week_ago = (now - timedelta(days=7)).astimezone(KST).isoformat()
     state["items"] = [it for it in state["items"] if it["detected_at"] >= week_ago[:16]]
@@ -262,7 +277,7 @@ def summarize_pending(state: dict, cfg: dict, now: datetime, log=print) -> None:
         log("   ⚠️  GEMINI_API_KEY 가 없어서 요약은 건너뛰고 제목·링크만 보여 줍니다.")
         return
     from google import genai
-    from google.genai import types
+    from google.genai import errors, types
 
     lines = []
     for it in pending:
@@ -272,16 +287,31 @@ def summarize_pending(state: dict, cfg: dict, now: datetime, log=print) -> None:
         lines.append("")
     prompt = "\n".join(lines)
     client = genai.Client()
+
+    def ask(model: str):
+        thinking = thinking_options(model, cfg.get("gemini_thinking", "low"))
+
+        def call(opts):
+            return client.models.generate_content(
+                model=model, contents=prompt,
+                config=types.GenerateContentConfig(
+                    system_instruction=GEMINI_PROMPT, response_mime_type="application/json",
+                    response_json_schema=SCHEMA, max_output_tokens=4000,
+                    thinking_config=types.ThinkingConfig(**opts) if opts else None))
+
+        try:
+            return call(thinking)
+        except errors.ClientError as e:
+            if e.code != 400 or not thinking:
+                raise
+            return call(None)  # 생각 단계 지정이 거절되면 빼고 한 번 더
+
     for model in cfg["gemini_models"]:
         for attempt, wait in enumerate([0] + list(cfg.get("retry_waits_sec", [10, 30]))):
             if wait:
                 time.sleep(wait)
             try:
-                resp = client.models.generate_content(
-                    model=model, contents=prompt,
-                    config=types.GenerateContentConfig(
-                        system_instruction=GEMINI_PROMPT, response_mime_type="application/json",
-                        response_json_schema=SCHEMA, max_output_tokens=4000))
+                resp = ask(model)
                 data = json.loads(resp.text or "")
             except Exception as e:
                 msg = str(e)
@@ -421,5 +451,5 @@ def run(root: Path, cfg: dict, render_only: bool = False, log=print) -> None:
         state["last_checked"] = now.astimezone(KST).isoformat(timespec="minutes")
         _trim_usage(state, now)
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+        path.write_text(json.dumps(state, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     patch_index(root / "docs" / "index.html", state, now, cfg.get("show_hours", 24))

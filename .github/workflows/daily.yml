@@ -16,6 +16,10 @@ on:
           - gemini
           - claude
           - claude_api
+      skip_if_done:
+        description: "오늘 요약이 이미 있으면 건너뛰기 (외부 예약 서비스용)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write           # 만든 웹페이지를 저장소에 다시 저장하기 위해 필요
@@ -47,7 +51,8 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           SUMMARY_MODE: ${{ (github.event.inputs.mode != 'default' && github.event.inputs.mode) || '' }}
-          SKIP_IF_DONE: ${{ (github.event.schedule == '25 22 * * *' && '1') || '' }}
+          # 자동 실행은 오늘 요약이 이미 있으면 건너뜀 (늦게 돈 크론이 아침 요약을 덮어쓰지 않게). 버튼은 항상 새로 만듦
+          SKIP_IF_DONE: ${{ ((github.event_name == 'schedule' || inputs.skip_if_done) && '1') || '' }}
         run: python main.py
 
       - name: Save website

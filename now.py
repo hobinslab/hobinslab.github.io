@@ -15,7 +15,6 @@ from __future__ import annotations
 import json
 import os
 import sys
-from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
@@ -32,21 +31,6 @@ KST = ZoneInfo("Asia/Seoul")
 REPO = "hobinslab/hobinslab.github.io"
 
 
-def _parallel_enrich(articles, settings):
-    """기사 페이지의 공개 요약문을 동시에 여러 개 읽어서 빨리 끝냅니다."""
-    if not settings.get("fetch_article_summary") or not articles:
-        return 0
-    max_chars = settings.get("article_summary_max_chars", 400)
-    with ThreadPoolExecutor(max_workers=16) as ex:
-        descs = list(ex.map(lambda a: collect.fetch_article_summary(a.sources[0].url, max_chars), articles))
-    n = 0
-    for a, desc in zip(articles, descs):
-        if desc and desc not in a.snippet and len(desc) > 40:
-            a.snippet = collect.clean_text(f"{desc} {a.snippet}".strip(), max_chars + 200)
-            n += 1
-    return n
-
-
 def gather(cfg: dict, settings: dict, now: datetime) -> list[dict]:
     """아침 브리핑과 같은 나라·인물 목록에서, 최근 몇 시간 기사만 모읍니다."""
     fast = dict(settings, fetch_article_summary=False)   # 요약문은 아래에서 한꺼번에 동시에 읽음
@@ -59,7 +43,7 @@ def gather(cfg: dict, settings: dict, now: datetime) -> list[dict]:
     if pc.get("enabled"):
         print(f"📥 [{pc['name']}]")
         sections.append({"id": "people", "name": pc["name"], "articles": collect.collect_people_companies(pc, fast, now)})
-    n = _parallel_enrich([a for s in sections for a in s["articles"]], settings)
+    n = collect.enrich([a for s in sections for a in s["articles"]], settings)
     print(f"   기사 요약문 추가 {n}건")
     return sections
 
@@ -225,7 +209,9 @@ function show(d){
   $("when").textContent=d.label+" 기준 ("+ago(lastGen)+" 정리)";
   $("n-issues").textContent=d.issues; $("n-outlets").textContent=d.outlets; $("n-hours").textContent=d.hours+"h";
   $("meta").innerHTML=d.ai_used?'<span class="chip">요약 '+esc(d.model_label)+'</span>':'<span class="chip">요약 없음 · 원문 제목 모음</span>';
-  $("notice").innerHTML=d.notice?'<p class="notice">'+esc(d.notice)+'</p>':"";
+  var old=Date.now()-lastGen>12*3600000;
+  $("notice").innerHTML=(old?'<p class="notice">'+ago(lastGen)+'에 정리한 지난 뉴스예요. 위 버튼을 누르면 새로 정리하고, <a href="./">오늘 아침 브리핑</a>은 여기서 볼 수 있어요.</p>':"")+
+    (d.notice?'<p class="notice">'+esc(d.notice)+'</p>':"");
   $("nav").innerHTML=d.nav||""; $("body").innerHTML=d.html||"";
   spy();
 }

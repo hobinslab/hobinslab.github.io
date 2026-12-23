@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 
+from .gemini_opts import thinking_options
 from .models import Usage
 from .prompts import SYSTEM_PROMPT, strict_schema
 
@@ -18,7 +19,9 @@ def call_gemini(model: str, prompt: str, schema: dict, llm_cfg: dict, usage: Usa
 
     client = genai.Client()  # GEMINI_API_KEY 환경변수를 자동으로 읽음
 
-    def ask(with_schema: bool):
+    thinking = thinking_options(model, llm_cfg.get("gemini_thinking", "low"))
+
+    def ask(with_schema: bool, with_thinking: bool):
         return client.models.generate_content(
             model=model,
             contents=prompt if with_schema else prompt + "\n\n반드시 top3, sections, market_impact 키를 가진 JSON 하나만 출력하세요.",
@@ -27,15 +30,19 @@ def call_gemini(model: str, prompt: str, schema: dict, llm_cfg: dict, usage: Usa
                 response_mime_type="application/json",
                 response_json_schema=schema if with_schema else None,
                 max_output_tokens=llm_cfg["max_tokens"],
+                thinking_config=types.ThinkingConfig(**thinking) if with_thinking else None,
             ),
         )
 
-    try:
-        resp = ask(True)
-    except errors.ClientError as e:
-        if e.code != 400:
-            raise
-        resp = ask(False)  # 형식(틀) 지정이 거절되면 틀 없이 한 번 더
+    # 설정이 거절되면(400) 생각 단계 지정 → 형식(틀) 지정 순서로 하나씩 빼고 다시 시도
+    tries = ([(True, True)] if thinking else []) + [(True, False), (False, False)]
+    for i, (with_schema, with_thinking) in enumerate(tries):
+        try:
+            resp = ask(with_schema, with_thinking)
+            break
+        except errors.ClientError as e:
+            if e.code != 400 or i == len(tries) - 1:
+                raise
     meta = resp.usage_metadata
     if meta:
         usage.input_tokens += meta.prompt_token_count or 0
