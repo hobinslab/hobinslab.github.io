@@ -140,7 +140,8 @@ def fetch_one(sym: str, timeout: int = 15, prev: dict | None = None, now: int | 
     if last_day < prev.get("day", ""):   # 지난번보다 옛 거래일 시세가 오면 바꾸지 않음
         return None
     keep = {d: round(c, 4) for d, c in history.items() if c}
-    if t and _settled(t, now, period, offset):
+    # 선물·환율·코인은 마지막 체결가가 그날 종가(정산가)와 달라서, 야후 종가가 나온 뒤에만 저장
+    if t and meta.get("instrumentType") in ("INDEX", "ETF", "EQUITY") and _settled(t, now, period, offset):
         keep[last_day] = round(last, 4)
     return {
         "price": round(last, 4),

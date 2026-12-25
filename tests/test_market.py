@@ -74,6 +74,12 @@ class Missing(unittest.TestCase):
         self.assertFalse(q["closed"])
 
 
+class Futures(unittest.TestCase):
+    def test_last_trade_is_not_saved_as_close(self):
+        res = chart(NY, [(12, 22, 84.34), (12, 23, 81.18)], 81.18, ts(NY, 12, 23, 16, 59), ((9, 30), (16, 0)), "FUTURE")
+        self.assertEqual(list(fetch(res, ts(KST, 12, 24, 7, 28))["closes"]), ["2026-12-22"])
+
+
 class Keep(unittest.TestCase):
     cfg = {"groups": [{"id": "index", "name": "주요 지수", "items": [{"name": "가", "symbol": "A"}, {"name": "나", "symbol": "B"}]}]}
     prev = {"fetched_at": "2026-12-24T07:28+09:00", "groups": [{"id": "index", "name": "주요 지수", "items": [
