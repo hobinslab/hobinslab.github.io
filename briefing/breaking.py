@@ -34,7 +34,10 @@ from .gemini_opts import thinking_options
 from .hangul import outlet, to_hangul
 
 KST = ZoneInfo("Asia/Seoul")
-MAX_SEEN = 1500       # 기억해 둘 사건 수 (이미 띄운 속보는 이 숫자와 상관없이 48시간 보관)
+SEEN_HOURS = 30       # 안 띄운 사건을 마지막으로 본 뒤 기억해 두는 시간
+FLAGGED_HOURS = 48    # 이미 띄운 속보를 기억해 두는 시간 (아래 개수·용량 제한과 상관없이 보관)
+MAX_SEEN = 1500       # 기억해 둘 사건 수
+MAX_BYTES = 400_000   # breaking.json 최대 크기
 MAX_SEEN_URLS = 200   # 사건 하나당 기억해 둘 기사 주소 수
 MARK = ("<!--BREAKING-->", "<!--/BREAKING-->")
 USAGE_MARK = ("<!--BKUSAGE-->", "<!--/BKUSAGE-->")
@@ -181,6 +184,29 @@ def load_state(path: Path) -> dict:
     return d
 
 
+def _dump(obj) -> str:
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+
+
+def trim_seen(state: dict, now: datetime) -> None:
+    """'이미 본 사건' 기록이 시간·개수·파일 크기 상한을 넘지 않게 줄입니다.
+    넘치면 오래전에 마지막으로 본, 안 띄운 사건부터 지웁니다. 이미 띄운 속보는 48시간 동안 항상 남깁니다."""
+    def recent(s, hours):
+        return datetime.fromisoformat(s["last_seen"]) >= now - timedelta(hours=hours)
+
+    flagged = [s for s in state["seen"] if s["flagged"] and recent(s, FLAGGED_HOURS)]
+    others = sorted((s for s in state["seen"] if not s["flagged"] and recent(s, SEEN_HOURS)),
+                    key=lambda s: s["last_seen"], reverse=True)[:max(0, MAX_SEEN - len(flagged))]
+    room = MAX_BYTES - len(_dump({**state, "seen": flagged}).encode())
+    kept = []
+    for s in others:   # 최근 것부터 담음
+        room -= len(_dump(s).encode()) + 1
+        if room < 0:
+            break
+        kept.append(s)
+    state["seen"] = kept[::-1] + flagged
+
+
 def _same_story(story: dict, seen: dict) -> bool:
     if set(story["urls"]) & set(seen.get("urls", [])):
         return True
@@ -234,10 +260,6 @@ def detect(state: dict, groups: list[dict], cfg: dict, now: datetime, log=print)
             "titles": story["titles"],
             "title_ko": "", "points": [], "model": "", "tries": 0,
         })
-    keep_after = now - timedelta(hours=48)
-    seen = [s for s in state["seen"] if datetime.fromisoformat(s["last_seen"]) >= keep_after]
-    seen.sort(key=lambda s: (s["flagged"], s["last_seen"]))   # 넘치면 오래전에 마지막으로 본, 안 띄운 사건부터 지움
-    state["seen"] = seen[-MAX_SEEN:]
     state["items"].extend(new_items)
     week_ago = (now - timedelta(days=7)).astimezone(KST).isoformat()
     state["items"] = [it for it in state["items"] if it["detected_at"] >= week_ago[:16]]
@@ -474,6 +496,7 @@ def run(root: Path, cfg: dict, render_only: bool = False, log=print) -> None:
             state["last_checked"] = checked_at
             state.pop("check_failed_at", None)
         _trim_usage(state, now)
+        trim_seen(state, now)
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(state, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        path.write_text(_dump(state), encoding="utf-8")
     patch_index(root / "docs" / "index.html", state, now, cfg.get("show_hours", 24))
