@@ -23,7 +23,6 @@ from . import tracking
 from .hangul import outlet
 from .models import Briefing, SummaryItem
 from . import seo
-from .ads import ad_card_html, ad_note_html
 from .styles import CSS, DAYS_JS, FONTS, SPY  # noqa: F401  (now.py 등 예전 import 경로 유지)
 
 def _links_html(item, limit: int = 4) -> str:
@@ -260,8 +259,7 @@ def build_html(date_label: str, briefing: Briefing, notice: str = "", nav: str =
 {notice_html}
 {''.join(body)}
 {market}
-{ad_card_html()}
-<footer>{escape(FOOTER)}{ad_note_html()}</footer>
+<footer>{escape(FOOTER)}</footer>
 </div>{SPY}{DAYS_JS}</body></html>"""
 
 
