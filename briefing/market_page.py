@@ -11,15 +11,15 @@ from .render import _byline, _market_html, app_head
 from .styles import CSS, FONTS
 
 
-def _spark(vals: list[float], up: bool) -> str:
+def _spark(vals: list[float]) -> str:
+    """최근 1달 흐름 선. 하루 등락과 방향이 다를 수 있어서 색으로 오름·내림을 나타내지 않습니다 (회색)."""
     if len(vals) < 2:
         return ""
     lo, hi = min(vals), max(vals)
     rng = (hi - lo) or 1
     pts = " ".join(f"{i * 64 / (len(vals) - 1):.1f},{22 - (v - lo) / rng * 20 - 1:.1f}" for i, v in enumerate(vals))
-    color = "var(--up)" if up else "var(--down)"
     return (f'<svg width="64" height="22" viewBox="0 0 64 22" aria-hidden="true">'
-            f'<polyline points="{pts}" fill="none" stroke="{color}" stroke-width="1.6" stroke-linejoin="round"/></svg>')
+            f'<polyline points="{pts}" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-linejoin="round"/></svg>')
 
 
 def _pct_html(v) -> str:
@@ -38,10 +38,11 @@ def _quote_row(x: dict) -> str:
     p = x["price"]
     price = f"{p:,.2f}" if p < 1000 else f"{p:,.0f}"
     spark = x.get("spark") or []
-    up = len(spark) < 2 or spark[-1] >= spark[0]
-    return (f'<div class="qrow"><div><span class="nm">{escape(x["name"])}</span>'
+    off = mk.day_label(x)
+    badge = f'<span class="off">{escape(off)}</span>' if off else ""
+    return (f'<div class="qrow"><div><span class="nm">{escape(x["name"])}</span>{badge}'
             f'<span class="sub">1주 {_sg(x.get("d5"))} · 1달 {_sg(x.get("m1"))}</span></div>'
-            f'<div class="px">{price}{_pct_html(x.get("d1"))}</div>{_spark(spark, up)}</div>')
+            f'<div class="px">{price}{_pct_html(x.get("d1"))}</div>{_spark(spark)}</div>')
 
 
 def _picks_html(briefing: Briefing) -> str:
@@ -65,15 +66,21 @@ def build_market_page(date_label: str, briefing: Briefing, snap: dict | None) ->
     if mk.has_data(snap):
         idx = next((g for g in snap["groups"] if g["id"] == "index"), None)
         if idx and idx["items"]:
-            n_up = sum(1 for x in idx["items"] if (x.get("d1") or 0) > 0.05)
-            n_dn = sum(1 for x in idx["items"] if (x.get("d1") or 0) < -0.05)
-            n_fl = sum(1 for x in idx["items"] if x.get("d1") is not None) - n_up - n_dn   # 등락률을 모르는 지수는 안 셈
+            closed = [x for x in idx["items"] if x.get("closed")]
+            # 쉬었거나 새로 못 가져온 지수는 오름·내림에서 빼고 따로 셈. 주말처럼 모두 쉬었으면 직전 거래일 결과를 그대로 보여 줌
+            live = [x for x in idx["items"] if not (x.get("closed") or x.get("stale"))] or idx["items"]
+            n_up = sum(1 for x in live if (x.get("d1") or 0) > 0.05)
+            n_dn = sum(1 for x in live if (x.get("d1") or 0) < -0.05)
+            n_fl = sum(1 for x in live if x.get("d1") is not None) - n_up - n_dn   # 등락률을 모르는 지수는 안 셈
             mood = "오르는 쪽" if n_up > n_dn else "내리는 쪽" if n_dn > n_up else "엇갈림"
+            if len(closed) == len(idx["items"]):
+                mood = "휴장 · 직전 거래일 기준"
+            offs = f'<p class="offnote">휴장: {escape(", ".join(x["name"] for x in closed))}</p>' if closed else ""
             flow = f'<p class="flow">📈 {escape(briefing.market_flow)}</p>' if briefing.market_flow else ""
             cards.append(f'<section id="flow" class="market card"><h2 class="sec">시장 전체 흐름 <small>{mood}</small></h2>'
                          f'<div class="mstats"><div class="u"><strong>{n_up}</strong><span>오른 지수</span></div>'
                          f'<div class="d"><strong>{n_dn}</strong><span>내린 지수</span></div>'
-                         f'<div><strong>{n_fl}</strong><span>보합</span></div></div>{flow}</section>')
+                         f'<div><strong>{n_fl}</strong><span>보합</span></div></div>{offs}{flow}</section>')
         for g in snap["groups"]:
             if g["items"]:
                 cards.append(f'<section id="g-{escape(g["id"])}" class="card"><h2 class="sec">{escape(g["name"])}'
