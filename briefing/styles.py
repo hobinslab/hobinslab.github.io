@@ -96,6 +96,8 @@ h2.sec+.item{border-top:none}
 .qrow{display:grid;grid-template-columns:1fr auto 64px;gap:10px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
 h2.sec+.qrow{border-top:none}
 .qrow .nm{font-weight:700;font-size:15px}.qrow .sub{display:block;font-size:11.5px;color:var(--muted);font-weight:600}
+.qrow .nm{margin-right:6px}.qrow .off{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--muted);font-size:11px;font-weight:700;white-space:nowrap}
+.offnote{margin:0 0 10px;font-size:12px;font-weight:600;color:var(--muted)}
 .qrow .px{text-align:right;font-weight:800;font-size:15px;letter-spacing:-0.02em}
 .qrow .px small{display:block;font-size:12px;font-weight:700}
 .qrow .up{color:var(--up)}.qrow .down{color:var(--down)}.qrow .flat{color:var(--muted)}

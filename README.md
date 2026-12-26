@@ -108,7 +108,7 @@ world-news-briefing/
 ### 4-5. 첫 실행 (수동 테스트)
 
 1. 저장소 위쪽 **Actions** 탭 → 처음이면 초록 버튼으로 Actions 사용을 허용합니다.
-2. 왼쪽 **Daily news briefing** → 오른쪽 **Run workflow** → 초록 **Run workflow**.
+2. 왼쪽 **Daily news briefing** → 오른쪽 **Run workflow** → 초록 **Run workflow**. 오늘 요약이 이미 있으면 그대로 끝나므로, 새로 만들려면 **건너뛰기** 체크를 끄고 실행합니다.
 3. 1~3분 뒤 초록 체크 ✅ 가 뜨면 성공. 메일함을 확인하세요.
 4. 실행 항목을 눌러 **Make briefing** 단계를 펼치면 나라별로 몇 건 모았는지, AI 비용이 얼마였는지 보입니다.
    - `⚠️ ... 피드를 읽지 못했어요` 가 보이면 그 주소가 막혔거나 바뀐 거예요. `config.yaml` 에서 그 피드를 지우거나 다른 주소로 바꾸면 됩니다.

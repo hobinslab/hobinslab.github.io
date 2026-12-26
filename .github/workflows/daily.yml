@@ -17,9 +17,9 @@ on:
           - claude
           - claude_api
       skip_if_done:
-        description: "오늘 요약이 이미 있으면 건너뛰기 (외부 예약 서비스용)"
+        description: "오늘 요약이 이미 있으면 건너뛰기 (새로 만들려면 체크 해제)"
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: write           # 만든 웹페이지를 저장소에 다시 저장하기 위해 필요
@@ -34,6 +34,9 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09   # v5 (버전을 고정해 두면 액션이 몰래 바뀌어도 영향 없음)
+        with:
+          # 실행이 밀려서 늦게 시작해도 그 순간의 최신 main 으로 작업 (작업 브랜치에서 시험 실행할 때만 그 브랜치)
+          ref: ${{ github.ref == 'refs/heads/main' && 'main' || github.ref }}
 
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065   # v5
         with:
@@ -51,7 +54,7 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           SUMMARY_MODE: ${{ (github.event.inputs.mode != 'default' && github.event.inputs.mode) || '' }}
-          # 자동 실행은 오늘 요약이 이미 있으면 건너뜀 (늦게 돈 크론이 아침 요약을 덮어쓰지 않게). 버튼은 항상 새로 만듦
+          # 자동 실행은 오늘 요약이 이미 있으면 건너뜀 (늦게 돈 크론이 아침 요약을 덮어쓰지 않게). 버튼도 기본은 건너뜀, 체크를 끄면 새로 만듦
           SKIP_IF_DONE: ${{ ((github.event_name == 'schedule' || inputs.skip_if_done) && '1') || '' }}
         run: python main.py
 

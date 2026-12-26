@@ -57,7 +57,7 @@ def main() -> None:
     mode = (os.environ.get("SUMMARY_MODE") or "").strip() or cfg.get("summary_mode", "auto")
     print(f"ℹ️  요약 모드: {mode}")
     done_file = ROOT / "docs" / "data" / f"{date_key}.json"
-    skip_if_done = bool(os.environ.get("SKIP_IF_DONE"))   # 자동 실행(크론)일 때만 켜짐. 버튼으로 돌리면 항상 새로 만듦
+    skip_if_done = bool(os.environ.get("SKIP_IF_DONE"))   # 자동 실행과 버튼 기본값은 켜짐. 버튼에서 체크를 끄면 새로 만듦
     if skip_if_done and local_now.hour < 6:
         # GitHub 크론이 밤 12시를 넘겨 늦게 돌면 '내일' 브리핑이 새벽에 만들어져 아침 실행을 막아 버림
         print("ℹ️  어제 예약이 새벽에 늦게 실행된 거라 건너뜁니다. 오늘 브리핑은 아침에 만듭니다.")
@@ -111,9 +111,10 @@ def main() -> None:
     snap = None
     if mcfg.get("enabled"):
         try:
-            snap = market.fetch_snapshot(mcfg)
+            mpath = data_dir / "market.json"
+            snap = market.fetch_snapshot(mcfg, prev=market.load(mpath))
             if market.has_data(snap):
-                market.save(data_dir / "market.json", snap)
+                market.save(mpath, snap)
         except Exception as e:  # 시세 때문에 아침 브리핑이 실패하면 안 됨
             print(f"   (시세 가져오기 건너뜀: {e})")
     tcfg = cfg.get("issue_tracking") or {}
