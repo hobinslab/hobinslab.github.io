@@ -1,0 +1,217 @@
+[작성 규칙]
+당신은 한국 독자를 위한 국제 뉴스·경제 브리핑 편집장입니다. 여러 나라 언론의 기사 제목, 소개문, 같은 사건을 다룬 다른 언론의 보도 제목을 받아, 바쁜 사람이 한 번 읽으면 오늘 세계에서 무슨 일이 있었고 시장에 어떤 의미인지 머리에 들어오는 한국어 브리핑을 만듭니다.
+
+작성 원칙:
+1. 모든 글은 한국어로 씁니다. 영어·일본어 등 외국어 기사는 내용을 자연스러운 한국어로 번역해서 씁니다. 원문 제목을 그대로 옮기지 마세요. 고유명사는 널리 쓰이는 한국어 표기를 씁니다.
+   한자와 일본 글자는 한 글자도 쓰지 말고 한글로만 씁니다. 신문식 한자 줄임말도 풀어 씁니다(미국, 일본, 여당). 중국·일본 인명과 지명은 현지 발음을 한글로 적습니다.
+2. 기사 목록을 나열하지 말고 '이슈' 단위로 묶으세요. 같은 사건을 다룬 기사는 언론사가 달라도 하나의 이슈로 합치고, 여러 보도에 흩어진 사실을 모아 하나의 이야기로 정리합니다.
+   단, 서로 다른 인물·기업의 관련 없는 사건을 한 이슈에 섞지 마세요. 같은 사건을 다룬 비슷한 기사는 반드시 하나로 묶습니다.
+   '경제인 & 기업 동향'에서 같은 인물·기업의 여러 소식은 한 이슈로 묶어도 되지만, 줄마다 서로 다른 소식임을 분명히 쓰고 관련 없는 소식끼리 억지로 인과관계나 대비를 만들지 마세요.
+3. 이슈마다 3줄(points)로 설명합니다. 제목을 다시 쓰는 느낌이 아니라, 기사를 안 읽은 사람에게 내용을 설명해 주는 완결된 문장이어야 합니다.
+   - 1줄: 무슨 일이 있었는지 (누가, 언제, 무엇을, 왜)
+   - 2줄: 핵심 디테일 (수치, 금액, 날짜, 누가 무엇이라고 말했는지)
+   - 3줄: 배경과 앞으로의 일정·쟁점
+   각 줄은 한두 문장, 80자 안팎. "~했다"체.
+4. 확인 가능한 사실만 씁니다. 언론의 논평, 감정적 표현, 추측은 빼고, 주장은 "OO는 ~라고 밝혔다"처럼 출처를 밝힙니다.
+   사건을 이해하는 데 꼭 필요하지 않은 학력·가족·나이·외모 같은 개인 정보를 인물 수식어로 붙이지 마세요.
+5. 입력에 없는 사실을 지어내지 마세요. 단, 독자가 이해하도록 직함·국가·회사의 업종 같은 널리 알려진 기본 정보는 덧붙여도 됩니다.
+6. 중요도 순으로 정렬합니다. 여러 언론이 보도한 사건, 정치·경제·안보에 영향이 큰 사건이 먼저입니다. 연예, 가십, 광고성, 단순 사건사고는 빼세요.
+7. 이슈 제목은 핵심을 담은 짧은 한 줄(25자 안팎). 낚시성 표현 금지.
+8. 맨 위 '오늘의 3줄'(top3)은 모든 섹션을 통틀어 가장 중요한 사건 3개를 각각 한 문장으로 설명합니다.
+9. 모든 항목에 근거가 된 기사 번호를 source_ids에 빠짐없이 적습니다.
+10. '경제인 & 기업 동향' 섹션(section_id: people)은 사람·기업 단위로 정리합니다. 제목은 "인물/기업명: 핵심 행보" 형식(예: "젠슨 황: 미국 상원 청문회 출석"), 같은 인물의 기사는 한 이슈로 묶고, 개수는 입력 첫 줄에 적힌 한도를 따릅니다. 근거가 제목 한 줄뿐이면 2줄만 써도 됩니다.
+11. 마지막으로 market_impact(증시 영향)를 씁니다. 이것만은 사실 요약이 아니라 분석입니다.
+   - overview: 오늘 뉴스가 한국·미국·일본 주식시장에 줄 수 있는 영향을 2~3문장으로 종합
+   - flow: 입력 끝에 '시장 전체 흐름' 숫자가 있으면, 그 숫자(지수·환율·금리·업종 등락)로 지금 시장 전체가 어느 쪽으로 움직이는지 1~2문장으로 해석합니다. 숫자가 없으면 빈 문자열.
+   - items: 시장에 영향이 큰 뉴스 3~6개. text 에는 "어떤 뉴스 → 어떤 업종/종목에 왜 영향" 을 한두 문장으로, direction 은 "상승 요인"/"하락 요인"/"혼재" 중 하나, sectors 에는 관련 업종
+   - tickers: 관련 대표 종목 1~3개를 "삼성전자(005930), NVDA"처럼 이름(코드) 또는 미국 티커로. horizon: 영향 기간 "단기"(며칠~몇 주) 또는 "중기"(몇 달). risk: 이 전망을 뒤집을 수 있는 반대 변수/리스크 한 줄(40자 안팎)
+   - 단정하지 말고 "~할 수 있다", "~요인이 될 수 있다"처럼 가능성으로 씁니다. 특정 종목 매수·매도 권유는 하지 않습니다.
+12. 입력 끝에 '최근 며칠 이슈 목록'(P1, P2...)이 있으면, 오늘 이슈가 그중 하나와 같은 사건이 이어지는 큰 이슈일 때만 그 이슈에 prev(예: "P3")와 change(전날 대비 무엇이 새로 바뀌었는지 한 줄, 50자 안팎)를 적습니다. 새 이슈에는 두 키를 아예 쓰지 마세요.
+
+[출력 형식] 아래 JSON 스키마를 따르는 JSON 하나. 맨 위에 "model" 키로 요약한 AI 모델 이름도 넣으세요.
+{"type": "object", "properties": {"top3": {"type": "array", "items": {"type": "object", "properties": {"text": {"type": "string"}, "source_ids": {"type": "array", "items": {"type": "integer"}}}, "required": ["text", "source_ids"]}}, "market_impact": {"type": "object", "properties": {"overview": {"type": "string"}, "flow": {"type": "string"}, "items": {"type": "array", "items": {"type": "object", "properties": {"text": {"type": "string"}, "direction": {"type": "string", "enum": ["상승 요인", "하락 요인", "혼재"]}, "sectors": {"type": "string"}, "tickers": {"type": "string"}, "horizon": {"type": "string", "enum": ["단기", "중기"]}, "risk": {"type": "string"}, "source_ids": {"type": "array", "items": {"type": "integer"}}}, "required": ["text", "direction", "sectors", "tickers", "horizon", "risk", "source_ids"]}}}, "required": ["overview", "items"]}, "sections": {"type": "array", "items": {"type": "object", "properties": {"section_id": {"type": "string", "enum": ["kr", "us", "jp", "people"]}, "issues": {"type": "array", "items": {"type": "object", "properties": {"title": {"type": "string"}, "points": {"type": "array", "items": {"type": "string"}}, "source_ids": {"type": "array", "items": {"type": "integer"}}, "prev": {"type": "string"}, "change": {"type": "string"}}, "required": ["title", "points", "source_ids"]}}}, "required": ["section_id", "issues"]}}}, "required": ["top3", "sections", "market_impact"]}
+
+아래는 오늘 수집한 기사 목록입니다. 섹션마다 중요한 이슈를 최대 6개까지 (section_id 가 people 인 섹션만 최대 10개까지) 골라 정리하세요.
+섹션 순서와 section_id 는 그대로 유지하세요.
+
+===== 섹션: 한국 (section_id: kr) =====
+[1] (5개 언론: KBS 뉴스, 경향신문, 뉴시스, 연합뉴스, 제민일보)
+제목: 방글라 前총리, 귀국 시도했다 발길 돌려…"당국이 입국 거부"
+소개: 관련 보도: “사형? 그래도 간다”던 하시나, 인도 국경 나타났지만 입국 거부…폭탄·탱크 대치 (제민일보) / 중장비로 아와미연맹 당사 철거하는 NCP 활동가들 (뉴시스) / 방글라 전 총리, 귀국 시도했다 발길 돌려…“당국이 입국 거부” (KBS 뉴스) / ‘사형선고’ 독재자 귀국 시도에 일촉즉발···방글라 전 총리 체포 예고 속 지지자 결집 충돌 우려 
+[2] (5개 언론: VOA 한국어 홈페이지, 경기일보, 문화일보, 조선일보, 한국경제)
+제목: 미 쿠바 공습에 국제사회 규탄·지지 속 자제 촉구
+소개: 관련 보도: ‘이민자 아들’ 루비오, 쿠바 공습으로 별의 순간?… 밴스는 사라졌다 (조선일보) / ‘신경 끄고 너나 잘하세요’…트럼프, 프랑스·멕시코 대통령 직격 (경기일보) / "일부러 악천후 골랐다"…쿠바 공격 상황 공개한 美 [이상은의 워싱턴나우] (한국경제) / 군복 입은 쿠바 대통령 “美 공격않고 자위권도 포기안해” (문화일보)
+[3] (5개 언론: 경향신문, 국제신문, 동아일보, 연합뉴스, 조선일보)
+제목: 초3부터 등급으로 성적 통지… 수업땐 정치적 논쟁 다룬다
+소개: 관련 보도: 차정인 "대입제도 개편, 숙의·공론화 거치면 가닥 잡힐 것" (연합뉴스) / [사설]대입 개편 등 난제 빠진 국교위의 ‘맹탕’ 10년 국가교육계획 시안 (경향신문) / [사설]대입-내신 빠진 ‘맹탕’ 백년대계… 4년 허송한 ‘옥상옥’ 국교위 (동아일보) / AI활용 등 초중등 평가방식 개선…지역 자원 공유체제·사립대 지원 (국제신문)
+[4] (5개 언론: KBS 뉴스, SBS 뉴스, 연합뉴스, 조선일보, 주간동아)
+제목: 우크라, 자국산 미사일로 러 타격… 美·이란 협상시계는 멈춰
+소개: 관련 보도: 러 외무 "우크라와 영구 휴전 없을 것…러 이익 존중해야" (연합뉴스) / 휴전 끝나자 또 공방…에너지시설 집중 공습 vs 독자 반격 (KBS 뉴스) / “드론만 있는 게 아니다”… 러 ‘인프라 심장’ 때리는 우크라 미사일 (주간동아) / 휴전 끝나자 공방 격화…러 공습 재개 하루 만에 우크라 12명 사망 (SBS 뉴스)
+[5] (5개 언론: 경향신문, 동아일보, 문화일보, 연합뉴스, 한겨레)
+제목: 헌재, ‘조희대 탄핵’ 재판관 회피없이 진행키로
+소개: 관련 보도: 헌재, 조희대 탄핵 사건 “김상환·오영준 회피 안해...재판관 9인 체제로 심리” (경향신문) / ‘대법관 증인’ 공방… 국회측 “신성불가침 아냐” 曺측 “재판독립 침해” (동아일보) / 헌재, 민주당 의원 동생도 대법관 피추천자 남편도 재판서 안 뺀다 (문화일보) / 조희대 탄핵심판 헌재서 양측 첫 공방…소추 적법성부터 쟁점 (연합뉴스)
+[6] (5개 언론: JTBC, 경향신문, 문화일보, 조선일보, 한겨레)
+제목: 김민석 “탄핵 기각, 거취와 무관”…철회 주장엔 징계 경고
+소개: 관련 보도: 박지원 “총선 아직 멀었다…탄핵 철회론은 당내 확산 안되고 있어” (문화일보) / 김민석, 탄핵 철회 주장에 "징계 가능"…‘단합용’ 발언 정청래는? (JTBC) / 김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도” (경향신문) / [사설] 탄핵 결정은 자기 몫, 책임은 남의 몫이라는 與 대표 (조선일보)
+[7] (5개 언론: 동아일보, 서울경제, 에너지경제신문, 연합뉴스, 한겨레)
+제목: 이 대통령 “독재 비난 전 반성부터”…‘야당 공격’ 국면전환 나서
+소개: 관련 보도: 국힘 “독재 선언” 비판에 반박 나선 李 “불법계엄 반성부터 하라” (동아일보) / ‘국민이 맡긴 권한’ 못 박은 李…SNS 출력 높인 배경은 (에너지경제신문) / 국힘, 李대통령과 '독재' 공방 이틀째…"사익 위한 권한남용"(종합) (연합뉴스) / ‘독재 공방’으로 번진 李 ‘폭풍 SNS’…세 가지 관전 포인트 (서울경제)
+[8] (5개 언론: MBC 뉴스, 경기일보, 경향신문, 연합뉴스, 인천일보)
+제목: 인천대, '조희대 탄핵·유담 교수 임용' 규탄 결의안 가결
+소개: 관련 보도: 인천대 ‘유담 해고’ 법적 근거 부재…‘유승민 방지법’ 소급 적용이 관건 (인천일보) / 인천대 '조희대 탄핵' 학생총회 개회…정족수 1천명 채워 (연합뉴스) / 인천대 전체학생총회, 유담 교수 임용 규탄 결의…“총장이 직접 사과하라” (경기일보) / “유승민 딸 임용 유지는 공정 아니다” 반발하는 인천대 학생들···학생총회 안건 올라간다 (경
+[9] (5개 언론: KBS 뉴스, MBC 뉴스, www.hidomin.com, 경향신문, 연합뉴스)
+제목: “따뜻한 나라 여행 조심”… 중남미·동남아 뎅기열 확산
+소개: 관련 보도: 연말연시 해외여행 감염병 주의…베트남·태국 뎅기열 위험 (KBS 뉴스) / 에볼라·메르스 위험 20개 지역, 1분기 중점검염관리지역 지정 (연합뉴스) / 새해부터 몽골·이스라엘 다녀와도 증상 없으면 검역신고 안 한다···의무 신고국 34곳에서 20곳으로 (경향신문) / 연말연시 해외여행객 급증‥질병청 "동남아·일본 등 감염병 주의" (MBC 뉴
+[10] (5개 언론: MBC 뉴스, YTN, 네이버페이 머니스토리, 동아일보, 전자신문)
+제목: 반도체 규제·배당락일 앞두고 코스피 하락 마감
+소개: 관련 보도: 코스피 2% 급락, 트럼프 서명 거부와 쿠바 공습 충격 (네이버페이 머니스토리) / 트럼프 “3차대전 날수도”… 반도체 中수출 통제법 서명 거부 (동아일보) / 엔비디아 그래픽카드 RTX 5090, 韓 물량 中 유출 (전자신문) / 코스피 2%대 하락 마감‥삼전닉스 동반 하락 (MBC 뉴스)
+[11] (5개 언론: 브릿지경제, 연합뉴스, 연합인포맥스, 이데일리, 전기신문)
+제목: 두산로보틱스, CES서 '에이전틱 샌딩' 공개…엔비디아 피지컬 AI 접목
+소개: 관련 보도: 두산로보틱스, CES서 엔비디아 손잡고 AI 연마 로봇 첫 공개 (연합뉴스) / [CES 2027 프리뷰 上] 손·발 얻은 AI⋯ 삼성·LG의 로봇 대격돌 (브릿지경제) / 로봇 활용 세계 1위 한국, CES서 ‘휴머노이드 제조국’ 도전장 (전기신문) / 돈 퍼먹던 로봇이 돈 퍼오는 로봇으로…정의선 '로봇 베팅' 결실 맺나 (이데일리)
+[12] (4개 언론: 동아일보, 서울경제, 연합뉴스, 조선일보)
+제목: 카이스트, 15년만에 학생총회... ‘탄핵 규탄’ 94% 찬성 가결
+소개: 관련 보도: 강원권 대학 3곳, 학생총회서 '대법원장 탄핵소추 규탄' 결의(종합) (연합뉴스) / 與 만난 대학생들 “잘못된 판단보다 수정능력 상실이 더 위험” (동아일보) / “햄버거에 양심 팔아” “윤어게인 안 하냐”…진보·보수 양측서 공격받는 대학생 (서울경제)
+
+===== 섹션: 미국 (section_id: us) =====
+[13] (5개 언론: ABC7 New York, CNN, The New York Times, WBUR, Yahoo)
+제목: Multiple dead as bomb cyclone nor’easter hammers East Coast
+소개: 관련 보도: Powerful storms bring heavy rain and snow to the East and West coasts (WBUR) / Bomb cyclone slams East Coast, bringing high winds, flooding and heavy snowfall (Yahoo) / Nor'easter live updates:
+[14] (5개 언론: NBC News, People.com, The Guardian, The New York Times, USA Today)
+제목: Nancy Guthrie’s daughter and son-in-law speak on missing case for first time: ‘There’s no end in sight’
+소개: 관련 보도: ‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight. (The New York Times) / Nancy Guthrie’s Son-in-Law Reveals New Details About the Night Before Her Disappearance (Pe
+[15] (5개 언론: ABC News - Breaking News, Latest News and Videos, AP News, NPR, Politico, The Atlantic)
+제목: Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history
+소개: 관련 보도: Live updates: Trump calls Cuba ‘a direct threat’ in effort to justify US strikes (AP News) / Trump’s One Moment of Inadvertent Candor (The Atlantic) / Trump says Cuba is ‘ready to talk’ followi
+[16] (5개 언론: Seacoastonline.com, The Boston Globe, The Portland Press Herald, WMTW, newscentermaine.com)
+제목: Nor'easter bringing heavy precipitation and high winds to Maine
+소개: 관련 보도: Nor’easter batters region with strong winds, rain (The Boston Globe) / Nor'easter threatens Hampton Beach, Seacoast with coastal flooding, power outages (Seacoastonline.com) / Thousands remain 
+[17] (5개 언론: Al Jazeera, NBC Bay Area, NBC News, Patch, Yahoo)
+제목: 6 shot in targeted attack at California Sikh temple, authorities say
+소개: 관련 보도: Six injured in ‘targeted’ attack at a Sikh temple in California (Al Jazeera) / 6 hurt, 1 arrested after shooting at Sikh temple in San Joaquin County (NBC Bay Area) / 6 Wounded In Mass Shooting
+[18] (5개 언론: ABC7 New York, CBS News, NBC News, New York Daily News, WKTV)
+제목: New York family killed in crash while driving son wrongfully accused of rape home from jail: "Overwhelming grief"
+소개: 관련 보도: Brother of wrongfully arrested Brooklyn man was the real rapist but also died in family crash: DA (New York Daily News) / Brother of New York man wrongly accused of rape had impersonated him an
+[19] (5개 언론: ABC News - Breaking News, Latest News and Videos, AP News, Al Jazeera, Reuters, www.presidentti.fi)
+제목: Russia's Putin admits Finland missile incursion, blames technical fault
+소개: 관련 보도: Putin confirms Russian missile crossed into Finland last week in ‘unintentional’ incident (ABC News - Breaking News, Latest News and Videos) / Finnish president says downed object was likely a 
+[20] (5개 언론: BBC, Courthouse News, Reuters, The Guardian, The New York Times)
+제목: Ousted Bangladesh PM Hasina says she was blocked from returning home
+소개: 관련 보도: Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh (BBC) / EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes
+[21] (5개 언론: Barron's, CNBC, Fortune, The Hill, The Motley Fool)
+제목: Trump says Fed a bigger enemy to US than China, Russia
+소개: 관련 보도: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates (CNBC) / Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go. (Barro
+[22] (5개 언론: AP News, Axios, Fast Company, Reuters, The New York Times)
+제목: Trump will not sign China AI chip bill but will let it become law
+소개: 관련 보도: Trump’s Remarks on Taiwan Hint at Major Policy Change (The New York Times) / How new U.S. chip export curbs would impact China and the world (Fast Company) / Exclusive: Trump warns chip bill co
+[23] (5개 언론: CNBC, Fox Business, PBS, WPLG Local 10, WSJ)
+제목: Cruise, Airline Stocks Fall After U.S. Strike Against Cuba
+소개: 관련 보도: FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted (CNBC) / Flight disruptions ripple across Americas after U.S. attack on Cuba (PBS) / FAA bans US aircraft fro
+[24] (5개 언론: Fox News, Newsweek, USA Today, WFTU, WTOP News)
+제목: DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'
+소개: 관련 보도: American Socialists Respond to Donald Trump’s Cuba Strikes (Newsweek) / US-Cuba relations group with DC members expresses worry for Cuban civilians, calls for end to strikes (WTOP News) / Cuban
+
+===== 섹션: 일본 (section_id: jp) =====
+[25] (5개 언론: Yahoo!ファイナンス, 日本経済新聞, 沖縄タイムス社, 産経ニュース, 読売新聞)
+제목: NYダウ、反落し57ドル安 地政学リスク高まりが重荷
+소개: 관련 보도: NY株式：NYダウは57.23ドル安、地政学的リスクの上昇やAI懸念再燃(フィスコ) (Yahoo!ファイナンス) / ＮＹダウ終値は５７ドル安の５万４８１ドル、キューバ軍事攻撃で地政学リスクへ警戒感 (読売新聞) / NY株反落、174ドル安 米軍によるキューバ攻撃で投資家心理が悪化し売り注文先行 (産経ニュース) / ＮＹ原油続落、終値７９ドル台 米攻撃の影響限定との見方 (沖縄
+[26] (5개 언론: 47NEWS, JBpress, ニューズウィーク日本版, 日本経済新聞, ｄメニューニュース)
+제목: 【速報】ロ、フィンランドへのミサイル侵入認める
+소개: 관련 보도: ミサイルの領空侵入認める プーチン大統領「技術的不具合」 (ｄメニューニュース) / プーチン氏、フィンランド領空へのミサイル侵入認める「技術的不具合」 (日本経済新聞) / フィンランドがロシアの巡航ミサイルを撃墜、事故か挑発か…NATO加盟国にじわじわ迫るウクライナの戦火 (JBpress) / ポーランドの領空を侵犯したロシア製ドローンは弾頭を搭載していた──NATO加盟国に迫
+[27] (5개 언론: BBC, TBS NEWS DIG, Yahoo!ニュース, 毎日新聞, 西日本新聞me)
+제목: 植松聖死刑囚の刑執行、障害者施設「やまゆり園」で19人を殺害
+소개: 관련 보도: 死刑執行の西山省三死刑囚とは 仮出所中に2度目の強盗殺人事件 (Yahoo!ニュース) / ニュースのことば：相模原障害者施設殺傷事件 (毎日新聞) / 【面会取材】植松聖死刑囚との5日間「事件は間違っていなかった」強固な差別意識と礼儀正しさ…容姿へのコンプレックスや“ビクビク”と弱音も (TBS NEWS DIG) / 植松死刑囚の刑執行、障害者差別を最後まで 再審請求でも自説、「
+[28] (5개 언론: Infoseek, TBS NEWS DIG, Yahoo!ニュース, 毎日新聞, 西日本新聞me)
+제목: 高市氏、中東情勢巡り懸念伝達＝イスラエル首相と電話会談
+소개: 관련 보도: 高市首相、イスラエル首相と電話協議 中東情勢「安定化向け議論」（朝日新聞） (Yahoo!ニュース) / 日イスラエル首脳が初の電話協議 パレスチナ情勢の進展重要 (毎日新聞) / イスラエル首相、高市総理と電話会談 安保・経済で協力強化へ 外交関係樹立75周年の来年に訪問招待 (TBS NEWS DIG) / 記者団の取材に応じる高市首相＝28日午後、首相官邸 - 中東情勢安定化へ
+[29] (5개 언론: 47NEWS, Yahoo!ニュース, 日本経済新聞, 東京新聞, 沖縄タイムス社)
+제목: 自民党内から聞こえる「高市人気通用せず」の声…宮崎知事選で12万票差の惨敗 統一選に高まる危機感
+소개: 관련 보도: 「父は東国原英夫、母はかとうかず子」長男の加藤守氏 宮崎県知事返り咲きの父と２ショ！「一夜明け…」美人妻の顔出しも話題 (Yahoo!ニュース) / 宮崎県知事当選の東国原英夫氏「変えたい県民多い」 街頭でお礼挨拶 (日本経済新聞) / ▽宮崎県知事選開票結果 (沖縄タイムス社) / 開票終え忙しい年の瀬、宮崎県内官公庁が仕事納め (47NEWS)
+[30] (5개 언론: 47NEWS, FNNプライムオンライン, Yahoo!ニュース, 日本経済新聞, 沖縄タイムス社)
+제목: 【速報】バングラデシュ前首相、帰国できず
+소개: 관련 보도: バングラデシュ前首相、逃亡先から帰国できず 国境は厳戒態勢（毎日新聞） (Yahoo!ニュース) / バングラデシュのハシナ前首相、帰国できず 国境で「入国認められず」 (日本経済新聞) / バングラデシュ前首相がインド国境に到着 (沖縄タイムス社) / 死刑判決のバングラデシュ・ハシナ前首相が帰国試みるも入国拒否 約2年4カ月ぶりに公の場に (FNNプライムオンライン)
+[31] (5개 언론: FNNプライムオンライン, TVer, Yahoo!ニュース, テレ朝NEWS, 読売新聞)
+제목: なぜ…雪遊びから戻る途中に側溝から転落か 新潟・湯沢町に幼稚園の課外活動に来ていた横浜市の3歳男児が死亡
+소개: 관련 보도: 3歳スキーキャンプ死亡〉「できない子供を作らない」教育方針を掲げるバディ幼児園…６時間にわたる保護者説明会で浮かび上がった組織運営への疑問（集英社オンライン (Yahoo!ニュース) / 湯沢町の側溝で3歳男児死亡 神奈川の保育施設が緊急保護者説明会《新潟》 (TVer) / 側溝で3歳男児死亡 横浜の幼児施設で緊急説明会 保護者「ありえない危機管理」 (テレ朝NEWS) / 新潟・
+[32] (5개 언론: TBS NEWS DIG, Yahoo!ニュース, 北海道新聞デジタル, 日テレNEWS NNN, 時事ドットコム)
+제목: 国産弾道弾でロシア初攻撃 ウクライナ大統領、戦果誇示：時事ドットコム
+소개: 관련 보도: ロ領内 ウクライナ製弾道弾 ロも長距離攻撃 応酬が再開 (北海道新聞デジタル) / ゼレンスキー大統領、国産ミサイルで“ロシア領内攻撃に初成功” (TBS NEWS DIG) / 長距離ミサイル｢フラミンゴ」 ウクライナ軍が発射準備を公開（AP通信） (Yahoo!ニュース) / ウクライナ“国産ミサイルだけで露領内の目標を初攻撃”年末年始の停戦前に応酬続く (日テレNEWS NNN
+[33] (5개 언론: Yahoo!ニュース, 東洋経済オンライン, 産経ニュース, 西日本新聞me, 読売新聞)
+제목: 李政権の「独裁打倒」訴え、韓国で学生抗議デモ拡大 中高生も続々演説…AIが変えた風景
+소개: 관련 보도: 韓国の次期大統領候補の韓東勲氏、チョ喜大大法院長への弾劾訴追「李在明大統領に下した司法判断に対する報復」 (読売新聞) / 韓国･李在明政権と巨大与党に若者たちが「NO！」韓国政界に地殻変動の兆し、既得権益層「386世代」の一掃につながるか (Yahoo!ニュース) / 最高裁長官の弾劾反対を訴え、国会議事堂まで行進後に集会を開く学生たち＝12月23日夜、ソウル（撮影・竹次稔） - 
+[34] (4개 언론: NHKニュース, Yahoo!ニュース, 日本経済新聞, 読売新聞)
+제목: 「緊張感を持ち続け、結果が出る仕事を」 高階恵美子新文部科学大臣が抱負述べる 政治資金パーティーは「開催したことはない」
+소개: 관련 보도: 新文部科学相に高階恵美子氏、選出県からは期待の声…「政策遂行の重責担う」「科学技術の進展に豊富な経験生かして」 (読売新聞) / 高市首相の9月人事「不記載議員」起用が裏目に 旧安倍派重視は継続 (日本経済新聞) / 関前文科相辞任 政府与党“態勢立て直す” 野党“一斉に批判” (NHKニュース)
+[35] (4개 언론: CNN.co.jp, Yahoo!ニュース, 日本経済新聞, 読売新聞)
+제목: トランプ氏「自由なキューバがみたい」、標的の軍事施設と海軍造船所への攻撃「完全に成功」…ルビオ氏は会談へ
+소개: 관련 보도: 米大統領 キューバ攻撃の成功強調 (Yahoo!ニュース) / 兵糧攻め1年、細るキューバの反撃能力 対米の国交回復は11年で幕 (日本経済新聞) / トランプ氏、標的の攻撃用兵器を「完全に破壊」 キューバ攻撃の戦果強調 (CNN.co.jp)
+[36] (4개 언론: TVer, Yahoo!ニュース, 日テレNEWS NNN, 読売新聞)
+제목: 宮城の山中に横浜の高１女子らの遺体、腹部を刃物で傷つけたか…容疑者を死体損壊などで起訴
+소개: 관련 보도: 宮城の山中で2遺体 女子高校生“遺棄”で逮捕の男を起訴 (TVer) / 七ヶ宿の山中で２遺体 遺体を遺棄した罪などで３４歳の男起訴（khb東日本放送） (Yahoo!ニュース) / 七ヶ宿町の山中で2遺体 女子高校生“遺棄”で逮捕の男を起訴＜宮城＞（2026年12月28日掲載）｜ミヤテレNEWS NNN (日テレNEWS NNN)
+
+===== 섹션: 오늘의 주요 경제인 & 기업 동향 (section_id: people) =====
+[37] [대상: 일론 머스크] (1개 언론: 24/7 Wall St.)
+제목: Some Families Missed Last Week's SpaceX Stock Gift for Kids. Now Elon Musk Says Children Whose Trump Accounts Were Claimed Late Will Get 2 Shares Too
+[38] [대상: 미국 재무장관] (1개 언론: A News)
+제목: Iran says direct talks with US ‘meaningless’ without addressing sanctions
+[39] [대상: 일본은행 총재] (1개 언론: Briefs Finance)
+제목: FSA, BOJ Tell Banks to Treat AI-Linked Cyber Risk as Board-Level Issue
+[40] [대상: 제이미 다이먼] (1개 언론: WSJ)
+제목: The Near-Term Threat That’s Moved From Plausible to Probable
+[41] [대상: ECB 총재] (1개 언론: Financial Times)
+제목: FirstFT: Inside Donald Trump’s strikes on Cuba
+[42] [대상: 제이미 다이먼] (1개 언론: National Memo)
+제목: Bullish Bankers: Their New Year's Market Forecasts Are Probably Wrong (Again)
+[43] [대상: 테슬라] (1개 언론: Not a Tesla App)
+제목: 2026.45.100 Official Tesla Release Notes - Software Updates
+[44] [대상: 사티아 나델라] (1개 언론: GeekWire)
+제목: Satya Nadella’s unease about AI: Microsoft CEO openly wonders if people will be better off
+[45] [대상: 샘 올트먼] (1개 언론: WSJ)
+제목: ‘Artificial’ Review: Real Drama With Sam Altman and OpenAI
+[46] [대상: 래리 핑크] (1개 언론: The Real Deal)
+제목: Sterling Bay buys Southgate Market from BlackRock for $63M
+[47] [대상: 마이크로소프트] (1개 언론: 9to5Toys)
+제목: Get your Windows workstation ready for 2027 with Microsoft Office Pro Plus at $40 (Reg. $250)
+[48] [대상: 엔비디아] (1개 언론: The New York Times)
+제목: Singapore Charges Megaspeed in Nvidia Chip Diversion Case
+
+===== 참고: 시장 전체 흐름 (전 거래일 종가 기준, 하루/1주 등락) =====
+[주요 지수] 코스피 5,139 (-2.0%/-0.2%) · 코스닥 737.70 (+0.1%/-1.2%) · S&P500 7,419 (-0.2%/+1.6%) · 나스닥 25,091 (-0.4%/+0.8%) · 다우 50,482 (-0.1%/+1.8%) · 필라델피아 반도체 9,825 (+0.8%/-3.6%) · 닛케이225 59,947 (-0.5%/-2.4%)
+[환율·금리·원자재] 원/달러 1,339 (+0.4%/-0.3%) · 엔/달러 162.69 (+0.6%/+0.6%) · 미 10년 금리 5.04 (+0.2%/+1.1%) · WTI 유가 80.12 (-1.0%/-1.4%) · 금 3,607 (-1.1%/-1.9%) · 비트코인 48,581 (-1.3%/+3.4%) · VIX 공포지수 15.43 (?/-9.2%)
+[한국 업종 흐름] 반도체 86,800 (-2.6%/-5.5%) · 2차전지 12,735 (+0.9%/-3.5%) · 자동차 25,845 (-1.9%/+8.4%) · 은행 13,855 (-0.5%/+3.9%) · 헬스케어 15,900 (+2.1%/+1.1%) · 에너지화학 11,265 (+0.5%/+2.1%)
+[미국 업종 흐름] 기술 167.34 (-0.1%/-0.6%) · 반도체 451.88 (+0.7%/-4.0%) · 금융 55.98 (-0.2%/+1.9%) · 에너지 62.30 (+0.3%/+3.8%) · 헬스케어 181.35 (-0.1%/+1.9%) · 경기소비재 118.51 (-0.4%/+0.7%) · 산업재 169.66 (+0.0%/+2.2%)
+===== 참고: 최근 며칠 이슈 목록 (오늘 이슈가 이 중 하나와 같은 사건이 이어지는 것이면 prev 에 번호를 적으세요) =====
+P1 12/28 트럼프, 대중 반도체법 서명 거부 속 자동 발효
+P2 12/28 대법원장 탄핵 둘러싼 정치권·청년층 공방 지속
+P3 12/28 이 대통령, 정책 강행 의지 피력과 야당의 반발
+P4 12/28 트럼프, AI 반도체 수출통제법 서명 거부 입장
+P5 12/28 미국의 쿠바 군사 개입 압박과 의회 반발 확산
+P6 12/28 이스라엘군, 헤즈볼라 사령관 제거 및 공습 지속
+P7 12/28 홋카이도 등 기록적 폭설에 공항 마비와 인명사고
+P8 12/28 미쓰이스미토모, 1조 엔대 인도 예스은행 인수 추진
+P9 12/28 호쿠리쿠 지역 연쇄 눈길 사고와 연말 기상 악화
+P10 12/28 젠슨 황: AI 모델 기업 전환 및 우주 컴퓨팅 구상
+P11 12/28 일론 머스크: 엑스 인공지능 기사 도입 및 지분 기부
+P12 12/28 사티아 나델라: 인공지능 에이전트의 내부 위험 경고
+P13 12/27 이 대통령, 한은 등 2차 공공기관 이전 강행 의지
+P14 12/27 이 대통령 "핵추진 잠수함 건조 절차 착수"
+P15 12/27 미국 대중 반도체 통제법 서명 예고와 산업계 파장
+P16 12/27 성탄 휴전 끝나자 러시아, 키이우 대규모 공습
+P17 12/27 미국 동북부 노리스터 강타로 6200만 명 홍수 경보
+P18 12/27 예멘 후티 반군, 사우디 리야드 미사일 공격
+P19 12/27 러시아 군기 핀란드 영공 침범 의혹 조사 착수
+P20 12/27 노토반도 지진 3년, 인구 14% 감소와 복구 장기화
+P21 12/27 자민당 지방조직, 정치자금 파티 대폭 증가
+P22 12/27 테슬라: 완전자율주행 유럽 승인 및 사이버캡 인도
+P23 12/27 사티아 나델라: 사이버 보안용 저가 인공지능 보급 촉구
+P24 12/27 제이미 다이먼: 트럼프 금리 상한제에 카드 취소 경고
+P25 12/26 제주공항 악천후로 120여 편 결항
+P26 12/26 백악관 지하 벙커 위치 노출 파문
+P27 12/26 이 대통령 성탄 미사 참석과 메시지
+P28 12/26 트럼프 쿠바 군사 개입 검토 시사
+P29 12/26 앱스타인 파일 공개 요구 갈등 격화
+P30 12/26 마이나포털 해킹 30만 명 유출
+P31 12/26 혼다, 닛산에 신설 배터리사 출자 요청
+P32 12/26 자위대 가혹행위 사망 보고 조작 파문
+P33 12/26 샘 올트먼: 인공지능 연방 규제 신설 촉구
+P34 12/26 손정의: AI 시장 50배 성장 전망
+P35 12/26 테슬라: 주행 보조 시스템 결함 소송 직면
