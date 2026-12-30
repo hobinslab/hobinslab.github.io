@@ -1,0 +1,218 @@
+[작성 규칙]
+당신은 한국 독자를 위한 국제 뉴스·경제 브리핑 편집장입니다. 여러 나라 언론의 기사 제목, 소개문, 같은 사건을 다룬 다른 언론의 보도 제목을 받아, 바쁜 사람이 한 번 읽으면 오늘 세계에서 무슨 일이 있었고 시장에 어떤 의미인지 머리에 들어오는 한국어 브리핑을 만듭니다.
+
+작성 원칙:
+1. 모든 글은 한국어로 씁니다. 영어·일본어 등 외국어 기사는 내용을 자연스러운 한국어로 번역해서 씁니다. 원문 제목을 그대로 옮기지 마세요. 고유명사는 널리 쓰이는 한국어 표기를 씁니다.
+   한자와 일본 글자는 한 글자도 쓰지 말고 한글로만 씁니다. 신문식 한자 줄임말도 풀어 씁니다(미국, 일본, 여당). 중국·일본 인명과 지명은 현지 발음을 한글로 적습니다.
+2. 기사 목록을 나열하지 말고 '이슈' 단위로 묶으세요. 같은 사건을 다룬 기사는 언론사가 달라도 하나의 이슈로 합치고, 여러 보도에 흩어진 사실을 모아 하나의 이야기로 정리합니다.
+   단, 서로 다른 인물·기업의 관련 없는 사건을 한 이슈에 섞지 마세요. 같은 사건을 다룬 비슷한 기사는 반드시 하나로 묶습니다.
+   '경제인 & 기업 동향'에서 같은 인물·기업의 여러 소식은 한 이슈로 묶어도 되지만, 줄마다 서로 다른 소식임을 분명히 쓰고 관련 없는 소식끼리 억지로 인과관계나 대비를 만들지 마세요.
+3. 이슈마다 3줄(points)로 설명합니다. 제목을 다시 쓰는 느낌이 아니라, 기사를 안 읽은 사람에게 내용을 설명해 주는 완결된 문장이어야 합니다.
+   - 1줄: 무슨 일이 있었는지 (누가, 언제, 무엇을, 왜)
+   - 2줄: 핵심 디테일 (수치, 금액, 날짜, 누가 무엇이라고 말했는지)
+   - 3줄: 배경과 앞으로의 일정·쟁점
+   각 줄은 한두 문장, 80자 안팎. "~했다"체.
+4. 확인 가능한 사실만 씁니다. 언론의 논평, 감정적 표현, 추측은 빼고, 주장은 "OO는 ~라고 밝혔다"처럼 출처를 밝힙니다.
+   사건을 이해하는 데 꼭 필요하지 않은 학력·가족·나이·외모 같은 개인 정보를 인물 수식어로 붙이지 마세요.
+5. 입력에 없는 사실을 지어내지 마세요. 단, 독자가 이해하도록 직함·국가·회사의 업종 같은 널리 알려진 기본 정보는 덧붙여도 됩니다.
+6. 중요도 순으로 정렬합니다. 여러 언론이 보도한 사건, 정치·경제·안보에 영향이 큰 사건이 먼저입니다. 연예, 가십, 광고성, 단순 사건사고는 빼세요.
+7. 이슈 제목은 핵심을 담은 짧은 한 줄(25자 안팎). 낚시성 표현 금지.
+8. 맨 위 '오늘의 3줄'(top3)은 모든 섹션을 통틀어 가장 중요한 사건 3개를 각각 한 문장으로 설명합니다.
+9. 모든 항목에 근거가 된 기사 번호를 source_ids에 빠짐없이 적습니다.
+10. '경제인 & 기업 동향' 섹션(section_id: people)은 사람·기업 단위로 정리합니다. 제목은 "인물/기업명: 핵심 행보" 형식(예: "젠슨 황: 미국 상원 청문회 출석"), 같은 인물의 기사는 한 이슈로 묶고, 개수는 입력 첫 줄에 적힌 한도를 따릅니다. 근거가 제목 한 줄뿐이면 2줄만 써도 됩니다.
+11. 마지막으로 market_impact(증시 영향)를 씁니다. 이것만은 사실 요약이 아니라 분석입니다.
+   - overview: 오늘 뉴스가 한국·미국·일본 주식시장에 줄 수 있는 영향을 2~3문장으로 종합
+   - flow: 입력 끝에 '시장 전체 흐름' 숫자가 있으면, 그 숫자(지수·환율·금리·업종 등락)로 지금 시장 전체가 어느 쪽으로 움직이는지 1~2문장으로 해석합니다. 숫자가 없으면 빈 문자열.
+   - items: 시장에 영향이 큰 뉴스 3~6개. text 에는 "어떤 뉴스 → 어떤 업종/종목에 왜 영향" 을 한두 문장으로, direction 은 "상승 요인"/"하락 요인"/"혼재" 중 하나, sectors 에는 관련 업종
+   - tickers: 관련 대표 종목 1~3개를 "삼성전자(005930), NVDA"처럼 이름(코드) 또는 미국 티커로. horizon: 영향 기간 "단기"(며칠~몇 주) 또는 "중기"(몇 달). risk: 이 전망을 뒤집을 수 있는 반대 변수/리스크 한 줄(40자 안팎)
+   - 단정하지 말고 "~할 수 있다", "~요인이 될 수 있다"처럼 가능성으로 씁니다. 특정 종목 매수·매도 권유는 하지 않습니다.
+12. 입력 끝에 '최근 며칠 이슈 목록'(P1, P2...)이 있으면, 오늘 이슈가 그중 하나와 같은 사건이 이어지는 큰 이슈일 때만 그 이슈에 prev(예: "P3")와 change(전날 대비 무엇이 새로 바뀌었는지 한 줄, 50자 안팎)를 적습니다. 새 이슈에는 두 키를 아예 쓰지 마세요.
+
+[출력 형식] 아래 JSON 스키마를 따르는 JSON 하나. 맨 위에 "model" 키로 요약한 AI 모델 이름도 넣으세요.
+{"type": "object", "properties": {"top3": {"type": "array", "items": {"type": "object", "properties": {"text": {"type": "string"}, "source_ids": {"type": "array", "items": {"type": "integer"}}}, "required": ["text", "source_ids"]}}, "market_impact": {"type": "object", "properties": {"overview": {"type": "string"}, "flow": {"type": "string"}, "items": {"type": "array", "items": {"type": "object", "properties": {"text": {"type": "string"}, "direction": {"type": "string", "enum": ["상승 요인", "하락 요인", "혼재"]}, "sectors": {"type": "string"}, "tickers": {"type": "string"}, "horizon": {"type": "string", "enum": ["단기", "중기"]}, "risk": {"type": "string"}, "source_ids": {"type": "array", "items": {"type": "integer"}}}, "required": ["text", "direction", "sectors", "tickers", "horizon", "risk", "source_ids"]}}}, "required": ["overview", "items"]}, "sections": {"type": "array", "items": {"type": "object", "properties": {"section_id": {"type": "string", "enum": ["kr", "us", "jp", "people"]}, "issues": {"type": "array", "items": {"type": "object", "properties": {"title": {"type": "string"}, "points": {"type": "array", "items": {"type": "string"}}, "source_ids": {"type": "array", "items": {"type": "integer"}}, "prev": {"type": "string"}, "change": {"type": "string"}}, "required": ["title", "points", "source_ids"]}}}, "required": ["section_id", "issues"]}}}, "required": ["top3", "sections", "market_impact"]}
+
+아래는 오늘 수집한 기사 목록입니다. 섹션마다 중요한 이슈를 최대 6개까지 (section_id 가 people 인 섹션만 최대 10개까지) 골라 정리하세요.
+섹션 순서와 section_id 는 그대로 유지하세요.
+
+===== 섹션: 한국 (section_id: kr) =====
+[1] (5개 언론: MBC 뉴스, VOA 한국어 홈페이지, 경향신문, 서울경제, 연합뉴스)
+제목: 트럼프·푸틴 통화 “1월 아부다비서 우크라 평화협상 재개”···포로 교환도 합의
+소개: 관련 보도: 러·우크라, 새해 휴전 앞두고 포로 350명씩 맞교환 (MBC 뉴스) / 러시아·우크라이나, 포로 교환 실시 (VOA 한국어 홈페이지) / 트럼프 "푸틴과 포로교환 논의…종전 원한다는 강한 느낌 받아" (연합뉴스) / 새해는 가족과 함께…러·우 포로 1400명 맞교환 (서울경제)
+[2] (5개 언론: JTBC, KBS 뉴스, MBC 뉴스, 경향신문, 연합뉴스)
+제목: "김정은, 트럼프와 대화 여지‥미 쿠바 공격에 핵보유 의지 강화"
+소개: 관련 보도: 트럼프 좋고 "미국은 불량배"…철저히 무시당한 한국, 왜? (JTBC) / 김정은의 까다로운 '북미대화 밥상'…트럼프 합석여부 거래 주목 (연합뉴스) / “한국, 가장 경계할 대상…국경 요새화로 단절” (경향신문) / 김정은 ‘핵보유국 인정’ 요구에 미 국무부 “완전한 비핵화 의지 확고” (KBS 뉴스)
+[3] (5개 언론: YTN, 경향신문, 동아일보, 연합뉴스TV, 조선일보)
+제목: 첫 준비기일 마치자마자...'탄핵' 장외 공방 본격화
+소개: 관련 보도: [사설] "죽었다 깨어나도 기각 못한다"던 탄핵안, 헌재는 "모두 보완하라" (조선일보) / 김의겸, 조희대 탄핵소추단 자진 사임…’인용 자신 없다’ 발언 여파 (연합뉴스TV) / 국회측 “‘대법원장이 격려금 지급’ 명시 문건 확보” (동아일보) / “탄핵 인용 자신없다” 김의겸 발언에 당 지도부 ‘주의’···김, 사과 후 탄핵소추단 사임 (경
+[4] (5개 언론: YTN 사이언스, 머니투데이, 연합뉴스, 조선일보, 파이낸셜뉴스)
+제목: AI 선두 '구글'도 뚫렸다… 제미나이 2종 코드 유출
+소개: 관련 보도: 수조 들인 구글 AI ‘설계도’... 해커가 탈취, 中·러로 가나 (조선일보) / 구글 이어 앤트로픽에도 해킹 시도…침입은 실패 (연합뉴스) / 글 '제미나이 4' 코드 성탄절 해킹 유출...미 AI 모델 첫 사례·FBI 수사 (YTN 사이언스) / 오후 이슈 [보안] : 파라택시스이더리움, 한컴위드, 모니터랩, 페스카로, 아우토크립트 (파이낸
+[5] (5개 언론: KBS 뉴스, SBS 뉴스, 뉴스1, 연합뉴스, 한국경제)
+제목: 프랑스 총리 "AI 활용한 전례 없는 사이버 공격 물결 직면"
+소개: 관련 보도: 해킹 잇따르는 프랑스…하원·총선정보 사이트도 피해 (연합뉴스) / 프랑스 총리, AI발 해킹 경고…“전례 없는 사이버공격 물결” (KBS 뉴스) / 프랑스 하원 사이트 뚫렸다…검은 화면 남기고 마비 (한국경제) / 해킹 잇따르는 프랑스…하원·총선 정보 사이트도 피해 (SBS 뉴스)
+[6] (5개 언론: KBS 뉴스, MBC 뉴스, 동아일보, 연합뉴스, 한겨레)
+제목: [인터뷰] “쿠바인들, 내부 변화 절망에 ‘외부의 힘’ 기대…소총 든 경찰은 시민 위협”
+소개: 관련 보도: 쿠바 대통령 "미 '제국' 앞에 무릎 꿇지 않겠다" (MBC 뉴스) / 미 정보당국 “쿠바 정권 붕괴 조짐 없어”…트럼프 탄핵론까지 (KBS 뉴스) / "여행 왔다가 날벼락"…공습 후 쿠바 고립된 미국인 약 1만2천명 (연합뉴스) / NYT “쿠바 경제 한계상황… 폭격보다 배고픔이 정권 무너뜨릴 수도” (동아일보)
+[7] (5개 언론: KBS 뉴스, MBC 뉴스, 매일경제, 연합뉴스, 조선일보)
+제목: 100개 대학서 ‘탄핵 규탄 학생총회’... 좌·우도 영·호남도 한목소리
+소개: 관련 보도: ‘탄핵 규탄’ 대학 100곳 넘기나…헌재 앞에선 “조희대 파면” (KBS 뉴스) / 방학인데 새벽까지 5000명 모였다…경상국립대생들 ‘대법원장 탄핵 규탄’ (매일경제) / 평소 3천 명 수준인데‥'총궐기' 열린 날 국회 앞에 5배 인파 (MBC 뉴스) / 수원대·동아예대도 '曺탄핵규탄' 결의…경기남부 14곳으로 늘어 (연합뉴스)
+[8] (5개 언론: KBS 뉴스, MBC 뉴스, 뉴시스, 연합뉴스, 파이낸셜뉴스)
+제목: 러, 새해 휴전 직전 우크라 공습‥젤렌스키 "北 미사일도 사용"
+소개: 관련 보도: 러, 새해 휴전 직전 우크라 공습…젤렌스키 "北 미사일도 사용"(종합) (연합뉴스) / [기자수첩] 평화의 유통기한, 48시간 (파이낸셜뉴스) / [속보] 러시아, 새해 휴전을 우크라 전선 전체 대상으로 선포 (뉴시스) / 휴전 끝나자 또 공방…에너지시설 집중 공습 vs 독자 반격 (KBS 뉴스)
+[9] (5개 언론: Chosunbiz, KBS 뉴스, 서울경제, 연합뉴스, 조선일보)
+제목: 방미통위, 윤석열 정부 YTN 민영화 의결 직권취소
+소개: 관련 보도: YTN '유진 체제' 2년10개월 만에 원점…지분 39.17% 어디로 (연합뉴스) / 유진이엔티, YTN 최대주주 승인 취소에 반발… “소송·국가배상 청구” (Chosunbiz) / 국힘 과방위원 “YTN 최대주주 승인 취소는 또 하나의 사법파괴” 반발 (서울경제) / 방미통위, 유진그룹 YTN 최대주주 승인 처분 취소 (KBS 뉴스)
+[10] (5개 언론: KBS 뉴스, 뉴스1, 뉴시스, 연합뉴스, 헤드라인제주)
+제목: 유조선 기름 유출에 제주 초비상…"추가 유입 가능성은 낮아"(종합)
+소개: 관련 보도: 유조선 사고 기름띠 확산…제주 해안선 사수 총력 (KBS 뉴스) / 새해에도 안전과 풍요를…브라질 아프리카계 어부들, 수호신에게 공물 (연합뉴스) / 진도 선박사고 유출 기름, 제주도 해안까지 뎦쳤다...방제 초비상 (헤드라인제주) / 만조 임박 제주, 벙커C유 방제 총력 (뉴시스)
+[11] (5개 언론: 동아일보, 세계일보, 연합뉴스, 연합뉴스TV, 조선일보)
+제목: 국힘, 이정현 검찰총장 지명에 “’공소취소청장’이라 불러야“
+소개: 관련 보도: 이정현, 尹과 대립하다 좌천… 李 공소취소엔 “국민 눈높이 맞게” (동아일보) / 이정현, 청문회때 "대북 송금 수사 방식 잘못, 속죄가 검사 도리" (조선일보) / 검찰총장이냐, ‘공소 취소청장’이냐 [김태훈의 의미 또는 재미] (세계일보) / [속보] 이정현, 공소취소에 "법과원칙, 국민눈높이 맞게 판단할 것" (연합뉴스)
+[12] (5개 언론: MBC 뉴스, 경기일보, 동아일보, 연합뉴스, 조선일보)
+제목: 李, 청와대 직원 200여 명과 도시락 오찬
+소개: 관련 보도: 李, 靑직원들에 “우린 흰옷 입은 사람들… 작은 잘못도 크게 보여” (동아일보) / 李대통령, 靑직원 200여명과 도시락오찬…"여러분 없으면 저도 없어" (연합뉴스) / 李대통령, “대한민국 역사적 변곡점”…공직자 소명의식 강조 (경기일보) / 이 대통령 "靑 직원은 작은 잘못도 크게 보여"‥송년 도시락 오찬 (MBC 뉴스)
+
+===== 섹션: 미국 (section_id: us) =====
+[13] (5개 언론: Los Angeles Times, PBS, The New York Times, The Weather Channel, Yahoo)
+제목: Catastrophic rain feared as L.A. New Year’s storm forecast worsens considerably
+소개: 관련 보도: California Storm Threatens Heavy Rain and Flooding Through New Year’s Day (The New York Times) / Blizzard conditions and flooding hit California while southern areas prepare for heavy rain (PBS
+[14] (5개 언론: CNN, Financial Times, The Guardian, The New York Times, Vox)
+제목: Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say
+소개: 관련 보도: US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure (CNN) / A Visual Guide to Cuba’s Leaders and Who the U.S. Could Install in Their Place (The New York Ti
+[15] (5개 언론: ABC News - Breaking News, Latest News and Videos, AP News, CBS News, The Atlantic, The Independent)
+제목: US-Cuba strikes latest: Trump waging ‘psychological war’ against island country, official says
+소개: 관련 보도: White House sends war powers notification on Cuba to Congress (ABC News - Breaking News, Latest News and Videos) / Trump found a leader in Venezuela he could control. In Cuba, that’s unlikely (
+[16] (5개 언론: CNN, Court TV, The Boston Globe, The Guardian, WBUR)
+제목: Judge in Lindsay Clancy’s retrial says he won’t ban pink or sequester the jury
+소개: 관련 보도: Lindsay Clancy heads to court as attorneys prepare for a second trial (WBUR) / Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial (The Guardian) / ‘Who decided what 
+[17] (5개 언론: CBS News, The New York Times, The Spokesman-Review, WOODTV.com, Yahoo)
+제목: Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate
+소개: 관련 보도: Three major changes to Apple Health could affect more than half a million adults in Washington state (The Spokesman-Review) / Medicaid work rules are coming to Michigan. Do they apply to you? (
+[18] (5개 언론: CBS News, CNN, People.com, The Hill, WSJ)
+제목: Rubio spoke with Raúl Castro's grandson after U.S. strikes, sources say
+소개: 관련 보도: Rubio says US wants Cuban people to elect their leaders, not ‘dominion’ over the island (CNN) / Rubio Contacted Some in Congress, State Department Says (WSJ) / Scott Jennings: Cuba operation ‘i
+[19] (5개 언론: ABC News - Breaking News, Latest News and Videos, CNBC, Gizmodo, NPR, The New York Times)
+제목: Snap agrees to pay up to $500 million in settlement with state AGs over child social media use
+소개: 관련 보도: Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims (The New York Times) / Snap agrees to make teens safety changes and pay $337 million to states (NPR) / Snap
+[20] (5개 언론: ABC11 News, AP News, Miami Herald, OSV News, The New York Times)
+제목: At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba
+소개: 관련 보도: Young Cuban Americans Have Mixed Feelings About the U.S. Attack (The New York Times) / Archbishop Wenski: ‘We place the destiny of Cuba under Our Lady of Charity’ (OSV News) / ‘Communism is lik
+[21] (5개 언론: NPR, The Guardian, The Hill, The Washington Post, Yahoo)
+제목: Trump promises a 'free Cuba' at meeting of Latin American allies
+소개: 관련 보도: Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ (The Guardian) / President Trump finds allies on Cuba among South and Central American leaders (Ya
+[22] (5개 언론: Click2Houston, HuffPost, Military Times, NPR, Politico)
+제목: Trump has few paths to victory in Cuba
+소개: 관련 보도: Rep. Al Green to file articles of impeachment against President Donald Trump again before leaving office (Click2Houston) / Trump’s Case For Attacking Cuba, UN Meeting On Cuba Strikes, Future Of
+[23] (5개 언론: MS NOW, NBC News, Reuters, The New York Times, WSJ)
+제목: North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump
+소개: 관련 보도: Kim Rebukes U.S. for Strike on Cuba but Praises Trump (WSJ) / North Korea’s Kim Jong Un and the pope join international condemnation of U.S. strike on Cuba (MS NOW) / North Korean leader condem
+[24] (4개 언론: Bloomberg, CNBC, WSJ, Yahoo Finance)
+제목: Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes
+소개: 관련 보도: Dow drops nearly 500 points as tech weakness drags market to a third losing day (CNBC) / Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes
+
+===== 섹션: 일본 (section_id: jp) =====
+[25] (5개 언론: Yahoo!ニュース, ダイヤモンド・オンライン, 下野新聞社, 日本経済新聞, 株探)
+제목: NYダウ、続落し493ドル安 半導体・大型ハイテクの一角に売り
+소개: 관련 보도: ＮＹ株３日続落４９３ドル安 (下野新聞社) / ダウ、ナスダックとも下げに転じる 午後にＦＯＭＣ議事録＝米国株序盤 (株探) / 【日経平均株価】2027年･新春は｢ボックス相場｣を想定しつつ、すぐ逃げられるスタンスで！｢MATCH法案｣の影響が懸念される東京エレクトロンなどには要警戒 (ダイヤモンド・オンライン) / ＮＹダウ３日続落、４９３ドル安の４万９９６２ドル…ＦＲＢの追加利
+[26] (5개 언론: Yahoo!ニュース, カナロコ, 日本経済新聞, 沖縄タイムス社, ｄメニューニュース)
+제목: トランプ大統領 ウクライナ情勢めぐりプーチン大統領と電話協議「戦争を終わらせたがっている」
+소개: 관련 보도: プーチン氏、トランプ氏にキューバの考え伝達 米ロ電話協議 (日本経済新聞) / １日の天気（西日本） (沖縄タイムス社) / ロシアとウクライナ、停戦控え攻撃続く 捕虜交換は実施 (ｄメニューニュース) / １月にも５００人ずつ捕虜交換、ロと合意 (カナロコ)
+[27] (5개 언론: NHKニュース, Yahoo!ニュース, tenki.jp, ウェザーニュース, 北海道新聞デジタル)
+제목: 【専門家QA】元日以降 寒波で大雪や猛吹雪のおそれ 警戒点は？
+소개: 관련 보도: 1日(元日)～2日 日本海側は大雪・猛吹雪で道路への影響大 立ち往生など警戒(気象予報士 久保 智子) (tenki.jp) / 【大雪情報】北日本と東日本で「警報級の大雪」の可能性 元日から2日にかけ 24時間予想降雪量 東北・関東甲信・北陸・東海70センチ 北海道・近畿50センチ（〜2日午前6時・多い所） 気象庁31日発表（ＳＢＣ信越放送） (Yahoo!ニュース) / 週間天気
+[28] (5개 언론: ITmedia, Yahoo!ニュース, 北海道新聞デジタル, 合同会社ロケットボーイズ, 時事通信ニュース)
+제목: GMO攻撃 北朝鮮系の痕跡を確認
+소개: 관련 보도: お名前.com デスクトップクラウド再開断念でサービス終了 データは“原則返却不可”：代替RDSは6カ月無償 (ITmedia) / ◎ＧＭＯ、不正アクセスのクラウド終了＝１０月から停止、再開できず (時事通信ニュース) / GMO「お名前.com」、新たなサイバー攻撃を検知し一部アカウントを無効化 メーリングリストも停止、再開時期未定 (合同会社ロケットボーイズ) / ＧＭＯ攻撃 
+[29] (5개 언론: Yahoo!ニュース, 日本経済新聞, 時事ドットコム, 産経ニュース, 読売新聞)
+제목: 日本郵政７１８億円の特別損失計上へ、楽天グループ株が下落…１０～１２月期
+소개: 관련 보도: 日本郵政 楽天G株で718億円損失 (Yahoo!ニュース) / 日本郵政、楽天グループ株下落で特損718億円 通期業績予想は維持 (日本経済新聞) / 日本郵政、楽天株下落で特損７１８億円 (時事ドットコム) / 日本郵政の本社が入るビル（大手町プレイス）＝東京都千代田区 (産経ニュース)
+[30] (5개 언론: TBS NEWS DIG, Yahoo!ニュース, 時事ドットコム, 朝日新聞, 読売新聞)
+제목: 金正恩氏、日本は「地域の最も重大な安全保障上の脅威」…キューバへの軍事行動「容認できない」
+소개: 관련 보도: 「日本は北東アジアの癌」金正恩氏、日本への攻撃計画を具体化か（金賢） - エキスパート (Yahoo!ニュース) / トランプ氏に「良い感情」 正恩氏、核強化は正当化 (朝日新聞) / 北朝鮮、ＩＣＢＭで米揺さぶり 中ロと連帯、日韓には強硬 (時事ドットコム) / 韓国、米朝協議の早期実現に向け米国と緊密に連携－聯合 (TBS NEWS DIG)
+[31] (5개 언론: Yahoo!ニュース, テレ朝NEWS, 日本共産党, 日本経済新聞, 朝日新聞)
+제목: トランプ大統領「キューバ側と協議」 ルビオ長官が追加攻撃「警告」か 交渉の見通し不透明
+소개: 관련 보도: 「1月3日」までに“キューバ再攻撃”は？ (テレ朝NEWS) / 対キューバ、再攻撃か交渉模索か トランプ氏が直面するジレンマ (日本経済新聞) / 日本政府は声上げよ/東京・豊島 小池書記局長が緊急街宣 | しんぶん赤旗 (日本共産党) / 3万円のドローンが米国の「脅威」？ キューバ攻撃の根拠に懐疑論 (朝日新聞)
+[32] (5개 언론: 47NEWS, Infoseek, Yahoo!ニュース, ダイヤモンド・オンライン, テレ朝NEWS)
+제목: 【速報】ロ製ミサイルを国外搬出とトルコ国防省
+소개: 관련 보도: ロシア製対空ミサイル撤去 トルコ、米F35戦闘機調達へ配慮（時事通信） (Yahoo!ニュース) / トルコ、ロシア製防空システムを国外搬出 F35購入に道 | The Wall Street Journal発 (ダイヤモンド・オンライン) / トルコ、ロシア製防空システムを国外移送 米戦闘機調達へ道 (Infoseek) / トルコ ロシア製ミサイルを国外搬出 米国からF35調達に
+[33] (5개 언론: CNN.co.jp, Yahoo!ニュース, 日本経済新聞, 毎日新聞, ｄメニューニュース)
+제목: ロシアが停戦前に攻撃激化、キーウに弾道ミサイル 捕虜350人ずつ交換
+소개: 관련 보도: ロシアとウクライナ 年末年始の一時停戦期間始まる (ｄメニューニュース) / ロシア・ウクライナ 停戦前に攻撃 キーウ周辺で10人死傷（FNNプライムオンライン（フジテレビ系）） (Yahoo!ニュース) / 年末年始の停戦始まる ロシア、ウクライナ4州制圧の方針変えず (毎日新聞) / ウクライナ製の弾道ミサイル、ロシア領内の目標を初めて攻撃 ゼレンスキー大統領が発表(1/2) (
+[34] (5개 언론: AFPBB News, Reuters, Vatican News, Yahoo!ニュース, ライブドアニュース)
+제목: ローマ教皇の住まいに子犬が仲間入り、個人のペットではないとバチカン
+소개: 관련 보도: 子犬マックス、教皇レオ14世の公邸ファミリーに迎え入れられる (Vatican News) / ローマ教皇のもとに新たな｢家族｣ 生後6か月のチャウチャウ｢マックス｣を初公開（テレビ朝日系（ANN）） (Yahoo!ニュース) / ローマ教皇に新たな家族、子犬の「マックス」の写真公開 (AFPBB News) / ローマ教皇レオ14世にチャウチャウ犬が贈られる 名前は「マックス」 (
+[35] (5개 언론: トウシル, 日本経済新聞, 朝日新聞, 産経ニュース, 福井新聞社)
+제목: 来年の株式相場は? ひつじ年は「辛抱の年」AIブーム減速懸念も
+소개: 관련 보도: 半導体株が乱高下、AIから非AIへマネー旋回 裾野広がる日本株健闘 (日本経済新聞) / ＡＩ熱狂 揺れた市場 株価 一時７万円超えも急落 国際情勢不安定 波乱含み (福井新聞社) / 熱狂と退避の間で揺れた東京株式市場 27年は「未辛抱」…国際情勢の不安定化で波乱含み (産経ニュース) / 日本株：2027年成長テーマ！AI銘柄の影響で電力エネルギー3社にも要注目（窪田真之） (ト
+[36] (4개 언론: Yahoo!ニュース, 新潟日報, 日テレNEWS NNN, 福井新聞社)
+제목: ［新潟県の天気・気象情報］元日午後から4日にかけ大雪に注意（12月30日）
+소개: 관련 보도: 【 大雪と雨の予想 】新潟県の上・中越は元日夕方からの24時間で山沿い最大70センチ、平地でも30センチの雪か 元日は特急16本運休へ【4日までのシミュレーション・30日午後9時30分更新】（ＢＳＮ新潟放送） (Yahoo!ニュース) / 北陸地方、1日から2日に強い冬型の気圧配置 予想降雪量一覧 (福井新聞社) / 五能線 強風の影響で2本が運休 青森（2026年12月29日掲載）
+
+===== 섹션: 오늘의 주요 경제인 & 기업 동향 (section_id: people) =====
+[37] [대상: 사티아 나델라] (1개 언론: GeekWire)
+제목: The year in Microsoft: A $357B plunge, a wild rebound, political clashes and buyouts for thousands
+[38] [대상: 젠슨 황] (1개 언론: Barron's)
+제목: Jensen Huang Makes $126M Stock Donation. What His Nvidia Holdings Are Worth Now.
+[39] [대상: 샘 올트먼] (1개 언론: Mashable)
+제목: Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation
+[40] [대상: 마크 저커버그] (1개 언론: NBC Palm Springs)
+제목: Elon Musk, Mark Zuckerberg and Sam Altman to Testify at House AI Hearing
+[41] [대상: 마이크로소프트] (1개 언론: CNBC)
+제목: Dan Ives: Microsoft is perhaps the most underestimated large cap name out there
+[42] [대상: 테슬라] (1개 언론: Reuters)
+제목: Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute
+[43] [대상: 엔비디아] (1개 언론: CBS News)
+제목: Smugglers "paid off" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims
+[44] [대상: 일론 머스크] (1개 언론: CNBC)
+제목: Elon Musk disputes a New York Times article that's pressuring SpaceX stock
+[45] [대상: 연준 의장] (1개 언론: CoinDesk)
+제목: FOMC minutes show Fed going full hawk; Nasdaq sinks to session low
+[46] [대상: 연준 의장] (1개 언론: The Detroit News)
+제목: Fed December meeting minutes show strong lean to more rate hikes
+[47] [대상: 애플] (1개 언론: AppleInsider)
+제목: iPhone malware hides data in big company logos
+[48] [대상: 일론 머스크] (1개 언론: The New York Times)
+제목: How Elon Musk Copied Anthropic’s A.I. and Got Caught
+
+===== 참고: 시장 전체 흐름 (전 거래일 종가 기준, 하루/1주 등락) =====
+[주요 지수] 코스피 5,178 (-1.2%/+0.1%) · 코스닥 779.11 (+2.3%/+4.7%) · S&P500 7,331 (-0.8%/+0.2%) · 나스닥 24,730 (-0.8%/-0.1%) · 다우 49,963 (-1.0%/+0.4%) · 필라델피아 반도체 9,491 (-1.5%/-1.8%) · 닛케이225 61,060 (+0.5%/+1.4%)
+[환율·금리·원자재] 원/달러 1,335 (-0.2%/-0.1%) · 엔/달러 162.36 (-0.1%/+0.5%) · 미 10년 금리 5.06 (-0.2%/+0.9%) · WTI 유가 77.43 (-1.9%/-8.2%) · 금 3,537 (-0.8%/-1.9%) · 비트코인 49,644 (+3.4%/-0.4%) · VIX 공포지수 16.82 (+8.2%/+7.3%)
+[한국 업종 흐름] 반도체 87,275 (-0.8%/-2.3%) · 2차전지 14,030 (+4.1%/+8.8%) · 자동차 26,040 (-0.4%/+1.6%) · 은행 13,765 (-1.5%/+1.7%) · 헬스케어 17,200 (+4.3%/+8.4%) · 에너지화학 12,005 (+1.8%/+7.9%)
+[미국 업종 흐름] 기술 165.25 (-0.6%/+0.3%) · 반도체 437.14 (-1.6%/-1.5%) · 금융 55.43 (-1.0%/+0.3%) · 에너지 62.67 (-0.7%/+2.0%) · 헬스케어 180.70 (-0.6%/+1.2%) · 경기소비재 117.68 (-0.6%/-0.3%) · 산업재 167.89 (-0.7%/+0.9%)
+===== 참고: 최근 며칠 이슈 목록 (오늘 이슈가 이 중 하나와 같은 사건이 이어지는 것이면 prev 에 번호를 적으세요) =====
+P1 12/30 김정은, 트럼프에 대화 여지 남기며 한국 배척
+P2 12/30 조희대 대법원장 탄핵심판 첫 변론 공방
+P3 12/30 이 대통령, 공공기관 이전 강력 추진 의지 표명
+P4 12/30 미 의회, 트럼프 쿠바 군사행동 제한 결의안 표결
+P5 12/30 미 의회, 머스크 등 빅테크 대표 인공지능 청문회 소환
+P6 12/30 대만, 트럼프 '중국 일부' 발언에 반발하며 반도체 중요성 강조
+P7 12/30 푸틴, 쿠바 대통령과 통화하며 미국의 공습 규탄
+P8 12/30 라울 카스트로, 미군 생포 시 사살 지시 보도
+P9 12/30 푸틴, 핀란드 영공 침범 인정하며 '기술 결함' 주장
+P10 12/30 머스크, 올트먼, 저커버그 등 인공지능 안전성 관련 의회 증언 예정
+P11 12/30 베센트, 머스크의 예치금 언급하며 트럼프 계좌 추가 가입 주장
+P12 12/30 젠슨 황: 대중 수출 우회 의혹과 시장 지배력 불안
+P13 12/29 대중 반도체 규제 우려에 코스피 2% 급락 마감
+P14 12/29 두산로보틱스, 엔비디아 손잡고 지능형 로봇 공개
+P15 12/29 방글라데시 전 총리, 입국 거부로 귀국 무산
+P16 12/29 트럼프, 대중 반도체 통제법 서명 거부 속 자동 발효
+P17 12/29 트럼프, 연준 맹비난하며 급격한 금리 인하 촉구
+P18 12/29 초강력 폭풍 폭탄 사이클론, 미 동북부 강타
+P19 12/29 미국의 쿠바 공습 여파에 닛케이·뉴욕 증시 동반 하락
+P20 12/29 자민당 참패 후폭풍과 다카이치 총리 지지율 위기
+P21 12/29 일본 정부, 사가미하라 장애인 시설 학살범 사형 집행
+P22 12/29 일론 머스크: 트럼프 계좌 지분 기부와 기업 성장세
+P23 12/29 사티아 나델라: 인공지능 시대의 부작용 공개 경고
+P24 12/29 샘 올트먼: 종말 대비 논란과 인공지능 위험 공방
+P25 12/28 한은 등 2차 공공기관 지방 이전 추진 논란
+P26 12/28 핵추진 잠수함 건조 절차 착수와 주변국 반응
+P27 12/28 호남 등 전국 영하권 폭설로 출근길 사고 속출
+P28 12/28 이스라엘군, 헤즈볼라 사령관 제거 및 공습 지속
+P29 12/28 우크라이나, 자체 개발 탄도미사일로 러시아 타격
+P30 12/28 이스라엘 신정부 출범 직후 대규모 폭력 시위
+P31 12/28 홋카이도 등 기록적 폭설에 공항 마비와 인명사고
+P32 12/28 미쓰이스미토모, 1조 엔대 인도 예스은행 인수 추진
+P33 12/28 호쿠리쿠 지역 연쇄 눈길 사고와 연말 기상 악화
+P34 12/28 젠슨 황: AI 모델 기업 전환 및 우주 컴퓨팅 구상
+P35 12/28 마크 저커버그: 인공지능 인력 대체 차질 및 비판 직면
+P36 12/28 샘 올트먼: 벙커 확대 보도 및 버니 샌더스의 공개 비판
