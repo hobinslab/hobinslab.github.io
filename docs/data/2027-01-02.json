@@ -1,0 +1,1059 @@
+{
+  "date": "2027-01-02",
+  "ai_used": true,
+  "model": "gemini-3.8-flash",
+  "summarized_at": "01월 02일 07:30",
+  "tokens": {
+    "in": 12685,
+    "out": 5639,
+    "estimated": false
+  },
+  "market_impact": {
+    "overview": "미국의 대중국 완성차 수입 금지 조치와 중동 지역의 군사적 긴장 고조로 글로벌 공급망 및 지정학적 리스크가 재부각되고 있습니다. 반도체 수출 호조는 한국 증시에 긍정적이지만, 미국 국채 금리 상승과 유가 급등세는 기술주 전반의 밸류에이션 부담을 키울 수 있습니다. 투자자들은 통상 마찰의 확산 여부와 국제 원자재 가격 변동에 주의해야 합니다.",
+    "flow": "WTI 유가가 배럴당 80달러대로 5% 넘게 급등하고 미국 10년물 국채 금리가 5.2%대로 상승하면서 글로벌 증시가 기술주 중심의 하락세를 나타냈습니다.",
+    "items": [
+      {
+        "text": "트럼프 행정부의 중국산 자동차 15년 수입 금지 법안 서명으로 미국 내 전기차 및 완성차 시장의 경쟁 구도가 재편될 수 있다.",
+        "direction": "상승 요인",
+        "sectors": "자동차, 2차전지",
+        "links": [
+          {
+            "name": "The Hill",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmlrX19wZlZhaC1KQWttRkF0X2pPcm1DdVV2cnF1UnVsVU5vWXdUMkRwU0hrYUxyWjJuSXNvWE9xZm1SbzdBNEwzWTRUVllVTkpmSHNueTdWdGllSEgwQXNnenloWGc2Y0tvaVpFWjMxRUZGRDkwdWJYNVNpR0IzNnhB0gGHAUFVX3lxTE0tQ0Y5dXZILU9CUzVFUHVWcEoxQWY5aGc2NW92SksyYjROTHZVS0FGNnBkN3FkZ19KTFBhQlR5RzhKTkgwM2VhbVdncHYzb2dyNmg0aUxZUERSMkFxYUxYaG1DYTliSUJwVWdYcWE1QldtZ1NhZEpTNEZzMmFPWnRMaUpGV2t3cw?oc=5"
+          },
+          {
+            "name": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdlptNDdLeWFybzhCajdORDR4SkdiZllBT1hvVzVwMkdRTm1wVjNiWjRzR2lxcVV2WXhEelkzNkVvaER2ekw2R0FSbEN3Y3pkUXB3YUhqLU5WbDNrWURRWV9nOE9PNWo4Z0xhazhSTGh2RVFYc0hNU2ZtSlBEWjBQQktR?oc=5"
+          },
+          {
+            "name": "CNN",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yOVdmQ3pBR3ZGV05fbzh3MkdWSjcyWXdFTlQ0V196ZmZ3ODRfTjlZRjJ3WGR2NHRpSWhFenctblZScVJYU0VmWmw5X09jcFd6c2hzUHdVaVhLaXVSR3VTT2FSZjZucTR5LU9oRkxXVVE?oc=5"
+          }
+        ],
+        "tickers": "현대차(005380), TSLA",
+        "horizon": "중기",
+        "risk": "중국의 보복 조치 확대 및 글로벌 무역 갈등 격화"
+      },
+      {
+        "text": "미국과 이란 간 군사적 충돌 우려에 따른 국제 유가 급등세는 에너지 기업에 호재이나 제조업 원가 부담을 높일 수 있다.",
+        "direction": "혼재",
+        "sectors": "정유, 화학, 항공",
+        "links": [
+          {
+            "name": "한겨레",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbk0tYjJTY2hMZGZwaDEyQXJfQkN3X0FVZ0NCN1JmcjBOUDNWUVRkRjF6bmI1a2RfR09lV214QVhZYXFWNFkwUF9CMzM1RklyRG51T1pySnVyU3Z4NmhGbWIwMm1mVFVZV1JuN2E4TkIyTW80T21iWEREb19BSHlhQWJ3?oc=5"
+          },
+          {
+            "name": "동아일보",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41eTM2SENadEVmcEd6WmFDRDJaZGRKWk5lVy15T0l1YWRDY1JRWl84UEotTkRmS3J3b25aOEtlQTF6TmFTZWkzWkFzTVFoa2tCSkJ3NVdZakEySzBkT3BmYjJYTEwyR2pPTnNobDZuLXBhRWPSAWZBVV95cUxPNVVEOGtYYnBZX09UejZuRjJQeTE2aS1Tb0hMVUVEbXRmWGFwVTJfZTBxN3h0ZjdqYW9nc3ZlRjVUcnROdHFRMFRsX1dLZnFQb2pwWndya3llY0gyUlFyTXlocktBRFE?oc=5"
+          },
+          {
+            "name": "마켓인",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KWlRTX1pINE5IeW5IWFVWWTJyMlJYQ2UwdHoyUThTSjJlcFA3cWJGNmRoWW5kMkJlQ3VEbno5UG55djRpYWpERmxSTWlaRlNmZWllUkx0OHQ0eWVYMWRDc2JrWmN4RXExTW1EcWxRblp1MVU?oc=5"
+          }
+        ],
+        "tickers": "S-Oil(010950), XOM",
+        "horizon": "단기",
+        "risk": "중재국 회담 성사 등 중동 외교적 긴장 완화"
+      },
+      {
+        "text": "한국의 반도체 수출 급증과 글로벌 인공지능 인프라 투자 지속은 반도체 대표 기업들의 실적 개선 기대를 뒷받침한다.",
+        "direction": "상승 요인",
+        "sectors": "반도체",
+        "links": [
+          {
+            "name": "한국경제",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vb3d1VFNPRV90bWJ4S1pNRm42MUU4djQtUnZDeWs2NnNrZVI4T213SmNBX2w5U0ZraUp6STkwV1ZDSWxpVmNJbkVpVkhDSjZyc2NGVTMtTjFEZw?oc=5"
+          },
+          {
+            "name": "KBS 뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMaDNKd3F6aHhzd3B3UGM2SWc1amoxM0tnQnZlbkhfUTM0WW44Z3pXXzRGTWZNVDdTUTBNTW5yTGpRY3R5eXFXcEtVM3gyR19TUkx3ZVltTUtBanc?oc=5"
+          },
+          {
+            "name": "문화일보",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OdWVEb3JUaWdDcXBSSGx2U3R5WnVYSkJibXJTc1NXT3ZHZFROVUVYdVNBVTJSWF8zTW1jRXB3TllERDMyLWVlYmR4dzBWVDM4?oc=5"
+          }
+        ],
+        "tickers": "삼성전자(005930), SK하이닉스(000660)",
+        "horizon": "중기",
+        "risk": "미국 빅테크 설비투자 축소 및 인공지능 수익성 논란"
+      }
+    ]
+  },
+  "top3": [
+    {
+      "headline": "한국 연간 수출이 반도체 호황에 힘입어 사상 처음 1조 2천억 달러를 돌파하며 세계 4위권 진입을 눈앞에 뒀다.",
+      "summary": "",
+      "points": [],
+      "links": [
+        {
+          "name": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vb3d1VFNPRV90bWJ4S1pNRm42MUU4djQtUnZDeWs2NnNrZVI4T213SmNBX2w5U0ZraUp6STkwV1ZDSWxpVmNJbkVpVkhDSjZyc2NGVTMtTjFEZw?oc=5"
+        },
+        {
+          "name": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMaDNKd3F6aHhzd3B3UGM2SWc1amoxM0tnQnZlbkhfUTM0WW44Z3pXXzRGTWZNVDdTUTBNTW5yTGpRY3R5eXFXcEtVM3gyR19TUkx3ZVltTUtBanc?oc=5"
+        },
+        {
+          "name": "문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OdWVEb3JUaWdDcXBSSGx2U3R5WnVYSkJibXJTc1NXT3ZHZFROVUVYdVNBVTJSWF8zTW1jRXB3TllERDMyLWVlYmR4dzBWVDM4?oc=5"
+        }
+      ],
+      "tag": "",
+      "published": "2027-01-01T17:43",
+      "prev": "",
+      "change": "",
+      "ongoing_day": 0,
+      "chain": ""
+    },
+    {
+      "headline": "트럼프 미국 대통령이 중국산 자동차 수입을 15년간 금지하는 법안에 서명하자 중국이 강력한 보복 조치를 예고했다.",
+      "summary": "",
+      "points": [],
+      "links": [
+        {
+          "name": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmlrX19wZlZhaC1KQWttRkF0X2pPcm1DdVV2cnF1UnVsVU5vWXdUMkRwU0hrYUxyWjJuSXNvWE9xZm1SbzdBNEwzWTRUVllVTkpmSHNueTdWdGllSEgwQXNnenloWGc2Y0tvaVpFWjMxRUZGRDkwdWJYNVNpR0IzNnhB0gGHAUFVX3lxTE0tQ0Y5dXZILU9CUzVFUHVWcEoxQWY5aGc2NW92SksyYjROTHZVS0FGNnBkN3FkZ19KTFBhQlR5RzhKTkgwM2VhbVdncHYzb2dyNmg0aUxZUERSMkFxYUxYaG1DYTliSUJwVWdYcWE1QldtZ1NhZEpTNEZzMmFPWnRMaUpGV2t3cw?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdlptNDdLeWFybzhCajdORDR4SkdiZllBT1hvVzVwMkdRTm1wVjNiWjRzR2lxcVV2WXhEelkzNkVvaER2ekw2R0FSbEN3Y3pkUXB3YUhqLU5WbDNrWURRWV9nOE9PNWo4Z0xhazhSTGh2RVFYc0hNU2ZtSlBEWjBQQktR?oc=5"
+        },
+        {
+          "name": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yOVdmQ3pBR3ZGV05fbzh3MkdWSjcyWXdFTlQ0V196ZmZ3ODRfTjlZRjJ3WGR2NHRpSWhFenctblZScVJYU0VmWmw5X09jcFd6c2hzUHdVaVhLaXVSR3VTT2FSZjZucTR5LU9oRkxXVVE?oc=5"
+        }
+      ],
+      "tag": "",
+      "published": "2027-01-02T05:08",
+      "prev": "",
+      "change": "",
+      "ongoing_day": 0,
+      "chain": ""
+    },
+    {
+      "headline": "미국의 이란 추가 공습 검토와 이란의 강력 대응 경고 속에서 파키스탄 등 중재국과의 외교 협상 재개가 모색되고 있다.",
+      "summary": "",
+      "points": [],
+      "links": [
+        {
+          "name": "한겨레",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbk0tYjJTY2hMZGZwaDEyQXJfQkN3X0FVZ0NCN1JmcjBOUDNWUVRkRjF6bmI1a2RfR09lV214QVhZYXFWNFkwUF9CMzM1RklyRG51T1pySnVyU3Z4NmhGbWIwMm1mVFVZV1JuN2E4TkIyTW80T21iWEREb19BSHlhQWJ3?oc=5"
+        },
+        {
+          "name": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41eTM2SENadEVmcEd6WmFDRDJaZGRKWk5lVy15T0l1YWRDY1JRWl84UEotTkRmS3J3b25aOEtlQTF6TmFTZWkzWkFzTVFoa2tCSkJ3NVdZakEySzBkT3BmYjJYTEwyR2pPTnNobDZuLXBhRWPSAWZBVV95cUxPNVVEOGtYYnBZX09UejZuRjJQeTE2aS1Tb0hMVUVEbXRmWGFwVTJfZTBxN3h0ZjdqYW9nc3ZlRjVUcnROdHFRMFRsX1dLZnFQb2pwWndya3llY0gyUlFyTXlocktBRFE?oc=5"
+        },
+        {
+          "name": "마켓인",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KWlRTX1pINE5IeW5IWFVWWTJyMlJYQ2UwdHoyUThTSjJlcFA3cWJGNmRoWW5kMkJlQ3VEbno5UG55djRpYWpERmxSTWlaRlNmZWllUkx0OHQ0eWVYMWRDc2JrWmN4RXExTW1EcWxRblp1MVU?oc=5"
+        }
+      ],
+      "tag": "",
+      "published": "2027-01-01T21:23",
+      "prev": "",
+      "change": "",
+      "ongoing_day": 0,
+      "chain": ""
+    }
+  ],
+  "sections": [
+    {
+      "id": "kr",
+      "name": "한국",
+      "items": [
+        {
+          "headline": "한국 수출 1조 2천억 달러 돌파",
+          "summary": "",
+          "points": [
+            "산업통상자원부 집계 결과 지난해 한국의 연간 수출액이 1조 2천억 달러를 기록해 사상 최대 실적을 달성했다.",
+            "반도체 수출이 전년 대비 세 배 가까이 급증하면서 한국은 일본과 영국을 제치고 세계 4위 수출국 진입을 눈앞에 두게 됐다.",
+            "반도체 단일 품목 의존도 심화와 글로벌 보호무역주의 확산에 대응한 산업 체질 개선이 핵심 과제로 꼽힌다."
+          ],
+          "links": [
+            {
+              "name": "한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vb3d1VFNPRV90bWJ4S1pNRm42MUU4djQtUnZDeWs2NnNrZVI4T213SmNBX2w5U0ZraUp6STkwV1ZDSWxpVmNJbkVpVkhDSjZyc2NGVTMtTjFEZw?oc=5"
+            },
+            {
+              "name": "KBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMaDNKd3F6aHhzd3B3UGM2SWc1amoxM0tnQnZlbkhfUTM0WW44Z3pXXzRGTWZNVDdTUTBNTW5yTGpRY3R5eXFXcEtVM3gyR19TUkx3ZVltTUtBanc?oc=5"
+            },
+            {
+              "name": "문화일보",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OdWVEb3JUaWdDcXBSSGx2U3R5WnVYSkJibXJTc1NXT3ZHZFROVUVYdVNBVTJSWF8zTW1jRXB3TllERDMyLWVlYmR4dzBWVDM4?oc=5"
+            },
+            {
+              "name": "대한민국 청와대",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WEJPTTdvZUJBMGlVOVBKdmRjT1UwSVIwVzY5Tk9KV2RyUERSaU51U0kzZ3J6OUZHZUV0cGtKWVduT3R5dklFT0tqTXhEcC1wR2t4empR?oc=5"
+            },
+            {
+              "name": "주간경향",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wRWRxODViVGswTUZFRGxUMkpNY1NrWnFOOEoxY2hIaHV0Njg2Yy1FN04zSFhyNTh6bkhJTkRycm5GWjRfV2dLeFA1SXlRdnBBYkZkUjNyYWowRVRVV1E?oc=5"
+            },
+            {
+              "name": "JTBC",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lTEFLeTRnamluNS1CQWszSDZlMHVWSUpmNXFqYWV5VVRrakgzWExDX29NeHhyUmZDUWVEN254TzFSUkJPNWVhYm45N3VQVGg5WTFadQ?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-01T17:43",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#1"
+        },
+        {
+          "headline": "조희대 탄핵 찬반 여론 격돌",
+          "summary": "",
+          "points": [
+            "새해 여론조사에서 이재명 대통령 국정 지지율이 35%를 기록한 가운데 조희대 대법원장 탄핵 반대 여론이 59%로 집계됐다.",
+            "여당은 대법원장 탄핵 추진으로 사법 정의를 바로 세우겠다며 장외 여론전을 강화하고 야당은 거센 비판을 이어갔다.",
+            "대학가를 중심으로 탄핵 반대 결의안 채택과 총궐기 예고가 잇따르며 정치권 공방이 사회 전반으로 확산되고 있다."
+          ],
+          "links": [
+            {
+              "name": "동아일보",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rY1dQdnBWSEQ0SG5mM3huZXBkOFNKUTJEdG1YQ0RPcTVlLXFNUHZ4dmxIYlNfbmhDSWpKUkNYVjgyWUI2OHVsa0NCZFhHSWpuczIzQmV3U1BMS2hGRzB3VGJuZmZHOWxYR0dyWm94ZkZISzVMQkdV0gFmQVVfeXFMTURwNGdMdHBoNkZCd05oMzVRSjBpbFdZZzRaaXdHVUduUVNzal9MTk9jenNUbzNVWjFwWjBNZE1HZnJOVHdoeXZLSHpMRFk1QnVYSEtSWnFoTXBjbUJtaTdjNEtFeXJB?oc=5"
+            },
+            {
+              "name": "조선일보",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNanRZazhwUkFyWmcydTU2eDQzU21TNGpvQThDTlFxWUdWRjBRMkIxS0tOWnAzV2xXNDJYNVFZUktqR3h5SXVCZmNxRDZVUUE2ZUtBbkJYMzdRVGw3NHF2THZ3RGN5SVlRUEJtUU5vUmdnaGJNVnZuN1pKN3dVZWNndWU1dXlndw?oc=5"
+            },
+            {
+              "name": "연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8weFFtLWFHY3c3RUgyQS1ZVURiRVBaRW94Wk1lTnZUTUYtVVNaNUJzVk5vN3YwZll3RGVnS083OWNnRzYxckJ2TEwtdzMyRVVvS3JwNHJubG1nSjTSAWBBVV95cUxPY3FKNkxNVVVRblBNSTJxcUZiMmd4dU1WRlE5UDFoLUk3NVphVE9FLXZzR3dQSVpXNGxqWkhFV2ZMNTNaTWhoNXg3TEVaWHJ4N05jVVppdzJBaGh4b3RDQ3k?oc=5"
+            },
+            {
+              "name": "이투데이",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oUFhSM19TS3NJdURhelAzam1uc1BmQmxDdjlrRlJZMFNCekRWalNnX2VPelpwSGFCSjN2MkdvZERWN0s5YW94Sk1scWJhcEJESEtnTQ?oc=5"
+            },
+            {
+              "name": "연합인포맥스",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52NmxXbVgxWTBLLVRiRWVYRXJHT1E4cVptRTd0MkhSOENid2haTkphZHJnYVpRTVVfQmd1U2llMWZaTk9CNlhod2w1d3h3SGRqakNGZFFDLXZMSTUyZkRLNmRzTl92Y08wbjJfaWZCcWQ?oc=5"
+            },
+            {
+              "name": "한겨레",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFMzNTTjdGZG1wejQ4cFZqZXJQSl9BdEdhVnBjOHdhdDR0cU1SWG1FSUpyODc4VXk4Umg0cVpkbEM5dG5RRzJUVHBmdU5wQTZOTDZPNzg3bXpHRUlLaXpZSk1jQzd2TEVOT3ZUMGdnU1g2ejRh?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-01T11:06",
+          "prev": "P14",
+          "change": "신년 여론조사에서 탄핵 반대가 59%로 집계되고 대학가 반대 결의가 확산됐다.",
+          "ongoing_day": 14,
+          "chain": "2026-12-20#3"
+        },
+        {
+          "headline": "제주 해안 기름 유출 방제 확대",
+          "summary": "",
+          "points": [
+            "진도 인근 선박 충돌 사고로 유출된 기름이 조류를 타고 번지면서 제주도 방제 작업 구역이 성산리 해안까지 확대됐다.",
+            "해경과 지자체는 새해 첫날에도 방제 인력과 물자를 보강해 현재까지 폐유 282킬로리터를 긴급 수거했다.",
+            "동풍과 한파로 인해 오염 범위가 추가로 넓어질 가능성이 있어 해안가 양식장과 생태계 피해 점검이 집중되고 있다."
+          ],
+          "links": [
+            {
+              "name": "KBC광주방송",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fa2E5VXQ5eTQ2UUtzQndlZk8zNElFcGNZN3d4NkpnV0dRV1ltYTVQT2YzZWZpeGVNaGFOVUV6eDdhUzJ4VUxaLUljNC1ldmxydEJPNVNicFRvaU52cGVibQ?oc=5"
+            },
+            {
+              "name": "연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XR1cwUWxBMExvTUcyWnlIRXpLUXpqdGNGdVphdFo3bW1abDBzUDZUQ3NJc0l0dklwSnVQRmJvSVZIcGdEZmx6NExSN1RoQkV3WEFjRXRDOVNFb2fSAWBBVV95cUxOZEQ5VHJOaWpJYW5pT0Y3T1dSYk5FQTJmZXR5M2RVYzVPaGhRZXBuRWFuZlFiODNmbTI0VVlabkRidTh3VzM1aEFZWTZqbm02RHQ0Ui1wd1RZTWJpQzYwZE4?oc=5"
+            },
+            {
+              "name": "주간경향",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WWDJ5QkF6djZFZ1FIQ3lWN3RNbENFeElLb0FFdEVtV1NPRXlZeUk4UkVabUVPRk1fbG1PVjlpZXFRcTdFQTUya3lOZFhhWE1sT2FRb0laeDFYSWRiUUE?oc=5"
+            },
+            {
+              "name": "Chosunbiz",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTGdYSE1tOUpyV19udTl6Vy1OVVpQVEh6b0VnbXJrOGZRRm5CNVllWVVpTjA2Yk1sWjZ0RHFUbmVLdDdVbEhtRVZJMVFUZy05NklvZDRwM0x0Mmt4d0xqTjV1UDhVOXNOVVZwS2FYbl9TakdyYzNaTEFSUHE2cXlWelgzTXdVeEhXS0HSAZ4BQVVfeXFMUERXVHFTNDNHSkJETUV1OEFpTU02SFR2bUF5dHE2U3lxbmozakcwTGdTWVRsUU16YmczTHBDWm1JX1FPblcwMHEtbTdkQkFiVFFyRi1LUTRPQ3JHZXpwUVIwbkYtcU9sLXBTdjZMeDRsQ1lDdzJGcXJJSXNIdHpHWlFmS2NkZkxEREJkZFJDLWJ3ZWpYQlBkeE5PRHR3UWc?oc=5"
+            },
+            {
+              "name": "국제신문",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObjRNaDR5Wm10QXFaXzdZMVM4NWVyXy12VjdFWEE2X1plQlN6dXNJLWJ1WHJ6eVBoaGNRTkJXWGJpa2d5RG1kb2dFSnNwY2xSckJqNmxscEI5MmpoS3B2d3dMaXlqa2NTSkg2UXNueEJlZFN4aTEta1B4VTBJZldLZURBX0dQUGM0UVF1RXpn?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-02T06:20",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#3"
+        },
+        {
+          "headline": "트럼프 신년사서 초강대국 지위 강조",
+          "summary": "",
+          "points": [
+            "도널드 트럼프 미국 대통령이 집권 3년 차를 맞아 미국의 압도적 초강대국 지위를 확고히 하겠다는 신년 메시지를 발표했다.",
+            "트럼프 대통령은 미국 경제의 성장세를 자평하며 글로벌 패권 경쟁에서 속도감 있게 질주할 준비가 끝났다고 강조했다.",
+            "새 의회 개원과 주요국 지도부 재편 속에서 미국 우선주의 기조가 한층 강화될 것으로 전망된다."
+          ],
+          "links": [
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBUUNWMzI1bjQwVHk2cW8zVm0tdTBuRlFIaDkzQ3kwOHpiQTQtN3E0WkJuYnBGd1hZT29uMWxVZUpwam1KRWx6eE1Ga2dNbHcxZE8zai1SMksxUQ?oc=5"
+            },
+            {
+              "name": "KBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rOWpEZ01Ya3cwVWt4a2NuRC1RczJRTC14NXNFMGJvRno2VWNHUDU2Z3FTY0xPSG8wZ09vdm1CeGVmbXk5eGktWVZSNE9GVnA4a2pFWVVqVkJ5b00?oc=5"
+            },
+            {
+              "name": "뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BbW9zWllMTnU2MXVsQkVycElRSGM3ZnBabnIxYzB4NGVfZE4yVHpReS11U2V5akIydkphZnYwQkY0WGVWY28xZVUwMlVrZjk1cVZkRjN1emtqaE5jOU9DU2dwOUjSAXhBVV95cUxQNVVPQ1FLa3dPMlVsWkJueWlBekM0U1I0aUp0RkVqSF9wcXBQYmIwTjBwUm9kY1J4RVdXY28xVWk0eUI3SXJ2d2J1VnlJbl9zR1NxRzd4eFdidUQ5ODZiVmwzMElqU19BNkpDQ2VLellzNGdiQ2hvenk?oc=5"
+            },
+            {
+              "name": "천지일보",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyQWxMcnY0RkR2TFl5T181NmNDdVZfX2ZEWEx3UHZtTGRBMEF4SmZPa3UwZDZaeTFiazk0c0lwOFJtZDVRekVoTmFQVm1zcE1mUWY3bEw2Z2dkRW0wVDZpOGFneDJPTnN5UEE?oc=5"
+            },
+            {
+              "name": "SBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTWHF3TWhTN3V4VFdLZ0NSYUpVVk5OM3ZvcXVZZXR5em5wLXBpUUR0bGsyZkkzZmR2VzU3dS1mUngtRXgzcmFuc1otcXNNb3JpV0o3VG9ZQ1lCNDhFWE5MZEFQM1VjdV9DeXc?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-02T01:18",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#4"
+        },
+        {
+          "headline": "우크라이나·러시아 추가 포로 교환",
+          "summary": "",
+          "points": [
+            "러시아와 우크라이나가 상호 휴전 위반 공방 속에서도 새해를 맞아 대규모 추가 포로 교환을 성사시켰다.",
+            "양국 군 당국은 수십 명 규모의 억류 병사를 송환했으며 트럼프 대통령과 푸틴 대통령은 종전 협상 관련 통화를 진행했다.",
+            "이달 중 아랍에미리트에서 종전 협상이 재개될 가능성이 거론되나 전선 국지전으로 실질적 정전 합의까지 난항이 예상된다."
+          ],
+          "links": [
+            {
+              "name": "BBC",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vU3RyS3NMaGNBYm5WQjBrenJHbnRPWXlCcDZyY1JZczJXOHVFbmRfUnRDRXYtdU03SXRfQ2hpMXJVd0k3eURsY3ZvNmVBVWJpU09OaUVNcWZDUGEwOGfSAWNBVV95cUxNQThGNzJpM2Npb1luTjZEMHJrREN6RjhKbkZFcjZaRkJzUjRWNTVBVTB2VEV2M2loZ0tVTFpFMGtHUFJ2a0FVUmRuNmtDSkVvMDF2UGlqcERwSUxzVUY2bXBiV3M?oc=5"
+            },
+            {
+              "name": "연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNEVmX0lOdndvUFZyR0lKb09ScEkxSUpwTUJaRkFfYUt6eEVqX2dKYm5fRm9jY2c5VngxYXZXRzVxcER4Wjd3Q1RZQ1ZHYWtNMWhuaVlIRUZPOU0?oc=5"
+            },
+            {
+              "name": "동아일보",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTRHgwZ19YdDlPMTloY1JKOUQ1S0sxbWxOTlZvdHRmWE1CcVVDVm5wYVZibTRIQldrZXBTV3Bia3lZTjNOdUtVYWNOMDRocjRlOGRQQjNjMVZJZE94bHJ2aWdWX3dOMkh1bmljb28tUmdXT1nSAWZBVV95cUxNZjJzU0p2V3FTWGdiWDlnem9DeXlVQnVOLXQ1TG80OHdzNVpRLTE1ZG1XZElnR0ExamptM3EwVE1YUFFoay1Td1ZzMXpyVUlvSGRiOFZrcjl5OGtaWVpSSE1SSEVmdEE?oc=5"
+            },
+            {
+              "name": "KBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zSUxhaXZXZGVsN0RRM0ozZ3JnMWFvQ2FUcnNnTVBQUHFFZlBib1FNZGZLTDRGanlsLUd2UVJ2ZFVYQUlGTEJnVHBsRjBjUGVPeWpPSGE2UU9PS0E?oc=5"
+            },
+            {
+              "name": "MBC 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzYlNwR0FvdWk2LWZrak8wV3VwUWxXU0lVVXh4M1B0Y1BrR3l1Y205dENNQk1vMGluaE42ek1PdkNoRFJTYnZwaVV5VW1qLW45V0hudVpjZXRxSk1vYVRyalJ6YTZyTmp6T1NvYWZ5WnRHYy1WVWfSAXZBVV95cUxObFktSm83WWZmZjZxU3NkSEJlWDdoVWxEOE1RWG96eW5qWmhBTzdGazVsU2FJaU9DSFJRb3RVejdPX3ZEZkxGc1ZqRGVNUi1xeFFkcWNUbnRjUlF1NFZrdlNvbmZBUFRubnZtcWtJeVN0bjZQVWh3?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-01T13:01",
+          "prev": "P3",
+          "change": "새해 휴전 속 추가 포로 교환이 이뤄지고 아랍에미리트 종전협상 재개가 논의됐다.",
+          "ongoing_day": 3,
+          "chain": "2026-12-31#1"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국",
+      "items": [
+        {
+          "headline": "중국, 미국 자동차 수입 금지에 보복 예고",
+          "summary": "",
+          "points": [
+            "트럼프 미국 대통령이 중국산 자동차 수입을 향후 15년간 전면 금지하는 법안에 공식 서명했다.",
+            "중국 상무부는 즉각 성명을 내고 미국의 일방적 보호무역 조치를 강력히 규탄하며 상응하는 보복 대응에 나설 것을 경고했다.",
+            "전기차와 배터리 공급망을 둘러싼 미중 통상 갈등이 자동차 부품 및 원자재 전반으로 확전될 가능성이 커졌다."
+          ],
+          "links": [
+            {
+              "name": "The Hill",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmlrX19wZlZhaC1KQWttRkF0X2pPcm1DdVV2cnF1UnVsVU5vWXdUMkRwU0hrYUxyWjJuSXNvWE9xZm1SbzdBNEwzWTRUVllVTkpmSHNueTdWdGllSEgwQXNnenloWGc2Y0tvaVpFWjMxRUZGRDkwdWJYNVNpR0IzNnhB0gGHAUFVX3lxTE0tQ0Y5dXZILU9CUzVFUHVWcEoxQWY5aGc2NW92SksyYjROTHZVS0FGNnBkN3FkZ19KTFBhQlR5RzhKTkgwM2VhbVdncHYzb2dyNmg0aUxZUERSMkFxYUxYaG1DYTliSUJwVWdYcWE1QldtZ1NhZEpTNEZzMmFPWnRMaUpGV2t3cw?oc=5"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdlptNDdLeWFybzhCajdORDR4SkdiZllBT1hvVzVwMkdRTm1wVjNiWjRzR2lxcVV2WXhEelkzNkVvaER2ekw2R0FSbEN3Y3pkUXB3YUhqLU5WbDNrWURRWV9nOE9PNWo4Z0xhazhSTGh2RVFYc0hNU2ZtSlBEWjBQQktR?oc=5"
+            },
+            {
+              "name": "CNN",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yOVdmQ3pBR3ZGV05fbzh3MkdWSjcyWXdFTlQ0V196ZmZ3ODRfTjlZRjJ3WGR2NHRpSWhFenctblZScVJYU0VmWmw5X09jcFd6c2hzUHdVaVhLaXVSR3VTT2FSZjZucTR5LU9oRkxXVVE?oc=5"
+            },
+            {
+              "name": "Yahoo",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcmpWQURqR0UzWEJEWXgwdURRaVFXWW93aEZnaFowSWxIUmU2OVltRnV2dkpVOG5nbWY3aFZSUzhuZ203R1dVZnh5NE13QV9ZakI2THM3YVpPdlo4NjZXZWpVS3R1UVh4bFJCVEFjeEZ6ZVROOUkxSm93NGNibFFtay1GaENNOVJzdjc3cmhDVDMxRmpk?oc=5"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YREhraWRfVHhKaG43bEVFZC1UbVlGT3E5WkpDQjM2UmJGaEZ6dVhjOVRuM20yd0xSTm4ydm5sc1ZWdVhnQlhPYVlGczA0UE8weXZESl9HQnNWalhsdDkxbWJkV1VGd0hfeUQ3dXhCNkZkOFNNMVBfMlRpcFdHSDQ?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-02T05:08",
+          "prev": "P6",
+          "change": "트럼프의 15년 수입 금지 서명에 중국 정부가 공식 맞대응 조치를 예고했다.",
+          "ongoing_day": 2,
+          "chain": "2027-01-01#9"
+        },
+        {
+          "headline": "미국·이란 군사 충돌 위기 속 중재 모색",
+          "summary": "",
+          "points": [
+            "미국의 추가 공습 위협과 이란의 보복 경고로 중동 내 군사적 긴장이 최고조에 달한 가운데 외교적 중재가 추진되고 있다.",
+            "이란 외무부는 파키스탄 등 역내 중재국들과 다음 주 연쇄 회담을 열고 대화 재개 조건을 논의할 예정이라고 밝혔다.",
+            "트럼프 대통령이 군사적 옵션을 배제하지 않고 있어 중재국의 외교적 조율이 긴장 완화의 중대 분수령이 될 전망이다."
+          ],
+          "links": [
+            {
+              "name": "한겨레",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbk0tYjJTY2hMZGZwaDEyQXJfQkN3X0FVZ0NCN1JmcjBOUDNWUVRkRjF6bmI1a2RfR09lV214QVhZYXFWNFkwUF9CMzM1RklyRG51T1pySnVyU3Z4NmhGbWIwMm1mVFVZV1JuN2E4TkIyTW80T21iWEREb19BSHlhQWJ3?oc=5"
+            },
+            {
+              "name": "동아일보",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41eTM2SENadEVmcEd6WmFDRDJaZGRKWk5lVy15T0l1YWRDY1JRWl84UEotTkRmS3J3b25aOEtlQTF6TmFTZWkzWkFzTVFoa2tCSkJ3NVdZakEySzBkT3BmYjJYTEwyR2pPTnNobDZuLXBhRWPSAWZBVV95cUxPNVVEOGtYYnBZX09UejZuRjJQeTE2aS1Tb0hMVUVEbXRmWGFwVTJfZTBxN3h0ZjdqYW9nc3ZlRjVUcnROdHFRMFRsX1dLZnFQb2pwWndya3llY0gyUlFyTXlocktBRFE?oc=5"
+            },
+            {
+              "name": "마켓인",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KWlRTX1pINE5IeW5IWFVWWTJyMlJYQ2UwdHoyUThTSjJlcFA3cWJGNmRoWW5kMkJlQ3VEbno5UG55djRpYWpERmxSTWlaRlNmZWllUkx0OHQ0eWVYMWRDc2JrWmN4RXExTW1EcWxRblp1MVU?oc=5"
+            },
+            {
+              "name": "경향신문",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GRHN2UnJfOEJNV01qT3hJb2dNS0NYOHI0V1dzRE4tQ05uUy1rc1czMndFMnlWYlI3bnNKcktBWWdHeGNEaS1qZkxwOG1GWTRYajVONm0zenoxd9IBX0FVX3lxTE1IclJUUFctX1RSVzBveV9xbTJXU1B6LUFUaGctbjlPV1BlUy1ULTBYN0ZPanZPWXN2RVdrbXNTeGM4TENjN29qTzJhM1hEcnNMdmI3UEgyb0MxcGZKdzRz?oc=5"
+            },
+            {
+              "name": "조선일보",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFlGSW9XcWhEUmdpMnpQQzE0NEpJUUNhZnRRTXRjTHhrOFdYOXd2ajlndUNyNTlra3JxQXhpLUNNeFJPSUJHYnB5eXNQWFZmTnZyN25GTWpVZkJ3RG1nd2h3T09oM1lWcFBmQzN1UDA1N0VMQjlHeWZILXR4YUp0am0tRHM?oc=5"
+            },
+            {
+              "name": "AP News",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-01T21:23",
+          "prev": "P1",
+          "change": "군사 긴장 속에서 이란이 파키스탄 등 중재국들과의 회담 계획을 발표했다.",
+          "ongoing_day": 2,
+          "chain": "2027-01-01#1"
+        },
+        {
+          "headline": "캘리포니아 겨울 폭풍·토네이도 강타",
+          "summary": "",
+          "points": [
+            "새해 첫날 캘리포니아 남부 지역에 기록적인 겨울 폭풍이 몰아치며 로스앤젤레스 일대에 토네이도까지 발생했다.",
+            "일부 지역 강수량이 18인치를 넘어 침수 피해와 대규모 정전이 잇따랐고 산간 지역에는 수 피트 높이의 눈폭탄이 쏟아졌다.",
+            "로즈볼 경기 등 주요 신년 행사가 취소되거나 연기된 가운데 주 정부는 추가 산사태와 침수 위험에 비상 대응에 나섰다."
+          ],
+          "links": [
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5"
+            },
+            {
+              "name": "KTLA",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sLVJJaEpFQjc5RGtvbGpKNU1acmxNd3BoZVJMZk5wUlFFeXBwQ0diRGtoNnlESHNHRHVEZVo0Q0VHSnBKTVVLVy1oQm5NbDhmLW1Ob1dqQXNtWlMzdC1JTElYYU50OWRQbWRGbmZSSzFkeUF5Y29B0gF8QVVfeXFMTjFDWS1UY1l4aDN1c1BxbkVOcHJtOVVhcDJoWGVsZTdHSjVOZHFvYjZraGJsTnlqZFdHYlVyMDMxTjU2TDktYWZHTTNkeEExcjNZUTlPZS1oZWdTNzdGMVROdGdxYXdZdXBBSXc2OEN1alJjX19DRlZsU09CZg?oc=5"
+            },
+            {
+              "name": "NBC Los Angeles",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDE2R1d3bnI2TnZBZ0dvMjZwb1JSM0RYTW1SeGRnZ04yZ2l3Tlp0N19xQXMwZ2l1Ml93U2VHLTViOVRqTFZ3WDVsVGFiOGR5bVlsTnJtZjAxOTZYMTh3YWFxM1dpY0V3d3FhbVpaZDBnZXM2Szd2azRUT2Y2bGg3Q2k3YzRqMVVRZFZLZHJESkVnYVI1b2Fmb9IBoAFBVV95cUxOUXVvZGRTb3lVMTNhaVg1U253SVVTVlZFVm5yQkE4V0JkWDA2U3JJZ1pIQS0yQkE5WnZ2ZDUyX3BsS3pMT1FaMmxsenJNS1Z1Z2VHMVZvWi1xVjRqVVVXRE5FR3A5SkJRNzJMb2NlN1JVRU85UW0xX19NNEFXTDh2MGxacllrbGU3c081Vzh6N3ZjRjF0dWxMTzgyVjZwTU85?oc=5"
+            },
+            {
+              "name": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1FZWi1tQzBsN2I3N1BLOW1vNU5EdF9weV85QmhHUDJnODhpcEp2d2k5dmRoLWhlZXRZNTY4V3RiMEFpZVpvX1B5VWpPRVBrVWFBMGdLejRTQmY4VkZIVklBSHJSSzlQTzRheEU4Q1Yxa3E1TVZweDNpT0hWRm4xeDY0VkI1ZGNKQk9uNjFNMVpRd0hHLWpHbVdqeXpNQdIBowFBVV95cUxNajY1emZQOUZmRHpycjExZ05mT0hiQmc5VUVnWTJYZ2pOWFBsOEtIU0dfZHU5TXY0cElGQzlUUnItZjUzY1R6UDVfd094SXRtRFotY0ZSSEdqM3NxNE8zdGlOZHJvM0liX3ZoelNfaGVDOUFGWlQ5TVhPZGpYTm9sSFFCMDFISl9IVExZMGNsN3dTaW9Ja3NkNXhPMGg2ckR2d3Rj?oc=5"
+            },
+            {
+              "name": "Los Angeles Times",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ29tRllqVjJNbG5MZ3VLQ2VvZmhBc2JQTlhhZEdpdVRSRENOdlZULUg5cUFDV3FfZlZzLVNQc0NVRlhJTkNRX1VzQklINzdNLUVpQlJDblphOFBjem5RNXhVVFdTLUxHYmJVSFhZOC1Xa2g0Y1FWMlNmRnF4WWJxNnRHRm9mMXFXU0tDSHVrUDBneWtKTU1KeEpkTG1SbDJHMmprZmZ5NF9VempxYmdhN2ZUX3c5NmoyM29BalZVTmVTQ29L?oc=5"
+            },
+            {
+              "name": "BBC",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xU3MwNFBNLXZVSU9mMG4tNWNHRm9PV3k4bHFOcHdvb2c5dVM5aUV2Z0RteUpMYks0a3VFVVRwdkp1X1l5SXJUV3loc0hxYS1mUmRKeXM1SThCMms?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-02T01:37",
+          "prev": "P18",
+          "change": "폭우와 폭설에 더해 토네이도까지 발생하며 정전 및 침수 피해가 확산됐다.",
+          "ongoing_day": 3,
+          "chain": "2026-12-31#9"
+        },
+        {
+          "headline": "캘리포니아 대법원, 사형수 감형 제동",
+          "summary": "",
+          "points": [
+            "캘리포니아주 대법원이 개빈 뉴섬 주지사가 추진한 사형수 대규모 감형 처분 신청을 공식 기각했다.",
+            "법원은 사형 집행 정지 및 감형 절차에서 사법적 심사와 범죄 피해자 권리 보호 원칙이 우선되어야 한다고 판단했다.",
+            "주지사의 사형제 폐지 정책 추진에 차질이 빚어지면서 미국 내 사형수 처우를 둘러싼 법적 공방이 재점화됐다."
+          ],
+          "links": [
+            {
+              "name": "The Washington Post",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUxTQ25EbngyM0FCOTFRdFQwNmtVd0JzNEMzMHRNdWhwdDNEb0lmSUlPVklTZU5GSG1NVXFYMG8yd2Y5WlVsSEJwZ2JIUlNxQ3pVN2RMeTBzLW13ZWRUSHQ3Rm9lNDhzS0VSTTg4LV9rRTJRR0Qwcld2RkhqR1dkMTdhWUN4SzVscWFKMW1tWDVXY19IS2xlUFRwekZXa2E2d1RKZmRKY0Zsc1lMbEdZbGpR?oc=5"
+            },
+            {
+              "name": "KCRA",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1dQUXpBajZlR0JGRWVmMHFDTmd1UF9VcHhQaWk5UF9YTW9QQ3hscU1sRF9TZFNGa1RNamtEc3hJQ1pLZk11alhUQXk2cHpfMFJTRWg5VnAxQUppQmMxcExwdjdGeTh3b0VRSERRRGxHWTN1aEVDc3lBODFEV2pJd0FheTZmTERsUmYwM3lJblpSRjdRUjF3b1VsYUVlS3JJ?oc=5"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSTRtX3c4TndvTUg4OUloeEZaMFVmNmJSdGJETkVRdEZkSk5HRWc4eFJSWWxGOThDTUFobTBSNHVaT1ZBYzlmY3VmLWJMdGlRVDRDbFFBM1ZtRjJUS0tidmlzMXZobk9FZVdveEZEbU9YeEx4SVlZamV3a0ZVM1JfV3lUSzFIaG1xYTVpQUx2LVlQM3dvODY3bTZyTS16c3EtYlctWTJZY3JoV0k4c21NTElfNA?oc=5"
+            },
+            {
+              "name": "Politico",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWko3a2ItM0VVQUloRm9EcW9aSDVHb3ZDWkhKMDRhR091UVppUEEteDhaNWhjMG9Fcmk2djBoZHpyby12Q2ZqanZjYXhnZjAzOUVaWmMtZlptLUxfa0hpaXhqdWNSOHFjTFJtWmNxR25XZGl0U1VrMTFkZkNvWnBBTVRnZllRN2poTTlDa0NXS19FcEQyRlMzN1hPMExTQnl4T0oxTzlJQ2R1dw?oc=5"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU2lyS0V4YzF6WU5WOXMtd05KYjZvS0JscjU3WXpsZ1I4M1FSMnlwOG14eDkxNGFkbm5GaFlJa0VOMkFYSWljYTNDWlQyWGtPQWpIYUFtMDY4d3BTXzhEMVBVNmJHMmt5bTRSdWZCTDBsVmRuWENIZE96UUxqY19yb2VuNjhtcVRxV0lrNEdSaE0?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-02T05:44",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#9"
+        },
+        {
+          "headline": "뉴욕 맨해튼 화물차 폭발로 8명 부상",
+          "summary": "",
+          "points": [
+            "새해 첫날 미국 뉴욕 맨해튼 이스트빌리지 도로변에 정차 중이던 소형 화물 트럭에서 원인 불명의 폭발 사고가 발생했다.",
+            "폭발 파편이 인근 거리를 덮치면서 현장에 있던 시민과 행인 등 최소 8명이 다쳐 병원으로 긴급 이송됐다.",
+            "소방 당국과 현지 경찰은 테러 연루 여부를 포함해 차량 내 적재물 및 기계적 결함 여부를 다각도로 조사하고 있다."
+          ],
+          "links": [
+            {
+              "name": "NBC News",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZVU3cGVyblJQVERUbGZBRDF3VncxenBXUUxsVTFPLXp6QTZOSnY0aVdQMnh4QmtmNExXZEM3QlVQVktGRWJPMzRTc2RyZ3luNm56aFVjUXE4cVB3YnVQS0ttMDRKc0JoUFdJWWVnMlJUR2t0MXRFcnlzekVkdWoyMW1CMHE0XzZacmItSkszUDVHVVJ1R2ZvZU5QWQ?oc=5"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQnE1Z2ViT082RkZwbGFZZ1RlUmIwV3NjQ2daYzJNQ1BuOHdQbGs0LXFNT3JNVzN6Vk9oTVFtMWRGWGhSc0NiNFhmakVUNGN3ZmJIU1FFcTJyQUVmV0Y1aTRwa3RmQm9uZmlhT21GSDBKVkR0amhTYjZBZVV5OTBSemRFdFZEZHRz?oc=5"
+            },
+            {
+              "name": "Fox News",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSGl0cGdVajUwb3p3SFhaZ181T1lHUWhlZXVlVGhmTndRUUVZWHJvVEV4RGNtRTVrLUY1WVdpMEdoV2d6MzlqejlHcFBtUnhuUDRfbHN4VVNvc1dBNTYwZXlhNjFLVllGeUpUSTBJOVZtTXA1TUZtSDRycWVlaS1ZMjJiNUlyZUFWeTZmZ1RKeFc3Wnp6aEE?oc=5"
+            },
+            {
+              "name": "FOX 5 New York",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1Y3bG1MR1h1Wkp1aDc2OUxTX3RsZ05MMTZpSldwSDBOQXZSa0RhMkRTMzgzQUlkZUNMNFpWRUluUHFFQVR5NE1UMU9faG9GOU1PZGRQUlQ2X1Z0TkttZFBIWkNfTVVfc2F2NDBlNFZ0R1RGN1hoc0xJbE9uWEM1VWtiNFVtcTFzR0l4NWtVR2RXd25udkZIcWlHYTMtNEJ5Z2VEMVR0WktjbzZpNWkwM1BJWlpPOGxENGp3VFpXN29NZXM20gHKAUFVX3lxTE5xSnRSZFhDaGdZZ204NmQxdHhMRUFybnJqYjAtNjRLYmV4TXNrbF9LRzBTUDBQMWt6anZyb1VCX1NMSWlZV0VwNl9LUktIODNzTkIwd2VIZTRsTUV4bV9JWjBlUDUwQjlXMldiaE9CQWlGMU1DU2xwczVodkg2Sy1NejE0YThwVlE5X3lhT3NFekNxWHFyNEZOdUtjTmk5VmZ2M2x1UEpmYlk3bmdMTTJEUEI3VjcwNVJEYzRncTJRTFB3dWtTdmlaWUE?oc=5"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rOUxJcjVsdEpWc1NkZEEtV2ptOE1YSkhiVmNLalgxUVAwMEp0V1FsS0k3LVBSc3VSbTVYM1lxYW1aZDl6TURWWEdPbVBUMTI4cUVmellVdlhPRmpUQm9lTW9uVjZHdnB1VnFmR0dNalROeUNC?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-02T05:08",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#10"
+        },
+        {
+          "headline": "영국 청소년 담배 판매 영구 금지법 발효",
+          "summary": "",
+          "points": [
+            "영국 정부가 2009년 1월 1일 이후 출생자를 대상으로 평생 담배 구매를 금지하는 세대별 금연 법안을 시행했다.",
+            "유럽 최초로 도입된 이 법에 따라 올해 만 18세가 되는 청소년부터 합법적으로 담배를 구매할 수 있는 권리가 영구 박탈된다.",
+            "흡연 관련 보건 재정 부담을 줄이려는 조치이나 개인 자유 침해와 암시장 형성 가능성을 둘러싼 찬반 논란이 여전하다."
+          ],
+          "links": [
+            {
+              "name": "CNN",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oblhJdXExWFRxdmZ3dWg3YS1LalhERFZKX3pnX203aEJLZTc0dVNCcUFaNjJEdEFwLW1sRUJCMDFaRE93Q0Fna2xQRHVqaVY0M21IdmdMVjc1RjBuRUJFOEZXaEdWZm4ybW44VzlOd0xlYk9N?oc=5"
+            },
+            {
+              "name": "PBS",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZk50M2ZnMmtoeDBhRWF4SGhYanRSV0NUS2xLdUtJWHgzMGU5eERfUlQ3UGlNTmR2Rk1tQ3J4Rk80SDhYRnhtc0M1TmhUaWFUeXhna3RwUHpZdXladWtQclBORTZCRVdrT3MtMWZQemQwR2FibnpLeUMtOXZoMTBzTC15REVRUW1HTmNFMm9XRlI2Snh5UkxyWmZ5bi12Q01kWGIxNQ?oc=5"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN081WDVjd2MwbUs5V01zdGFrOFFjUnpEQWZIRTVxZGtYc3ZhLWJxM19Hb1l1U3ExR3AtX2g0WENfcy1rNnRCWlN1REFhNFVoUnduYzNPTndVTzdxTF9SSFUzRTQ4Mk81RnFVbTlmanNIN1IyRlU5YWJGQWNFQlNoQw?oc=5"
+            },
+            {
+              "name": "BBC",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rM3Y4elNCN3ZkZGV1WHl1MmFGTGpSU2xtZ2JDQlBmb2dRUERXYmlQZ2RqS1dRU3NYNW5IUEV1NGVlSUxuWkFWNFhZenJTRVJIWXJTSVlSWVBtRWM?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-01T23:00",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#11"
+        }
+      ]
+    },
+    {
+      "id": "jp",
+      "name": "일본",
+      "items": [
+        {
+          "headline": "일본 열도 신춘 폭설에 고속도로 차단",
+          "summary": "",
+          "points": [
+            "북극발 한파 영향으로 일본 북서부와 호쿠리쿠, 기후현 산간 지역을 중심으로 최대 100센티미터의 폭설이 쏟아졌다.",
+            "도로 당국은 대규모 차량 고립 사태를 막기 위해 도카이호쿠리쿠도와 간에쓰도 등 주요 고속도로를 예방적으로 통제했다.",
+            "연휴를 마치고 귀경길에 오르는 차량과 신칸센 등 철도 운행 차질이 주말까지 이어질 것으로 예상된다."
+          ],
+          "links": [
+            {
+              "name": "岐阜新聞デジタル",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqTmU2RHlNVUE5MnlkOGRnQUg1UDBWN2RIMkJZT0ZfR0pmNzVJcGluNTlMUDVQQXpMVXhlb0NvSDhUaklmTzJSTV8xMGhDQjd4ekc3ZUFn?oc=5"
+            },
+            {
+              "name": "Yahoo!ニュース",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xb3E5U1BqZ2h5b2x0dWZrcnpVVXRaelJKekI4TXVrQ2tRRkdjbmdBYWFfZ0hQT3Q4VlFqOEVJbTU2Z25OcGVkbTFfWFZRQm83Z3NCcmVrcnBpQXJieW9nUmk4RUR5UVYzMjgtR29Lckl6QmNPWGgxeWlnUTZVbFU?oc=5"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jdDRvSVVxQXNnNVBnUFczUzhtNDl3Qkt4blJhUmdkNk5pUHZWanJJTWU5N2lBTGdrT21RSWVpTnQtekVDMVBtQVo1akh2QQ?oc=5"
+            },
+            {
+              "name": "tenki.jp",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xV0Z2RlN6T1lQZ09vMURnTzdkbHc0clVaZEVFdXJadFNEV2xLdlFoSlBZUlBIOHFqN1JMVk1DNnJZTnhrYkhDZ3J4d1Mxck5JLUw4Q2o4YmE0MjQ3SDNKeDNrLUhvSXkzR243aXpn?oc=5"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kQ0pLb3ZJMXVjRkFWbGJxenhTMjBUN2pyc0NQZmRuZTJSeEFodU5QcmpoSGhiNV92aG1iWGdzRXg2Mm1RRlY3MWFlOF9udHIyNFVEbGNZQlgzdw?oc=5"
+            },
+            {
+              "name": "ケンオー・ドットコム",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8tRXgyTTZweEFaS3hIZXVrUnpDNXNWMXplRlFzQnpXZlliNU9jeXFRaEpCTFM3M2JSaTEtTzFqNjhjcmY1SE11NWZR?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-01T20:17",
+          "prev": "P7",
+          "change": "호쿠리쿠와 기후현 산간에 100센티미터 폭설이 예보되며 예방적 통행 통제가 시작됐다.",
+          "ongoing_day": 3,
+          "chain": "2026-12-31#13"
+        },
+        {
+          "headline": "중국 국가안보 규제 담은 인공지능법 공개",
+          "summary": "",
+          "points": [
+            "중국 정부가 국가 안보를 위협하는 정보 생성을 전면 금지하고 기업의 안전 검증을 의무화하는 인공지능법 초안을 발표했다.",
+            "법안은 인공지능 기술이 인간의 제어 하에 있어야 한다는 점을 명시하며 기술 발전 촉진과 엄격한 내용 검열을 동시에 규정했다.",
+            "미국의 첨단 반도체 및 인공지능 규제에 맞서 데이터 주권을 강화하고 연내 최종 법안을 통과시킬 방침이다."
+          ],
+          "links": [
+            {
+              "name": "産経ニュース",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IYmVwVkk0cFpEeWYwVDJHaXhleFRsMXBhRlFTTy1WNHBYd2F3em9tLXkyM0hwQXlYOENyZFBLTVhvT0JnVjhXUnp6VkZnRDEtajVTWlZCd1VPUHJ5Y0xhN3lZUW9SOGFLYXNWamtnU0VCTENWR2c?oc=5"
+            },
+            {
+              "name": "沖縄タイムス社",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0teGd3UHZQY21pUDRDY0pnYW5RS3N5VmhiR1V1V1pEVjhpTXpFYnFNUFNJTlNKNW1oWHpVM0RqVERzemw2ZXp5aUxrRnIxZEYyd2c4VUVPamxxX29WYUE?oc=5"
+            },
+            {
+              "name": "カナロコ",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBORFNOd1V5U0lyZnQ3eTNjN05QeGdwZnE3ckYwbEhmcmUtSE5IVDhLdHk2NHFzTDdFM0JaNkNESi1yZU8yVEtyM2tmbWFrb2ZMcnFkRDhKd0d4anhqMEhSdFhLUXU4ellZZFZpcUNRTVQ?oc=5"
+            },
+            {
+              "name": "Yahoo!ファイナンス",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTVrYnFSRTRQaERlWUw0NzVNVG81aC1COTZ3Sndsa25nU0c4SnMwU1d1TUtZcFlsc3o0SXBTX1lZU1JLTmpCMnpoYVNjLWxpWHlORlBkYlltamxBaWhzSnlPV1hmOV9jTmFRay0zV0tvMU1td1hhTTBhODg5dkFFNVExTWJxR2s?oc=5"
+            },
+            {
+              "name": "北海道新聞デジタル",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU18xbDdkekpHNzVua3ZXX0ZranBsQWE0S1FzYW1Eb2FBN1JpMlRWY1RtQXZSbmwyUnc0T2ZNZFYwRzgwUGtHX3BDd3F4R2VMMTB6UGRPVTNKMEZZSWc0RWx6MXhTOENwVGJqR2RoT3FUaDcwTmhWUGIzUzNrNkpNdHAyR0lLMFN1?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-01T19:05",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#13"
+        },
+        {
+          "headline": "라울 카스트로, 미 공격 후 첫 성명",
+          "summary": "",
+          "points": [
+            "라울 카스트로 전 쿠바 국가평의회 의장이 미국의 군사 공격 이후 처음으로 신년 대국민 메시지를 발표했다.",
+            "카스트로 전 의장은 국가적 위기 상황에서 전 국민이 단결해 외세의 압박을 이겨내자고 강력히 호소했다.",
+            "트럼프 대통령이 정권 퇴진 가능성을 시사하고 미군 추가 군사행동 우려가 지속되는 등 카리브해 긴장이 이어지고 있다."
+          ],
+          "links": [
+            {
+              "name": "読売新聞",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vNXd2VDh6LXQwUWkwNGx2VHBjYUl1dTJVdkxIQjdiZXhOWFI4RHFmWm1Ia0ZSRjNsU1RYMU05cm1TSmw4bEpmQ0tTU1lkb01rS0VwRE80VFNnM2dFWXpXVTlR?oc=5"
+            },
+            {
+              "name": "Yahoo!ニュース",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11em1nSGFtcFdfUGxGOHpmN0d5eEtlVGl5TnpyUVFMeHNBR1hZNDFwRlowSnhSYUl0SU5DZG1tVTFnV0kyRTVIVmZUQlFxcUlwZWNJeEZqXzJNR0lLbGdySmRIcGdhUU9adllWOVlPUmZMVVZOWnRGQWh1WFB0U2M?oc=5"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45VWczdUsteVVVc1JyRFV4UGkwZXdzT2t5MEN4aVA5aGVFSWZkczZsTnZGdXB2ZzVlM1ZIMDVycWpjV1d0OEZhcjNJRmpzMFJ4SGdoYTZoM3JHY0c5LXlDWXI1TGpqS1BrZVYxMQ?oc=5"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LczU2Y1ZPei11dlBnRWthSUdKWjhOMVBLdnFybkc1alNUQ0E1NEZCN19MSkF2dEVNU25WNVJXS1hpal90YVZzMUlBRU9tSFozWnhjQzdzRQ?oc=5"
+            },
+            {
+              "name": "JBpress",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WR0ZPMG4zaEZaaENINk9DSXFGb2k4TElvdUV4NFFJRC1aRk5mazFJM2FRUzhCUmROZzk4ZTBuYk0zbmUzNXg4a2J2T0FCUFcyWE1IUW53?oc=5"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qN2dzY3dRQ3Y0UnlIcjA0QThtVVpNT3hiYlg4ck9KdzlSYjdyTEh3UldvU2haUFgya0hfeFpmbElWaVJtUHZDTWp0RWZ2WlZNT0FKd0tsb004QXd6QTlIdGhTY1prbEY5M2padzkwYzR6VXd4bXc?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-01T16:29",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#14"
+        },
+        {
+          "headline": "라이칭더, 신년사서 양안 현상유지 촉구",
+          "summary": "",
+          "points": [
+            "라이칭더 대만 총통이 신년 기자회견에서 중국의 군사적 위협을 지적하며 양안 관계의 현상유지와 평화적 대화를 촉구했다.",
+            "라이 총통은 대만과 중국의 민주주의 체제는 명백히 다르다고 선을 긋고 미국의 정책 변화 가능성에 대응한 독자 노선을 강조했다.",
+            "중국의 대만 통일 압박과 트럼프 2기 출범 속에서 대만의 전략적 반도체 공급망 가치를 지속적으로 강조할 계획이다."
+          ],
+          "links": [
+            {
+              "name": "47NEWS",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kaHM0V0liYWt3QzF4dUZla05qazZNc0phc1dZd19mcHBQUVJQWHdaU2ZDSURNQlJNWDhrM1NuWUlnc1pzQ2xRYkRqMA?oc=5"
+            },
+            {
+              "name": "Yahoo!ニュース",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OaV9FXzU0X29lRDFodUJ0WW1VWXdRYl80OS1zUFJLSC1CdHVMY2dUYkdWcEdnN1ZsQ0J4c09pV0F0NEZLQV9pb3ZJVnVBTmxHNkpocXpxYXN5ZGtDa21RQWlnU1hSVC1ralc3cUlLQkFHTFlFNGhwOUtnQnlPSFk?oc=5"
+            },
+            {
+              "name": "朝日新聞",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02d3lndVltU2xZNEZFVWhaMXNuc1dOcC1tS19rQlpEMHdOaHhlbEE2NXVPS1EzZlAtaFNCemVuRVRvcHBKOUNVNXoteWpMb0ZVYmp4LWwxY2Vqd0VvcWpYbXl5c2txUWV0WlE4SGRB?oc=5"
+            },
+            {
+              "name": "福井新聞社",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4NTUxc0pYTk4yUlZzbzZOZUNrd19FQkxlMnd1TUtpNWdRcXZGZWVaNU9XdTZoWlJQQ0ZVTWRmRW51RE1NUzM2enpyLS1FZUdOdXF2X0c0dDZCYWdHSWc?oc=5"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2w3cmVNdVA3aGdUVkZvbnRsWkNtWTdHWkQ3R0JCTFFSN2ZKaDF3UGtrdTlwUDlJRDhudnYwaFFwQ2ZYUzZ3NXZXaENQUVNGY2x4MThrZG9sbW1LVktKY0Nkd0NYVUtHdWpkM3hvMVdQRl9vcmNUakpkZVFpWnE0TWpwbUhDcXczNjJlQ1pYZF8zWDhkT3pOWGhuX3BXTGhlM0E?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-01T11:01",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#15"
+        },
+        {
+          "headline": "도쿄 메이지신궁 강풍으로 신목 쓰러져 5명 부상",
+          "summary": "",
+          "points": [
+            "새해 첫날 도쿄 시부야구 메이지신궁 참배길에서 순간적인 강풍으로 높이 10미터의 신목이 쓰러지는 사고가 났다.",
+            "새해맞이 참배객 5명이 쓰러진 나무에 깔려 3명이 병원으로 이송되었으나 모두 생명에는 지장이 없는 것으로 확인됐다.",
+            "경찰과 신궁 측은 즉각 참배객 동선을 우회시키고 경내 노후 수목에 대한 긴급 안전 점검을 실시했다."
+          ],
+          "links": [
+            {
+              "name": "毎日新聞",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GampfQWVPUkd4TnVlVHFSUl95aWFsOGxNWEU5Y3hpaHhfY0dzUURvaU96Q0NzQWwxSFhoSVRqNXB0SGVNWWJCU1VMLXFwTDgtRzVWNzNyanZOd29pU2pGTFVyd1dKTEtH?oc=5"
+            },
+            {
+              "name": "Yahoo!ニュース",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTUDhtWWNQYmJhWlpRQWM3RXVpUlZsUWFid0huZmhEdFBuOWM1b2N5NDJHYlJnSnBGa25Xa0tWNjIzZ0N0cldmWEtsTTlJdGIt?oc=5"
+            },
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HRkNQVkktbTYzQnFlOUhUZW5DWlZGS29WZmUyRUVXeUc5QzVFcnJJRWloWlM2aWNDN1ZXakNCeGF6Zzc0RHl1elVuRk96UndBcHFHVXNqVGRGNXk5TDZJMFBTZWpiWVQ3bEwyMFhwVWNPak94R0NONG9LOHo?oc=5"
+            },
+            {
+              "name": "テレ朝NEWS",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLXZtSmFackdJelV1cmh2cTJPV0xWVWkwVkxBYVQyUHhzdl9fRGtOWnV0bjlISXdpQlhUUEJURTlJbVIyYk9fZ3hrNEk1M2NjRnQ4bU11d1dzdlJPVk9kdWo3SG00NzBINHE4S21XQWNZdw?oc=5"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lTmhGWTRSUUVEc0J4MWpXaUxLdmlHUVpQUHJYWXBlVXZfUmJEbS1NNWtsZ29qVm8wRjhQYmJqakNnb0dkaGI0VWUydXd5T1RpLVQ0OERBaDRkbmVTRV9qUWpCSFRnMXpPZkdQTWN2Smw0QUN6NkE?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-01T16:15",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#16"
+        },
+        {
+          "headline": "일본 새해 떡 질식사고 7명 긴급 이송",
+          "summary": "",
+          "points": [
+            "새해 첫날 도쿄도 내에서 전통 떡을 먹다가 목에 걸리는 질식 사고로 고령자 등 7명이 구급차로 긴급 이송됐다.",
+            "이송된 인원 중 1명은 중태에 빠졌으며 소방청은 매년 연초 고령층 중심의 질식 사고가 빈발하고 있다고 경고했다.",
+            "보건 당국은 떡을 작게 잘라 국물과 함께 섭취하고 기도 폐쇄 시 즉시 응급조치를 취할 것을 당부했다."
+          ],
+          "links": [
+            {
+              "name": "Yahoo!ニュース",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hVVljU3FzSkdWRGVhdXU3b0VzUW9ieFlENE1MV2loUmFDMXFhRGtIMGxMQW5FUlhiRS13MlpwS1hRU0h4eFRBbW1OWlE0ZXdf?oc=5"
+            },
+            {
+              "name": "東洋経済オンライン",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIQmI4amVBdXlEZVVUNi15MkpwcENmZGNzUTlDcmR4YUs3LXdQbGpJbEZ4Mk40N2tOdmpGTlM0VUI2ZTV6MUowTW5sYUM1c3Npb3haYUVTYkY3c1U?oc=5"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUUTF6dUEwWmlMOXdQUVc0N2x4WTRUX1QwWnBiMUZKSlZ0WmdFMFBRWHRhU0xUYUVXeUJlc294MGp1Sk9ObTd0OFQ4WmZPQQ?oc=5"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMbmNTa3pHZUVaMDdQUjRabHlobEpkWVg1Sy1UVHkwdUxNdXg3enU1SlNWeFBvZG82OFhKNHI0Zjd6RDFpSWZHdkVjQS1ickdTWFRFUVFCYkVPZw?oc=5"
+            },
+            {
+              "name": "PRESIDENT Online（プレジデントオンライン）",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pQVhoclNjeDZLeDFJMF9XdDRDMlM0VEN3UXlVZU5uQTE4VDR5OFRlaWt6NUVXdzdma3RCZDZSa1VXVHhHd3B3c21vOW9CRHpGZ2I5Qg?oc=5"
+            }
+          ],
+          "tag": "",
+          "published": "2027-01-01T19:32",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#17"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "name": "오늘의 주요 경제인 & 기업 동향",
+      "items": [
+        {
+          "headline": "젠슨 황: 실적 호조 속 주가 급락과 주식 기부",
+          "summary": "",
+          "points": [
+            "엔비디아 주가가 연간 26%가량 조정을 겪는 가운데 젠슨 황 최고경영자가 1억 2,600만 달러 규모의 자사주를 하루 만에 기부했다.",
+            "월가에서는 차세대 인공지능 칩의 공급 일정과 수출 규제 영향을 점검해야 할 핵심 분기점으로 오는 1월 15일을 주목하고 있다.",
+            "인공지능 설비투자 지속 여부에 대한 투자자들의 의구심을 해소하는 것이 신년 주가 반등의 관건으로 평가된다."
+          ],
+          "links": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEJUMlQ1RlQ1d0E5eWNpRnhjTTN5RTBJdjdnd3psMkwzUGdncTBzR1h5ZW1ablhJa2dORDVoYjMwRGtVZ0R2aUtIbWF5ZlVvNTJjcTM2WUxHVU13bVMzS2FXOVpDMGc0S3BXM243ME12MERwNEdlYnNzbDBQTDhXbG9aQmdwUVBvRlBvdnBwNmlaRXZEWXJDMA?oc=5"
+            },
+            {
+              "name": "Mashable",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YbXZBZ1k4SVZ1TGw5VzF1RW56djY3aWlyY3RiNGlSWHZkMno5OXU4N1I4RmJFRlY0c0xweTdQLUxYTThCSndGeDljejEzQ3oxUEpxd1pB?oc=5"
+            },
+            {
+              "name": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJId2lFd2xHZnVCUnRuU3RVUWJSekhQN3pkMVQyVV9yaWVYS2gtWDFFLWFra3R5dE51TE8xd1RsQ0dtRkdYekh3Qmh0RHZqSkVFem1aQ205WmtQcXQwSTQ5MTdKVWdlZGx2cEU5WXhiN0JGLUg1MVNlUFRJNUZPTGtXVllON19lTlVVaXdoV0tvY0Q5RlNZdGxWSW9xYTYtaWw4LW93YTdOODJzWkJUMQ?oc=5"
+            },
+            {
+              "name": "Fortune",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHFuYmRHeXNmekxwWE5ibEhvOFpZMWlhNDJBc1BBSG0wX1pabFlyUlVUbXIxdWp2SHg1a2JZYzYxWlM1RVlwN3BxQ2dfMjNMalU5ODJIQ2pOeTloZE1XSFhjbWc1Zko1Nm5SM2ZWNmlhTUdyYXVReXNGT01Nd0VHc2dtbXhMSUM2Q2hGRGFHcDA4YVlEZXA3TlpfSlRBdw?oc=5"
+            }
+          ],
+          "tag": "엔비디아, 젠슨 황",
+          "published": "2027-01-01T21:33",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#18"
+        },
+        {
+          "headline": "일론 머스크: 그록 모델 개방 및 테슬라 유럽 점검",
+          "summary": "",
+          "points": [
+            "일론 머스크는 스페이스엑스의 새로운 인공지능 그록 모델을 경쟁 연구진이 사용할 때 별도 제한을 두지 않겠다고 선언했다.",
+            "테슬라는 유럽 시장에서의 점유율 방어 지표와 함께 4,950달러 상당의 모델3 트랙 패키지 옵션을 새로 선보였다.",
+            "주말 발표 예정인 4분기 글로벌 차량 인도량 실적이 연간 성장률 목표 달성의 핵심 지표가 될 예정이다."
+          ],
+          "links": [
+            {
+              "name": "Barron's",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nYTNhamZtaHBQeFUxVlR2WUYwbjExSEJpVW1vcTc4bGgyTG5jcXlZR19fenVneEljUlJ0RlhJYldsQ1VHSUZYUTRMVklyUzVxREV2X0xDS3hvWDBFaGJGVXRVOUNCRmYxLUZma2NmM08xMnFtU1E?oc=5"
+            },
+            {
+              "name": "Motor1.com",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15RzZTN24xVkV3eGc5Q3Q4T0ZYeG5JcGRUSmQzRnFIalBjR19KblFyVHlITm13TDZNR3R1X3YzdldjTmVfdUF3aG5VVkd3ZEl2aUlZeVk0elR1b3EwVEpJenRHSGRaTWhFX21IWERMbHc1S0VMMEE?oc=5"
+            },
+            {
+              "name": "InsideEVs",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5UXlPRmFOX0ZScVZ3dzJiWWUxdWgtd1JwV01veXhTTk1DSnJ1dU5GX0ZZNmpKd2o5akxuRmJ6N0trckItSEV1T0RsRGNxUlVYZElUU3VHYTBNLVliVU0zLUxKUml4V2dyTzNQUmsxeXFsQQ?oc=5"
+            },
+            {
+              "name": "Business Insider",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUx2amRNcGRRX3BaaDFxcmR3QnlZSXhYZFhWVndHa21fSkVXaExmV2xWOHA2NHlyWWpVZTRJQnNnT1NIUVNram8tamRTSXJnU2dnaUQyWlBHZlZkeHB0YTNQd1RfY0JVS0I4ZEVyN2pxXzluSjk4b0ZlMEppRllTdzJTYXVBa2l1VjY5dUJZVHQ0NHVleWlsMWMyZTVvWGNE?oc=5"
+            }
+          ],
+          "tag": "테슬라, 일론 머스크",
+          "published": "2027-01-01T20:11",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#19"
+        },
+        {
+          "headline": "사티아 나델라: 인공지능 기반 사이버 위협 경고",
+          "summary": "",
+          "points": [
+            "사티아 나델라 마이크로소프트 최고경영자가 인공지능 기술 발전으로 사이버 공격의 속도와 빈도가 크게 빨라졌다고 경고했다.",
+            "나델라 대표는 신년 기업의 핵심 전략 우선순위로 데이터 및 인공지능 인프라 전반의 사이버 보안 방어력 강화를 제시했다.",
+            "마이크로소프트는 데이터센터 전력 확보를 위해 셰브론과 20년 장기 전력 공급 계약을 체결하며 인프라 확장을 병행했다."
+          ],
+          "links": [
+            {
+              "name": "Santa Clarita Valley Signal",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU3ZqNlFLV3Q2dlNFLThIZk9LQTFlam9LZEs4MGk5ck9MRFNJREJJdTJEcG9ha1Uyd0VnN3BtRkRIcXFRUjZTRThDZmRFYXpiSHk2aVFVWnBBNXlJZkRNTzRkUjlWQ013RlZpeS1OUmhIUUFOdkhKR21BcTl4aU5BbW80UFNYREU0M1JveDNYZGZQelZ5YU9RLXQ3WWh6OGdfVDlQTmdLRFdQZHc?oc=5"
+            },
+            {
+              "name": "EnergyNow.com",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5"
+            },
+            {
+              "name": "The Times of India",
+              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNEdxdXByWXRBaUFpZEFyWUZBdGhWTUVuU1l6RWk1QU1aSDJBd0xyWlgtX3cwdkJHdDlwWWdsd2M3WHRTNFMyeTVFWkppTGlqTVR2T0ROXzR3dUVPbHB1M3RYYzJTMkV5aTZHR3NlYXZIYVNUdVE2N1RGMDZzUlRWMW9CU3RSdzIwclFaeXlNWVp4VEw4N0pPWC1kNEFDd2phRHpMTkZWaDVReloxMjNyTnZzQkV5R2xvbms1ZkhadWdSTmFqZGtzcnp5RENwLUhORlIyMWtNa2Rlek4zUFZYWHdiYVNuWlg3M0diREp6TVppVUc0b0xaYkxpNNIBgAJBVV95cUxOY3ZldllFcGdISVR2d0hYSlc4TVZ1SDBvVkU0N0puQXNWTDk3OVRXLXkzeTRDMkZwb1JBSG5GcktZLVdIdWdKVFBBeXZRLXl4WTdRclBCY3VfOVdaaUhleHNiSy1xZGRJeWdfSXBxaTZPY2VYWEUtT0pzb1NvdkNhUUpGWGFEZkdmcXFZclp5MW1BaEhXR1J3OU1NQlVqSy1kQ3paRkN1SlFUVGhPT0FQRHNlRDVuYVRabGdlcWg1a1JhTTZXZExfcDYzRmNTTjR6d3lMR24zSkxLY1JwT25XRUFQbFp4Rnh3cmp4N3VqOWNZd2dfTmE4VldXdjRvQml2?oc=5"
+            }
+          ],
+          "tag": "사티아 나델라, 마이크로소프트",
+          "published": "2027-01-01T19:50",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#20"
+        },
+        {
+          "headline": "샘 올트먼: 인공지능 급변 속 자산 장기 묶기 경계",
+          "summary": "",
+          "points": [
+            "샘 올트먼 오픈에이아이 최고경영자가 인공지능 기술의 급격한 변혁으로 인해 10년간 자금을 묶어두는 투자 방식에 우려를 표했다.",
+            "올트먼 대표는 기술 진보 속도가 경제 전반을 재편할 것이라며 미래 재난 대비를 위해 거주지 요새화 공사를 진행 중인 것으로 알려졌다.",
+            "오픈에이아이는 차세대 거대언어모델 상용화와 초지능 안전성 확보를 위한 투자 유치에 집중하고 있다."
+          ],
+          "links": [
+            {
+              "name": "NewsBreak: Local News & Alerts",
+              "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxQTGpyVC1EakI5SzRuQ0ZtcHBMOWJ5VDFRYkJ5STRHSVpEcXBkSkd1MFRSLWdDaWwtaHFzbzhwMFZIbE9GYXlwak5mTW5Vd3haMXU0ZUxUWTNwd2pZNnVmWXNudUpRTEMxV1c5ejIwUVJiQW0wRWNydy0yNWJFZVAxcks4c1AtdEVLcE1DVFZyZmtZMXNMcXNBUDZYNVZoYkVZeHdDWDZQWHNvYzhUM29qQ0V0dlFOeFEyUm5tcnJyVUx0Yjgwb1F5b0dWTllRT3hhaG1PZjhuQ1FPSE1kSUYwUmxUbzhaVUYxY1VDTlJZYWg1WlVPYTc1NTBIaUt4SUo1UHZfQkJLd0ctNGtreVlzWW96MXFNb3lfOFhhWmY2dGRScFBWeGM5dzFDQ0pUQXc1b25PRnpwdUIyUmlxVWk5VFFlQ3pha3FMSjhWQVlRLXc5Y2c3NFNNcWV0SnZNMm5oU2ozZTVmLTFxaEN4clhnYXgtMklmd0ZPQS1wanRDc2cyZjVKeUNubndRQnBkWWlCYmYtMg?oc=5"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX01Qd1ZNUGkwalA4c2p3MVRUNGpGWTN5MFJEWU82QTB4N05tZ2IwMDZTeGtUQlpmZ2c2YW1PWGlxM3BTQTZkVGJyOEJnZ2x5ZGIyNlNWVHRCZVJmeW5LWmY0TVZsbzdSRlRFcC15cmgtTDVZQXhBM0c3eGNHNk52OUdrRF9Pal96RmNGMmZjNTRSUQ?oc=5"
+            }
+          ],
+          "tag": "샘 올트먼",
+          "published": "2027-01-01T22:00",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#21"
+        },
+        {
+          "headline": "삼성전자: 반도체 영업이익 비중 99% 달성",
+          "summary": "",
+          "points": [
+            "삼성전자가 반도체 슈퍼사이클에 힘입어 전체 영업이익의 99.6%를 반도체 부문에서 거둔 것으로 나타났다.",
+            "스마트폰 신제품 개발과 더불어 소비자 가전 전시회에서 720헤르츠 지원 오디세이 게이밍 모니터 제품군을 선보일 준비를 마쳤다.",
+            "트라이폴드폰의 초기 수익성 부담과 모바일 부문 부진을 고수익 메모리 및 첨단 파운드리 실적으로 상쇄하는 구조다."
+          ],
+          "links": [
+            {
+              "name": "PhoneArena",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2VaYUdUaEM5UTZYeDRldmc2X01SbkRoM1pkMkNFTUI2S0FzTVcxenQ5X3RSSXI1VEhGeWd4Yng1SXd4ZUx2VXhUSXExS21OSk1NeExJSzBpcUo4c0J5MDM0a0ZtMTdJdE9jRk43NThKRUlnTEt1b0VoQUdyTnE0X0p5RkkwSENw?oc=5"
+            },
+            {
+              "name": "shattered.io",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFFVVkwydG9YZjM1RmdpX1lfRXNBS1YtaldyM2cyakxQZzFoZFg1dkRyc2xROU95TDZIX1NYSnNlR0xzZHNfX2ZXTnQ0XzVTalRiRjZ3Ti1pYVVLcm9kX21sb3A2aFBUUndtZVpfX3NIU0RscF9ZQnRLWG90ZmlsNFU4X3RCV3FjQUFKNHZoT1d5djRfQUR1S3FtSXlLQQ?oc=5"
+            },
+            {
+              "name": "Mashable",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rdFZ5WHd1aldpWlhPbm9GTkgzZFRaUUJQSHBiZmd5S3BQYXBEcVJ4WXVhNXZ1UmIxaEg5eUZTVUE2MW8tVXRkZFB5TGJEWWtjREo2RGdHb1luN05mQXQyY2VqTEpfeEZhME95SzlBVzNtWi1iNmJyQ2M1NXRzdw?oc=5"
+            }
+          ],
+          "tag": "삼성전자",
+          "published": "2027-01-01T19:00",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#22"
+        },
+        {
+          "headline": "팀 쿡: 퇴임 후 애플 주가 견조세 지속",
+          "summary": "",
+          "points": [
+            "팀 쿡 전 최고경영자의 퇴임 이후 애플 주가가 에스앤피 500 지수 대비 12%포인트 웃도는 성과를 기록했다.",
+            "후임 존 터너스 체제에서 주가 안정성을 유지하고 있으나 신제품 수익성 둔화 압력이 신년 실적 전망의 변수로 떠올랐다.",
+            "애플은 서비스 매출 확대와 온디바이스 인공지능 기능 생태계 확장을 통해 하드웨어 마진 압박을 돌파할 계획이다."
+          ],
+          "links": [
+            {
+              "name": "BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40TWJoY0NJX1JRX2VTSnJmTXBfdmFvWWN3ZUhzcDBmVGlHWHEteEFWUnNtbHEwM2dHUmRaMW9IMmRkTGRrdlNoLWFKOFBwRTFHSkt1SzkyZ3hRZnIwZXJQNnZoVXE0QjlSQzZ0NFpmSTdkcF9meGc?oc=5"
+            },
+            {
+              "name": "24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR01mRmx3bnBnWU9BNlQ2TGpsTmZnMVZiUmxxOGo1dzF2cXFpeUZPUGprLXA5OVJkaTNSSTZIb1VaVHc1azJ2Wnd3YTVrMVJoSjk3Vjd2eGgwaDZkdG5VWmZCeHI3MjVEX05TaEN0SE5GWFJqdU90a0VMZWZuaC1QVzRSd1RGWHRrSXJjUmd0cmhBaUR1QUZmMjk5SEM0UHhpaUJlOFJyR0dKb2NMY1o5RHFFd1Z4V0N5MGc?oc=5"
+            }
+          ],
+          "tag": "팀 쿡",
+          "published": "2027-01-02T00:12",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#23"
+        },
+        {
+          "headline": "래리 핑크: 65세 은퇴 연령 기준 재검토 주장",
+          "summary": "",
+          "points": [
+            "래리 핑크 블랙록 회장이 기대수명 연장에도 불구하고 65세를 법적 은퇴 연령으로 유지하는 것은 시대착오적이라고 지적했다.",
+            "핑크 회장은 현행 은퇴 연령 제도가 오스만 제국 시절 기준에 뿌리를 두고 있다며 공적 연금과 민간 자산 운용의 개혁을 촉구했다.",
+            "글로벌 고령화에 따른 은퇴 자금 고갈 우려를 완화하기 위해 퇴직연금 투자 다변화가 필요하다는 점을 강조했다."
+          ],
+          "links": [
+            {
+              "name": "MoneyWise.com",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX1NaQU1EeGZwR21fRTB6M3dVOW55eU5PdEk0R0QtelZ3ajNLUHFid3lteS1LNUZ5TEpZUmd2cmhVN3JndGZTdDNyTE9IYjFrcllHS0xDMDJNeTVzbl9jczBNWWN2dWExamhvOU9ub1ExUmlBOFdtZEt6ZFNIalhPQm1Mbw?oc=5"
+            }
+          ],
+          "tag": "래리 핑크",
+          "published": "2027-01-01T19:30",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#24"
+        },
+        {
+          "headline": "제이미 다이먼: 월가 인재 영입전 32억 달러 집행",
+          "summary": "",
+          "points": [
+            "제이미 다이먼 제이피모건체이스 회장을 비롯한 월가 금융 수장들이 핵심 인재 유치와 방어를 위해 32억 달러 규모 보수를 지급했다.",
+            "미국 모기지 금리 동결 효과가 점차 완화되면서 주택 금융 및 상업용 부동산 대출 환경의 정상화 조짐도 포착됐다.",
+            "연준의 금리 경로 불확실성과 은행권 건전성 규제 강화 속에서 리딩뱅크의 수익성 방어 전략이 시험대에 올랐다."
+          ],
+          "links": [
+            {
+              "name": "cwibc.co.id",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54YlFBTnE5Q1kzdDRKRUtPM3JLMHFBcjhYQUZ4Njd3N19uNXV1aU9qM2JteWt6OEZabTlnOUNOQmJrRndVTjJTa3E2TjEzRmVqZ3ozb3hMZE1rcWRwRzNzcTNhVVlKQklY?oc=5"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHVlUEI4R3UyYWxpOENzZmZHYXRSN1haOUViXzVQUk5STlRiaXV2U2xtaDl1UXFWRVc0WHh1aDZFSWpDb1V0UzZSWjA4Q1ZDN2xnTkZ5am55Z3RXWmNLMm9RdjJhd045dy12UmdTeURSTFJDZTVzbzRwblJuZmxGdlVXMUd5a1o0cFJCYTV5MVluT3FYa3c?oc=5"
+            }
+          ],
+          "tag": "제이미 다이먼",
+          "published": "2027-01-01T21:00",
+          "prev": "",
+          "change": "",
+          "ongoing_day": 0,
+          "chain": "2027-01-02#25"
+        }
+      ]
+    }
+  ]
+}
